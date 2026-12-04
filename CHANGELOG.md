@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.7.0 — 4 December 2026 (6 landing pages)
+
+- **Replaced pages (landing design):** `/nyc/brooklyn/`, `/nyc/restaurants/`, `/nyc/large-format-printing-services/`, `/nyc/banners/`, `/nyc/blade-signs/`, `/nyc/ada-signs/`. Copy, testimonials and facts verbatim from `VGNYCLandingPages2312.html`; titles and descriptions as written in the doc. Bold product names link to their existing NYC pages. Old content moved to `legacy/superseded-1.7.0/`.
+- **Blade signs:** the Projects section is left out (no real project photos), via `drop_sections`.
+- **sections.css:** below 980px, a split or media head that holds a table uses `minmax(0,1fr)`, so the table scrolls in its column instead of widening the page. This also removes a 10px phone overflow on `/nyc/school-signs/`.
+- **Images:** 50 new slots, 106 WebP files (7.7 MB). 12 re-encoded with `cwebp` to meet the weight budget.
+- **Pipeline:** `build_pages.py` puts unnumbered H3s after the last numbered step below the steps (ADA §7); `build_pages.py` and `qa.mjs` accept testimonial quotes wrapped in quote marks.
+- Other routes render byte-identical to 1.6.0, apart from School Signs at phone width.
+
 ## 1.6.0 — 27 November 2026 (6 landing pages)
 
 - **Replaced pages (landing design):** `/nyc/storefront-signs/`, `/nyc/window-film/`, `/nyc/window-graphics/`, `/nyc/wayfinding-signs/`, `/nyc/school-signs/`, `/nyc/manhattan/`. Copy, testimonials and facts verbatim from `VGNYCLandingPages242511.html`; titles and descriptions as written in the doc. Bold product names link to their existing NYC pages. Old content moved to `legacy/superseded-1.6.0/`.
