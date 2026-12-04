@@ -1,0 +1,60 @@
+{
+  "brooklyn": [
+    "**Closing line below the cards:** \"Looking at the other side of the East River? See our Manhattan sign services.\" (section 4) sits below the grid. Wording unchanged.",
+    "**Replacement** of the current page. The current version stays live until you approve. Preview it at `/nyc/brooklyn/?vgnyc_preview=1`.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide (decided 2026-11-19).",
+    "**Testimonials, prices, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page."
+  ],
+  "restaurants": [
+    "**Bold but not linked:** \"menu boards\" (section 3) and \"storefront sign cost in NYC\" guide (section 6). There's no NYC page for either, so they stay bold.",
+    "**Checklist with numbered H3s** (section 6, 6 points): shown as the numbered steps layout.",
+    "**Replacement** of the current page. The current version stays live until you approve. Preview it at `/nyc/restaurants/?vgnyc_preview=1`.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide (decided 2026-11-19).",
+    "**Testimonials, prices, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page."
+  ],
+  "large-format-printing-services": [
+    "**Doc typo kept as written:** \"Backdrops, banners,s and floor graphics\" (section 9, Events). Tell me if you want it fixed through the config.",
+    "**Bold product names linked** (rule from 2026-11-19): \"Banners\" → `/nyc/banners/`, \"Retractable banners\" → `/nyc/retractable-banners/`, \"Floor graphics\" → `/nyc/floor-graphics/` (section 3).",
+    "**Closing lines below the cards:** section 7 (\"Exterior signs and banners follow separate city rules…\") and section 9 (\"For several locations, ask our team…\"). Wording unchanged.",
+    "**Materials table** (section 4): shown as a styled table.",
+    "**Replacement** of the current page. The current version stays live until you approve. Preview it at `/nyc/large-format-printing-services/?vgnyc_preview=1`.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide (decided 2026-11-19).",
+    "**Testimonials, prices, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page."
+  ],
+  "banners": [
+    "**Bold product name linked:** \"Retractable banners\" → `/nyc/retractable-banners/` (section 3).",
+    "**Closing lines below the cards:** section 3 (\"Roll-up stands are a separate product…\") and section 7 (the sign-hanging rule). Wording unchanged.",
+    "**Tables** in sections 4 and 6: shown as styled tables.",
+    "**Replacement** of the current page. The current version stays live until you approve. Preview it at `/nyc/banners/?vgnyc_preview=1`.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide (decided 2026-11-19).",
+    "**Testimonials, prices, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page."
+  ],
+  "blade-signs": [
+    "**Bold names linked:** \"channel letter signs\" → `/nyc/channel-letter-signs/` (section 3), \"sign installation in NYC\" → `/nyc/sign-installation/` (section 6).",
+    "**Bold but not linked:** \"storefront sign cost in NYC\" (section 7). There's no NYC page for it, so it stays bold.",
+    "**Closing lines below the cards:** section 3 (\"Blade signs often pair with a wall sign…\") and section 6 (Local Law 15 of 2026). Wording unchanged.",
+    "**Tables** in sections 4 and 5 (zoning limits, lit vs non-lit): shown as styled tables.",
+    "**Replacement** of the current page. The current version stays live until you approve. Preview it at `/nyc/blade-signs/?vgnyc_preview=1`.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide (decided 2026-11-19).",
+    "**Testimonials, prices, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page."
+  ],
+  "ada-signs": [
+    "**Steps plus notes** (section 7): \"1. Survey\" … \"5. Installation\" use the numbered steps layout. \"Building Requirements\" and \"Timing\" sit below the steps as short notes. This is a new builder rule; the earlier pages are unchanged.",
+    "**Requirements table** (section 4): shown as a styled table.",
+    "**Replacement** of the current page. The current version stays live until you approve. Preview it at `/nyc/ada-signs/?vgnyc_preview=1`.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide (decided 2026-11-19).",
+    "**Testimonials, prices, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page."
+  ]
+}

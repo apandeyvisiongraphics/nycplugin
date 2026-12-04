@@ -1,21 +1,21 @@
 # Compare report
 
-Generated 2026-11-27T04:26:23.926Z against `tests/baseline` (http://pandeystore.local).
+Generated 2026-12-04T14:47:44.896Z against `tests/baseline` (http://pandeystore.local).
 
 **83/83 existing targets pass** (checks: a html, b seo, c headers, d visual @ 1440 & 390px with 0 px tolerance, e assets, f sitemap).
 
-Templates: landing 17, service 50, raw 11, blog 2, sitemap 1, - 2
+Templates: landing 23, service 44, raw 11, blog 2, sitemap 1, - 2
 
 | route | template | html | seo | headers | visual | assets | result |
 |---|---|---|---|---|---|---|---|
 | /nyc/about/ | landing | ok | ok | ok | ok | ok | PASS |
 | /nyc/acrylic-signs/ | service | ok | ok | ok | ok | ok | PASS |
 | /nyc/acrylic-sneeze-guards/ | service | ok | ok | ok | ok | ok | PASS |
-| /nyc/ada-signs/ | service | ok | ok | ok | ok | ok | PASS |
+| /nyc/ada-signs/ | landing | ok | ok | ok | ok | ok | PASS |
 | /nyc/apparel/ | service | ok | ok | ok | ok | ok | PASS |
-| /nyc/banners/ | service | ok | ok | ok | ok | ok | PASS |
-| /nyc/blade-signs/ | service | ok | ok | ok | ok | ok | PASS |
-| /nyc/brooklyn/ | service | ok | ok | ok | ok | ok | PASS |
+| /nyc/banners/ | landing | ok | ok | ok | ok | ok | PASS |
+| /nyc/blade-signs/ | landing | ok | ok | ok | ok | ok | PASS |
+| /nyc/brooklyn/ | landing | ok | ok | ok | ok | ok | PASS |
 | /nyc/building-signs/ | service | ok | ok | ok | ok | ok | PASS |
 | /nyc/business-signs/ | service | ok | ok | ok | ok | ok | PASS |
 | /nyc/cabinet-signs/ | service | ok | ok | ok | ok | ok | PASS |
@@ -43,7 +43,7 @@ Templates: landing 17, service 50, raw 11, blog 2, sitemap 1, - 2
 | /nyc/ | landing | ok | ok | ok | ok | ok | PASS |
 | /nyc/interior-directory-signs/ | landing | ok | ok | ok | ok | ok | PASS |
 | /nyc/interior-signs/ | landing | ok | ok | ok | ok | ok | PASS |
-| /nyc/large-format-printing-services/ | service | ok | ok | ok | ok | ok | PASS |
+| /nyc/large-format-printing-services/ | landing | ok | ok | ok | ok | ok | PASS |
 | /nyc/lobby-signs/ | landing | ok | ok | ok | ok | ok | PASS |
 | /nyc/magnetic-signs/ | service | ok | ok | ok | ok | ok | PASS |
 | /nyc/manhattan/ | landing | ok | ok | ok | ok | ok | PASS |
@@ -67,7 +67,7 @@ Templates: landing 17, service 50, raw 11, blog 2, sitemap 1, - 2
 | /nyc/resources/material-lifecycle/ | service | ok | ok | ok | ok | ok | PASS |
 | /nyc/resources/project-brief/ | blog | ok | ok | ok | ok | ok | PASS |
 | /nyc/resources/seasonal-signage/ | service | ok | ok | ok | ok | ok | PASS |
-| /nyc/restaurants/ | service | ok | ok | ok | ok | ok | PASS |
+| /nyc/restaurants/ | landing | ok | ok | ok | ok | ok | PASS |
 | /nyc/restroom-signs/ | service | ok | ok | ok | ok | ok | PASS |
 | /nyc/retail/ | service | ok | ok | ok | ok | ok | PASS |
 | /nyc/retractable-banners/ | service | ok | ok | ok | ok | ok | PASS |

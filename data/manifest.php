@@ -30,13 +30,13 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "image": "/nyc/assets/mcs-new-hero-image-960.webp"
   },
   "/nyc/ada-signs/": {
-    "title": "Tactile & ADA Sign Planning in NYC | Vision Graphics",
-    "description": "Plan tactile room signs, restroom identification and coordinated signage for New York properties. Prepare your sign schedule, artwork and installation scope.",
+    "title": "ADA Signs NYC | Braille Room & Exit Signs | Vision Graphics",
+    "description": "Braille and tactile ADA signs for NYC offices, schools, and buildings: room, restroom, and exit signs, with a requirements guide and installation options.",
     "file": "ada-signs.php",
-    "template": "service",
-    "content": "content/services/ada-signs.json",
+    "template": "landing",
+    "content": "content/pages/ada-signs.json",
     "service": true,
-    "image": "/nyc/assets/vg-wayfinding-ada-960.webp"
+    "image": "nyc-ada-signs-hero-01"
   },
   "/nyc/apparel/": {
     "title": "Branded apparel project planning | Vision Graphics New York",
@@ -48,31 +48,31 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "image": "/nyc/assets/mcs-new-service-custom-signs-960.webp"
   },
   "/nyc/banners/": {
-    "title": "Custom banners for a focused message | Vision Graphics New York",
-    "description": "A banner gives a campaign, event or announcement a visible temporary home.",
+    "title": "Custom Banners NYC | Vinyl, Mesh & Fabric | Vision Graphics",
+    "description": "Custom vinyl, mesh and fabric banners for NYC storefronts, events and job sites, with grommets, pole pockets and hems, plus delivery or installation options.",
     "file": "banners.php",
-    "template": "service",
-    "content": "content/services/banners.json",
+    "template": "landing",
+    "content": "content/pages/banners.json",
     "service": true,
-    "image": "/nyc/assets/mcs-banners-960.webp"
+    "image": "nyc-banners-hero-01"
   },
   "/nyc/blade-signs/": {
-    "title": "Blade sign concepts for the pedestrian approach | Vision Graphics New York",
-    "description": "A blade sign projects from a building so the business identity can face people moving along the street.",
+    "title": "Blade Signs NYC | Projecting Signs | Vision Graphics",
+    "description": "Custom blade and projecting signs for NYC storefronts. Flat, lit, and dimensional designs, with bracket details, permit guidance, and partner installation.",
     "file": "blade-signs.php",
-    "template": "service",
-    "content": "content/services/blade-signs.json",
+    "template": "landing",
+    "content": "content/pages/blade-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-building-sign-type-blade-hanging-signs-960.webp"
+    "image": "nyc-blade-signs-hero-01"
   },
   "/nyc/brooklyn/": {
-    "title": "Custom Signs & Graphics for Brooklyn | Vision Graphics",
-    "description": "Plan storefront signs, window graphics and office branding for Brooklyn, including Williamsburg and DUMBO. Share photos to review your project scope.",
+    "title": "Brooklyn Signs: Custom Business Signs | Vision Graphics",
+    "description": "Custom signs for Brooklyn storefronts, offices, and buildings, from Williamsburg to Bay Ridge. Design, fabrication, permit guidance, and partner installation.",
     "file": "brooklyn.php",
-    "template": "service",
-    "content": "content/services/brooklyn.json",
+    "template": "landing",
+    "content": "content/pages/brooklyn.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-building-signage-storefronts-960.webp"
+    "image": "nyc-brooklyn-hero-01"
   },
   "/nyc/building-signs/": {
     "title": "Building identification with the site in mind | Vision Graphics New York",
@@ -318,13 +318,13 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "image": "nyc-interior-signs-hero-01"
   },
   "/nyc/large-format-printing-services/": {
-    "title": "Large format printing planned at full scale | Vision Graphics New York",
-    "description": "Large format printing turns artwork into physical graphics that may be viewed across a room, along a storefront or at the scale of a wall.",
+    "title": "Large Format Printing NYC | Posters, Banners & Wall Graphics",
+    "description": "Large format printing for NYC posters, foam board, banners, wall and window graphics, and event displays, with finishing, delivery, and installation options.",
     "file": "large-format-printing-services.php",
-    "template": "service",
-    "content": "content/services/large-format-printing-services.json",
+    "template": "landing",
+    "content": "content/pages/large-format-printing-services.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-service-custom-signs-960.webp"
+    "image": "nyc-large-format-printing-services-hero-01"
   },
   "/nyc/lobby-signs/": {
     "title": "Lobby Signs NYC: Custom Reception Signage | Vision Graphics",
@@ -534,13 +534,13 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "image": "/nyc/assets/mcs-new-service-custom-signs-960.webp"
   },
   "/nyc/restaurants/": {
-    "title": "Signs for restaurants, cafés and bodegas | Vision Graphics New York",
-    "description": "A food business has several messages to communicate at once: who you are, what you serve, where to order and what is available now.",
+    "title": "Restaurant Signs & Menu Boards NYC | Vision Graphics",
+    "description": "Restaurant signs and menu boards for NYC, from the storefront to the dining room, plus permit guidance and installs scheduled around your service hours.",
     "file": "restaurants.php",
-    "template": "service",
-    "content": "content/services/restaurants.json",
+    "template": "landing",
+    "content": "content/pages/restaurants.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-building-signage-storefronts-960.webp"
+    "image": "nyc-restaurants-hero-01"
   },
   "/nyc/restroom-signs/": {
     "title": "Restroom signs within a clear interior system | Vision Graphics New York",

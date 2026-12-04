@@ -58,7 +58,7 @@ function expectedCopy(doc) {
       if (b.tag === 'table') { for (const m of b.html.matchAll(/<t[hd]>(.*?)<\/t[hd]>/g)) out.push(norm(decode(m[1]))); continue; }
       const pipe = t.match(/^(.+?) \| (.+)$/);
       if (pipe) { out.push(pipe[1], pipe[2]); continue; }
-      const quote = t.match(/^(.*[.!?])\s+([A-Z][\w’'.-]+(?:\s+[A-Z][\w’'.-]+)+),\s*([^,]+),\s*(.+?)\.?$/);
+      const quote = t.match(/^["“]?(.*[.!?])["”]?\s+([A-Z][\w’'.-]+(?:\s+[A-Z][\w’'.-]+)+),\s*([^,]+),\s*(.+?)\.?$/);
       if (quote && /clients say|testimonial|our work/i.test(sec.label)) { out.push(quote[1], quote[2], quote[3], quote[4]); continue; }
       if (sec.blocks.some((x) => /^Form heading:/i.test(x.text)) && (b.tag === 'li' || b.tag === 'h3')) continue;
       out.push(t);

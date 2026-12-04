@@ -1,0 +1,270 @@
+{
+  "route": "/nyc/banners/",
+  "source": "VGNYCLandingPages2312.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Custom Banners in NYC",
+      "lead_html": "<p>Vision Graphics prints custom banners in vinyl, mesh, and fabric for NYC storefronts, events, and job sites.</p><p>Banners are produced in Salt Lake City, then delivered or hung through licensed partners. One project lead manages files, proofs, permit questions, and the schedule with you.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
+      "image": "nyc-banners-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Vinyl, Mesh and Fabric",
+          "text": "Printed to your size",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        },
+        {
+          "title": "City Rule Guidance",
+          "text": "DOB and DOT basics",
+          "icon": "check"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "features-grid",
+      "h2": "Banner Types",
+      "intro_html": "<p>Custom banners in NYC come in three main materials, each suited to a different spot. Pick by where the banner hangs and how long it stays up.</p>",
+      "items": [
+        {
+          "title": "Vinyl Banners",
+          "html": "<p>Vinyl banners carry rich color on a smooth printed face, and they work indoors and out. They suit storefronts, grand opening banners and short promotions, where the message has to read from across the street. For glass, see <a href=\"/nyc/window-graphics/\">window graphics in NYC</a>.</p>"
+        },
+        {
+          "title": "Mesh Banners",
+          "html": "<p>Mesh banners are perforated, so air passes through them and wind load drops. They suit fences, large outdoor spans and windy sites. The image reads a little softer than on solid vinyl, since the holes break it up.</p>"
+        },
+        {
+          "title": "Fabric Banners",
+          "html": "<p>Fabric banners are lightweight and wrinkle-resistant, with a soft finish. They suit lobbies, receptions, shows, and trade show displays in NYC, where fabric is often used. Venues may require flame-retardant treatment, so ask our team what the venue requires.</p>"
+        },
+        {
+          "title": "Double-Sided Banners",
+          "html": "<p>A double-sided banner shows a message on both faces, which helps where people see it from either side. Ask our team if it suits your hanging spot, since the build depends on the material and the size.</p>"
+        }
+      ],
+      "image": "nyc-banners-types-01",
+      "after_html": "<p>Roll-up stands are a separate product. <a href=\"/nyc/retractable-banners/\">Retractable banners</a> are planned on their own.</p>",
+      "doc_section": 3
+    },
+    {
+      "type": "image-text",
+      "h2": "Choosing Banner Material",
+      "html": "<p>The table compares four common choices for vinyl banners, mesh banners and fabric banners. Our team confirms which weights and fabrics are on offer once the project is scoped.</p><table><thead><tr><th>Material</th><th>Best for</th><th>Wind</th><th>Indoor or outdoor</th></tr></thead><tbody><tr><td>Standard vinyl</td><td>Storefronts, events and short promotions</td><td>Solid face, so plan extra tie-down points</td><td>Indoor or outdoor</td></tr><tr><td>Heavy vinyl</td><td>Long outdoor runs and fences</td><td>Solid face with sturdier edges</td><td>Outdoor</td></tr><tr><td>Mesh</td><td>Fences, large spans and windy sites</td><td>Lets wind pass through</td><td>Outdoor</td></tr><tr><td>Fabric</td><td>Events, shows and interiors</td><td>Not made for wind exposure</td><td>Indoor</td></tr></tbody></table><p>Vinyl weights vary by product, so ask our team which ones are on offer. For fabric, check the venue's fire rules before you order.</p>",
+      "image": "nyc-banners-materials-01",
+      "doc_section": 4
+    },
+    {
+      "type": "features-grid",
+      "h2": "Banners for NYC Storefronts, Events and Job Sites",
+      "intro_html": "<p>Where a banner hangs decides which city rules apply. Banners in NYC serve storefronts, events and job sites, and each use has its own limits. These blocks cover the questions people ask most.</p>",
+      "items": [
+        {
+          "title": "Storefront and Grand Opening Banners",
+          "html": "<p>DOB may treat a banner on a building as a sign. The city generally requires a sign permit unless the sign is painted on the building, unlit, and about six square feet or less; the rule lists no exception for banners. Confirm before you hang one, since zoning also applies. See <a href=\"/nyc/storefront-signs/\">storefront signs in NYC</a>.</p>"
+        },
+        {
+          "title": "Coming Soon Banners",
+          "html": "<p>A coming soon banner can fill the gap while a permanent sign waits on its permit. The banner itself may need a permit on a building, so ask our team before you hang one. Plan the permanent sign alongside it, so the banner comes down on schedule.</p>"
+        },
+        {
+          "title": "Event Banners",
+          "html": "<p>Event banners for lobbies, receptions, and shows are usually fabric or vinyl and are hung indoors. Share the venue and the hanging method, so grommets, pole pockets, or hems match the space. Venues may set their own rigging and fire rules, which our team can help you ask about.</p>"
+        },
+        {
+          "title": "Sidewalk Sheds and Scaffolds",
+          "html": "<p>The city's construction code prohibits business and advertising messages on sidewalk sheds and other protective structures, unless a law requires the message. Required panels, such as the shed parapet panel, are allowed.</p><p>When a shed blocks a lawful business sign, a temporary business sign may go on the shed face directly in front of the storefront, up to 4 feet high and no higher than the parapet.</p><p>DOB treats 30 days or less as temporary; longer requires a permit. That makes scaffold banners a question for the city first and the printer second.</p>"
+        },
+        {
+          "title": "Construction Fences",
+          "html": "<p>Construction fences carry project information panels under the city's construction code. The advertising rule names protective structures such as sidewalk sheds, and a fence may fall under separate rules. Confirm with DOB before you plan construction fence banners, and ask our team about the required panels.</p>"
+        },
+        {
+          "title": "Street Lamppost Banners",
+          "html": "<p>NYC DOT runs the street banner program. It is limited to street lampposts and civic or cultural messages, and commercial advertising is not permitted. A business banner does not belong on a lamppost.</p>"
+        }
+      ],
+      "image": "nyc-banners-uses-01",
+      "doc_section": 5
+    },
+    {
+      "type": "cta-band",
+      "h2": "Ready to Plan Your Banner?",
+      "html": "<p>Send the size, material, quantity, and where it will hang, plus your files or a sketch. Our team follows up with questions, a proof, and a quote.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "features-grid",
+      "h2": "Sizes, Finishing and Hanging",
+      "intro_html": "<p>Banner sizes run from counter pieces to long spans over an entrance. The examples below only show where people start, and the team checks the size against your hanging spot.</p><table><thead><tr><th>Size</th><th>Typical use</th></tr></thead><tbody><tr><td>2 x 4 feet</td><td>Counters and doorways</td></tr><tr><td>3 x 6 feet</td><td>Storefronts and event tables</td></tr><tr><td>4 x 8 feet</td><td>Fences and open walls</td></tr><tr><td>3 x 10 feet</td><td>Longer spans over entrances</td></tr></tbody></table><p>Very wide banners may be built from joined sections.</p>",
+      "items": [
+        {
+          "title": "Hems",
+          "html": "<p>A hemmed edge keeps a banner from fraying and gives the grommets something solid to hold. Heavier banners may need a reinforced hem, so ask our team about your size.</p>"
+        },
+        {
+          "title": "Grommets",
+          "html": "<p>Metal grommets let a banner hang from rope, bungees, or zip ties. Spacing matters for wind, and more tie-down points help on long outdoor spans.</p>"
+        },
+        {
+          "title": "Pole Pockets",
+          "html": "<p>A pole pocket slides over a rod or pole, so a banner can hang flat or be carried. It suits event banners and interior displays, where a clean top edge matters.</p>"
+        },
+        {
+          "title": "Wind",
+          "html": "<p>Mesh lets wind pass through, and extra tie-down points help solid vinyl stay put. Ask our team if wind slits suit your site and your material.</p>"
+        }
+      ],
+      "doc_section": 6
+    },
+    {
+      "type": "features-grid",
+      "h2": "Turnaround, Rush and Installation",
+      "intro_html": "<p>Banner printing in NYC is planned by material, size and finishing. The ranges below are planning figures counted from an approved proof, and no price is implied.</p>",
+      "items": [
+        {
+          "title": "Planning Ranges",
+          "html": "<p>A plain banner usually takes 1 to 2 weeks to produce, and a large banner with heavy finishing takes 2 to 3 weeks. Freight from Salt Lake City comes on top.</p>"
+        },
+        {
+          "title": "Rush Jobs",
+          "html": "<p>Some banners may be rushed. Send your date to our team, and you get the dates in writing before the proof is approved.</p>"
+        },
+        {
+          "title": "Several Locations",
+          "html": "<p>A property manager or retail group can order matching banners for multiple sites. One project lead keeps the files and the dates together, and each banner ships to its own address.</p>"
+        },
+        {
+          "title": "Installation",
+          "html": "<p>Licensed installation partners can provide hanging help, and the project lead schedules the work around building access. Access to a shed or fence is set up with the site contractor.</p>"
+        }
+      ],
+      "image": "nyc-banners-installation-01",
+      "after_html": "<p>For exterior hanging, the city's sign-hanging rule exempts signs up to 75 square feet and 25 pounds, and a hanger can apply for signs up to 150 square feet and 300 pounds. A hanger must be installed at a place of business in New York City. Our team can tell you who would file for your address.</p>",
+      "doc_section": 7
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-banners-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-banners-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-banners-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-banners-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Projects from other Vision Graphics locations show the range of our signage work. Browse <a href=\"/nyc/projects/\">more sign projects</a>.</p>",
+      "doc_section": 8
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "The proof showed exactly where the grommets would go, and the banner held through a windy week.",
+          "name": "Oluwaseun Brathwaite",
+          "role": "Owner",
+          "company": "Brathwaite Hardware"
+        },
+        {
+          "quote": "We needed the same banner at three buildings, and they all arrived together.",
+          "name": "Henrietta Vasquez-Lindh",
+          "role": "Property Manager",
+          "company": "Lindh Court Apartments"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 9
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "How fast can I get a banner?",
+          "a_html": "<p>Plain banners usually take 1 to 2 weeks, and large banners with heavy finishing take 2 to 3 weeks, counted from proof approval. Freight from Salt Lake City comes on top, and rush may be possible on some jobs. Send your date to <a href=\"#inquiry\">our team</a>, and they'll get back to you before you approve the proof.</p>"
+        },
+        {
+          "q": "Do I need a permit to hang a banner on my building?",
+          "a_html": "<p>Often yes. DOB requires a sign permit unless the sign is painted on the building or is unlit and about six square feet or less, and the rule lists no banner exception. Zoning may also apply. <a href=\"#inquiry\">Our team</a> can say who would file for your address.</p>"
+        },
+        {
+          "q": "Mesh or vinyl?",
+          "a_html": "<p>Choose mesh for fences, large outdoor spans and windy sites, since air passes through it. Choose vinyl for storefronts, events and short promotions, where the solid face gives the clearest color. Mesh reads softer up close, so the hanging spot should decide the material.</p>"
+        },
+        {
+          "q": "Can you install on scaffolding?",
+          "a_html": "<p>Only for messages the city allows. Business and advertising messages are prohibited on sidewalk sheds and other protective structures, apart from required panels and a limited temporary storefront sign. Access is arranged with the site contractor, so send the address and the message to <a href=\"#inquiry\">our team</a> for a check.</p>"
+        },
+        {
+          "q": "What file do you need?",
+          "a_html": "<p>Send logos and lettering as vector artwork in AI, EPS, or PDF, and photos at 100 to 150 dpi or higher at the final banner size, set up in CMYK. Upload the files through the quote page. Our team reviews them and sends a proof for approval before anything is printed.</p>"
+        },
+        {
+          "q": "What sizes can you print?",
+          "a_html": "<p>Sizes vary widely, and common examples run from 2 by 4 feet to 3 by 10 feet. Very wide banners may be joined from sections. Send the size and the hanging spot to <a href=\"#inquiry\">our team</a> before you design, so the artwork is sized correctly the first time.</p>"
+        },
+        {
+          "q": "Can I hang a banner from a street lamppost?",
+          "a_html": "<p>Not for business advertising. NYC DOT's street banner program is limited to street lampposts and civic or cultural messages, and commercial advertising is not permitted. A banner for a store or a sale belongs on your own building or site, within the city's sign rules.</p>"
+        },
+        {
+          "q": "How do I keep a banner from tearing in the wind?",
+          "a_html": "<p>Choose mesh where wind is heavy, add tie-down points along all edges, and space the grommets close together. Solid vinyl on an open span carries the most wind load. Ask <a href=\"#inquiry\">our team</a> if wind slits suit your site and your material.</p>"
+        },
+        {
+          "q": "Can you print the same banner for several locations?",
+          "a_html": "<p>Yes. Use the same files for each banner, keep one project lead over the order, and ship to each site on a shared plan. Send the location list, sizes, and dates, and we'll lay out the rollout before you approve a proof.</p>"
+        },
+        {
+          "q": "Where can I get custom banners printed and hung in NYC?",
+          "a_html": "<p>Vision Graphics prints custom banners in vinyl, mesh, and fabric for NYC storefronts, events, and job sites. Banners are produced in Salt Lake City, and licensed installation partners handle hanging; one project lead manages the files, proof, and dates. Send the size and hanging spot to start.</p>"
+        }
+      ],
+      "doc_section": 10
+    },
+    {
+      "type": "inquiry",
+      "h2": "Ready to Plan Your Banner?",
+      "intro_html": "<p>Send the size, material, quantity, and where it will hang, plus your files or a sketch. Our team follows up with questions, a proof, and a quote.</p>",
+      "doc_section": 11
+    }
+  ]
+}

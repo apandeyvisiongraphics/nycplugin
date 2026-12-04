@@ -226,7 +226,8 @@ def build_testimonials(blocks, h2, ctx):
     for b in blocks:
         if is_note(b) or is_image(b):
             continue
-        m = re.match(r'^(.*[.!?])\s+([A-Z][\w’\'.-]+(?:\s+[A-Z][\w’\'.-]+)+),\s*([^,]+),\s*(.+?)\.?$', b['text'], re.S)
+        # A quote may be wrapped in quote marks ("…" or “…”); the template adds its own, so they are dropped.
+        m = re.match(r'^["“]?(.*[.!?])["”]?\s+([A-Z][\w’\'.-]+(?:\s+[A-Z][\w’\'.-]+)+),\s*([^,]+),\s*(.+?)\.?$', b['text'], re.S)
         if m:
             items.append({'quote': m.group(1), 'name': m.group(2), 'role': m.group(3).strip(), 'company': m.group(4).strip()})
         else:
@@ -265,7 +266,12 @@ def numbered_heads(blocks):
     """True when the section's H3/H4 headings are numbered steps "1. …", "2. …" (3 or more, in order)."""
     heads = [b for b in blocks if b['tag'] in ('h3', 'h4')]
     nums = [STEP_HEAD.match(b['text']) for b in heads]
-    return len(heads) >= 3 and all(nums) and [int(m.group(1)) for m in nums] == list(range(1, len(heads) + 1))
+    # Unnumbered headings after the last step (e.g. "Building Requirements", "Timing") are notes below the steps.
+    k = len(nums)
+    while k and not nums[k - 1]:
+        k -= 1
+    nums = nums[:k]
+    return len(nums) >= 3 and all(nums) and [int(m.group(1)) for m in nums] == list(range(1, len(nums) + 1))
 
 
 def build_steps(sec, ctx):
@@ -281,6 +287,11 @@ def build_steps(sec, ctx):
             title = re.sub(r'^\s*<strong>(.*)</strong>\s*$', r'\1', b['html'], flags=re.S)  # a heading is bold already
             body = ['<h3>%s</h3>' % ctx.links(STEP_HEAD.sub('', title, count=1))]
             steps.append(body)
+        elif b['tag'] in ('h3', 'h4') and steps:
+            # An unnumbered heading after the steps starts a note shown below the steps (copy unchanged).
+            body = None
+            title = re.sub(r'^\s*<strong>(.*)</strong>\s*$', r'\1', b['html'], flags=re.S)
+            after.append({'tag': 'h3', 'html': title})
         elif body is not None and b['tag'] == 'p':
             body.append('<p>%s</p>' % ctx.links(b['html']))
         elif b['tag'] == 'li':
@@ -290,8 +301,16 @@ def build_steps(sec, ctx):
         else:
             intro.append(b)
     steps = [''.join(x) if isinstance(x, list) else x for x in steps]
+    after_html, run = '', []
+    for b in after + [None]:
+        if b is None or b['tag'] == 'h3':
+            after_html += html_of(run, ctx); run = []
+            if b is not None:
+                after_html += '<h3>%s</h3>' % ctx.links(b['html'])
+        else:
+            run.append(b)
     return [prune({'type': 'process-steps', 'h2': heading(sec['label']), 'intro_html': html_of(intro, ctx), 'steps': steps,
-                   'after_html': html_of(after, ctx), 'image': img})]
+                   'after_html': after_html, 'image': img})]
 
 
 def build_content(sec, ctx):
