@@ -112,6 +112,458 @@
     "notes": "",
     "caption": ""
   },
+  "nyc-ada-signs-brand-01": {
+    "page": "/nyc/ada-signs/",
+    "section": "brand",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Office floor plan on a staging table beside stacks of small sign plates sorted with colored paper tags",
+    "prompt": "Photorealistic photograph, 3:2, of a staging table in a bright workroom with a printed office floor plan (abstract lines, no readable text) held flat by a tape measure, beside neat stacks of small sign plates sorted by abstract colored paper tags, and a clipboard. Soft overhead daylight, pale wood table and gray palette with natural color on the colored tags. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-ada-signs-hero-01": {
+    "page": "/nyc/ada-signs/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Office corridor with a row of matching tactile room signs beside pale wood doors and a visitor touching one sign",
+    "prompt": "Photorealistic wide photograph, 16:9, of a bright office corridor in soft daylight, with a row of four identical matte room signs mounted at the same height beside pale wood doors, and a visitor in a gray coat touching one sign with her fingertips (abstract symbols, no readable text). Warm white walls, pale oak, and a soft gray palette, with natural color on the visitor's scarf. Camera at eye level, subjects in the central 60%, calm space at upper right. No logos, no blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-ada-signs-installation-01": {
+    "page": "/nyc/ada-signs/",
+    "section": "installation",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Installer setting a small rectangular sign onto a marked spot beside an office door while a colleague holds a paper template",
+    "prompt": "Photorealistic photograph, 3:2, of an installer in a work apron setting a small rectangular sign onto a marked spot on a wall beside a solid office door, a tape measure hanging from the installer's belt and a colleague holding a paper template flat, in a quiet suite with soft daylight. Warm white wall, pale oak door and gray carpet palette with natural color on the colleague's mustard sleeve. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-ada-signs-projects-01": {
+    "page": "/nyc/ada-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Blade Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Blade Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-ada-signs-projects-02": {
+    "page": "/nyc/ada-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Blade Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Blade Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-ada-signs-projects-03": {
+    "page": "/nyc/ada-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Blade Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Blade Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-ada-signs-projects-04": {
+    "page": "/nyc/ada-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Blade Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Blade Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-ada-signs-requirements-01": {
+    "page": "/nyc/ada-signs/",
+    "section": "requirements",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Stairwell landing with a small tactile sign mounted on the latch side of a painted steel stair door",
+    "prompt": "Photorealistic photograph, 3:2, of a residential building stairwell landing with a heavy painted steel stair door and a small rectangular sign mounted on the wall at the latch side at a comfortable hand height (abstract symbol, no readable text), a resident with a stroller passing by in soft daylight from a window. Concrete, painted steel, and warm gray palette with natural color on the stroller blanket. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-ada-signs-sign-types-01": {
+    "page": "/nyc/ada-signs/",
+    "section": "sign-types",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Hand holding a matte white sign plate against a painted wall beside an oak door to compare colors, with paint swatches nearby",
+    "prompt": "Photorealistic close photograph, 3:2, of a hand holding a small matte white sign plate against a painted wall beside a pale oak door to compare the plate's color with the wall, with a fan of paint swatches resting on a nearby ledge. Soft window light, warm white, oak and gray palette with natural color on a sage swatch. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-banners-hero-01": {
+    "page": "/nyc/banners/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Corner hardware store with a wide printed banner tied along the upper brick facade and the owner looking up at it from the sidewalk",
+    "prompt": "Photorealistic wide photograph, 16:9, of a corner hardware store on a bright morning, with a wide printed banner of abstract color blocks (no readable text) tied along the upper brick facade and a store owner on the sidewalk holding a coffee and looking up at it. Red brick, galvanized steel, and a warm gray palette with natural color on the owner's work apron. Camera at eye level, subjects in the central 60%, calm sidewalk at lower right. No logos, no blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-banners-installation-01": {
+    "page": "/nyc/banners/",
+    "section": "installation",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Installer on a stepladder tying a printed banner to a shop entrance railing while a colleague holds the lower corner",
+    "prompt": "Photorealistic photograph, 3:2, of an installer on a stepladder tying a printed banner (abstract color blocks, no readable text) to a metal railing at a shop entrance with zip ties, while a colleague at ground level holds the banner's lower corner steady, in soft midday light. Light brick, black steel railing, and warm gray palette with natural color on the colleague's orange vest. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-banners-materials-01": {
+    "page": "/nyc/banners/",
+    "section": "materials",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Hands holding a perforated mesh banner sample and a smooth vinyl sample up to a window so daylight shows through the mesh",
+    "prompt": "Photorealistic photograph, 3:2, of two hands holding a sample of perforated mesh banner and a sample of smooth vinyl up to a window so daylight shows through the mesh holes, on a bright studio table with a small stack of other samples (abstract color blocks, no readable text). Warm oak, white. and gray palette with natural color on a teal tape measure. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-banners-projects-01": {
+    "page": "/nyc/banners/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Banner Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Banner Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-banners-projects-02": {
+    "page": "/nyc/banners/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Banner Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Banner Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-banners-projects-03": {
+    "page": "/nyc/banners/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Banner Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Banner Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-banners-projects-04": {
+    "page": "/nyc/banners/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Banner Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Banner Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-banners-types-01": {
+    "page": "/nyc/banners/",
+    "section": "types",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Gloved hands setting a metal grommet into the hemmed edge of a printed vinyl banner on a workbench",
+    "prompt": "Photorealistic close photograph, 3:2, of a worker's gloved hands setting a metal grommet into the hemmed edge of a printed vinyl banner (abstract color blocks, no readable text) with a hand grommet tool on a clean workbench, with a coiled length of rope beside it. Soft overhead daylight, pale wood bench and gray palette with natural color on the rope. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-banners-uses-01": {
+    "page": "/nyc/banners/",
+    "section": "uses",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Construction site plywood fence with a large printed panel beside a green sidewalk shed",
+    "prompt": "Photorealistic photograph, 3:2, of a city construction site seen from the sidewalk in daylight, with a plywood fence carrying a large flat printed panel of abstract color blocks (no readable text), a green sidewalk shed along the building edge, and two workers in vests walking past. Concrete, plywood, and steel palette with natural color on one worker's hard hat. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-blade-signs-hero-01": {
+    "page": "/nyc/blade-signs/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Shopping block with round, arched and rectangular blade signs projecting at staggered heights over the sidewalk",
+    "prompt": "Photorealistic wide photograph, 16:9, of a pedestrian's view along a busy shopping block in mid-morning light, with three blade signs of different shapes (round, arched and rectangular, abstract icons, no readable text) projecting at staggered heights over the sidewalk from brick and limestone storefronts, and a few people walking below. Warm brick, limestone, and gray palette with natural color on the round sign's painted edge. Camera at eye level, subjects in the central 60%, calm space at upper right. No logos, no blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-blade-signs-installation-01": {
+    "page": "/nyc/blade-signs/",
+    "section": "installation",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Installer on a mobile work platform lifting a flat blade sign toward a bracket while a colleague steadies a guide rope",
+    "prompt": "Photorealistic photograph, 3:2, of an installer in a harness on a narrow mobile work platform lifting a flat blade sign toward a bracket at a first-floor lintel, while a colleague on the sidewalk steadies a guide rope and a traffic cone marks the pavement. Midday light, brick, galvanized steel, and warm gray palette with natural color on the cone. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-blade-signs-lighting-01": {
+    "page": "/nyc/blade-signs/",
+    "section": "lighting",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Florist's limestone shopfront at dusk with a softly lit round double-sided blade sign above buckets of flowers",
+    "prompt": "Photorealistic photograph, 3:2, of a florist's limestone shopfront at dusk with a round double-sided blade sign (abstract flower icon, no readable text) softly lit by a small concealed fixture, buckets of cut stems on the sidewalk below and warm window light behind. Limestone, deep green and warm gray palette with natural color on the flowers. Camera at eye level, subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-blade-signs-sizing-01": {
+    "page": "/nyc/blade-signs/",
+    "section": "sizing",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Full-size cardboard mockup of an arched blade sign leaning against a brick wall with a tape measure stretched across it",
+    "prompt": "Photorealistic photograph, 3:2, of a full-size cardboard mockup of an arched blade sign leaning against a brick wall in a bright workshop, with a long tape measure stretched across it and a rolled paper shop drawing (abstract lines, no readable text) on a nearby stool. Soft window light, red brick, pale cardboard, and a gray palette with natural color on a yellow pencil resting on the stool. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-blade-signs-types-01": {
+    "page": "/nyc/blade-signs/",
+    "section": "types",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Black steel scroll bracket bolted to a stone pier beside a shop entrance, with a level on the arm and a gloved hand tightening a bolt",
+    "prompt": "Photorealistic close photograph, 3:2, of a black steel scroll bracket bolted to a plain stone pier beside a shop entrance, with a small brass level resting on the arm and a gloved hand tightening a lag bolt with a socket wrench, a flat blank panel waiting below on a padded cart. Soft overcast light, limestone and charcoal palette with natural color on the level's brass edge. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-brooklyn-hero-01": {
+    "page": "/nyc/brooklyn/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Converted brick warehouse courtyard with tall arched windows and a flat steel sign plate beside the entrance, with a cyclist wheeling a bike toward the door",
+    "prompt": "Photorealistic wide photograph, 16:9, of a converted brick warehouse courtyard in mid-morning light, with tall arched windows, a flat steel plate beside a double entrance door (abstract, no readable text) and a cyclist wheeling a bike toward the door. Rust-brown brick, pale concrete and weathered steel palette with natural color on the cyclist's jacket. Camera at eye level, subjects in the central 60%, calm open space at upper right. No logos, no blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-brooklyn-neighborhoods-01": {
+    "page": "/nyc/brooklyn/",
+    "section": "neighborhoods",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Tree-lined brownstone street in autumn with a corner cafe and a slim bracket blade sign above a painted green door",
+    "prompt": "Photorealistic photograph, 3:2, of a tree-lined brownstone street in autumn afternoon light, with a corner cafe on the ground floor, a slim bracket blade sign (abstract shape, no readable text) projecting above a painted green door and two neighbors chatting on the stoop. Warm brownstone, golden leaves, and gray slate palette with natural color on one neighbor's scarf. Subjects in the central 60%. No readable text, logos, or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-brooklyn-permits-01": {
+    "page": "/nyc/brooklyn/",
+    "section": "permits",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Studio desk by a tall window with a printed storefront elevation drawing, a scale ruler, a laptop and color sample cards",
+    "prompt": "Photorealistic photograph, 3:2, of a bright studio desk by a tall window with a printed elevation drawing of a storefront (abstract lines, no readable text), a clear plastic scale ruler, a laptop showing a blank gray screen, and a pencil beside a small stack of color sample cards. Soft north light, a pale wood desk, and a warm gray palette with natural color on a sage-green notebook. Camera slightly above, subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-brooklyn-process-01": {
+    "page": "/nyc/brooklyn/",
+    "section": "process",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Installer on a stepladder fixing a metal bracket to a brick wall beside a shop door while a colleague holds a flat sign panel",
+    "prompt": "Photorealistic photograph, 3:2, of one installer on a stepladder fixing a metal bracket to a brick wall beside a shop door while a colleague holds a flat sign panel steady below, in mid-morning light on a quiet side street. Both wear work aprons and gloves. Red brick, galvanized steel, and a warm gray palette, with natural color on a colleague's orange safety cap. Subjects in the central 60%. No readable text, logos, or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-brooklyn-projects-01": {
+    "page": "/nyc/brooklyn/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Brooklyn Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Brooklyn Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-brooklyn-projects-02": {
+    "page": "/nyc/brooklyn/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Brooklyn Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Brooklyn Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-brooklyn-projects-03": {
+    "page": "/nyc/brooklyn/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Brooklyn Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Brooklyn Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-brooklyn-projects-04": {
+    "page": "/nyc/brooklyn/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Brooklyn Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Brooklyn Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-brooklyn-signs-01": {
+    "page": "/nyc/brooklyn/",
+    "section": "signs",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Sample plates of cut metal and acrylic in different finishes laid in a row on a wooden worktable with a tape measure and a rolled elevation drawing",
+    "prompt": "Photorealistic photograph, 3:2, of a wide wooden worktable by a window in soft overcast light, with four sample plates of cut metal and acrylic in different finishes laid in a row, a steel tape measure and a rolled paper elevation (abstract lines, no readable text). A designer's hand rests on one sample. Warm oak, brushed steel, and cream palette with natural color on a terracotta mug. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
   "nyc-channel-letter-signs-construction-01": {
     "page": "/nyc/channel-letter-signs/",
     "section": "construction",
@@ -1056,6 +1508,133 @@
     "notes": "",
     "caption": ""
   },
+  "nyc-large-format-printing-services-finishing-01": {
+    "page": "/nyc/large-format-printing-services/",
+    "section": "finishing",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Finisher trimming the edge of a mounted print with a straight edge and blade on a cutting table",
+    "prompt": "Photorealistic close photograph, 3:2, of a finisher's hands trimming the edge of a mounted print (abstract color blocks, no readable text) with a long straight edge and a blade on a clean cutting table, with a stack of finished panels behind. Soft overhead daylight, a pale maple table, and a gray palette with natural color on a green cutting mat. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-large-format-printing-services-hero-01": {
+    "page": "/nyc/large-format-printing-services/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Wide-format printer feeding a broad color print in a clean production bay while an operator checks the edge of the output",
+    "prompt": "Photorealistic wide photograph, 16:9, of a clean print production bay in soft daylight, with a wide-format printer feeding a broad sheet of abstract color-field print (no readable text) and an operator in a gray apron checking the edge of the output. Pale concrete floor, light steel and warm gray palette with natural color on the operator's gloves. Camera at eye level, subjects in the central 60%, calm space at upper left. No logos, no blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-large-format-printing-services-installation-01": {
+    "page": "/nyc/large-format-printing-services/",
+    "section": "installation",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Installer smoothing a large color-field wall graphic onto an office wall while a colleague holds a level",
+    "prompt": "Photorealistic photograph, 3:2, of an installer in a work apron smoothing a large abstract color-field wall graphic (no readable text) onto a smooth interior wall in a bright open office, with a second panel waiting on a rolling cart and a colleague holding a level. Soft daylight, pale plaster and light wood palette with natural color on the cart's orange handle. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-large-format-printing-services-ordering-01": {
+    "page": "/nyc/large-format-printing-services/",
+    "section": "ordering",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Two colleagues reviewing a long unrolled proof sheet on a large table, one holding a printed color chart",
+    "prompt": "Photorealistic photograph, 3:2, of two colleagues leaning over a long unrolled proof sheet of abstract color blocks (no readable text) on a large table in a bright office, one pointing at a corner while the other holds a printed color chart. Soft window light, pale wood and warm gray palette with natural color on a mustard cardigan. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-large-format-printing-services-products-01": {
+    "page": "/nyc/large-format-printing-services/",
+    "section": "products",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Row of printed materials on a studio table: paper poster, rolled adhesive vinyl, fabric panel, foam board and rigid composite panel",
+    "prompt": "Photorealistic photograph, 3:2, of a long table in a bright studio with rolls and swatches of printed materials laid in a row: a paper poster, a rolled adhesive vinyl, a woven fabric panel, a white foam board and a rigid composite panel, all with abstract color blocks (no readable text). A designer's hand rests on the fabric. Warm oak, white, and gray palette with natural color on a coral swatch. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-large-format-printing-services-projects-01": {
+    "page": "/nyc/large-format-printing-services/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Large Format Printing Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Large Format Printing Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-large-format-printing-services-projects-02": {
+    "page": "/nyc/large-format-printing-services/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Large Format Printing Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Large Format Printing Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-large-format-printing-services-projects-03": {
+    "page": "/nyc/large-format-printing-services/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Large Format Printing Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Large Format Printing Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-large-format-printing-services-projects-04": {
+    "page": "/nyc/large-format-printing-services/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Large Format Printing Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Large Format Printing Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
   "nyc-lobby-sign-cost-nyc-certificate-of-insurance-01": {
     "page": "/nyc/resources/lobby-sign-cost-nyc/",
     "section": "certificate-of-insurance",
@@ -1661,6 +2240,133 @@
     "alt": "Two monitors comparing a sharp vector logo with a lower-resolution version of the same logo",
     "prompt": "",
     "notes": "From the blog doc: images/image5.jpg",
+    "caption": ""
+  },
+  "nyc-restaurants-areas-01": {
+    "page": "/nyc/restaurants/",
+    "section": "areas",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Small restaurant dining room with a long hand-painted style leaf graphic on the feature wall above banquette seating",
+    "prompt": "Photorealistic photograph, 3:2, of a small restaurant dining room at midday with a long feature wall carrying an abstract hand-painted style graphic of simple leaf shapes (no readable text) above a row of banquette seats, a server setting a table and sunlight across wooden floorboards. Warm timber, cream plaster and olive palette with natural color on the server's apron. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-restaurants-hero-01": {
+    "page": "/nyc/restaurants/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Corner restaurant in early evening with warm light in the front windows and a slim bracket blade sign over the door",
+    "prompt": "Photorealistic wide photograph, 16:9, of a corner restaurant in early evening, seen from across the street, with warm light glowing through large front windows, a slim bracket blade sign (abstract shape, no readable text) over the door and a couple walking past on the sidewalk: brick, dark wood, and brass palette with natural color on one walker's umbrella. Camera at eye level, subjects in the central 60%, calm open sidewalk at lower left. No logos, no blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-restaurants-menu-boards-01": {
+    "page": "/nyc/restaurants/",
+    "section": "menu-boards",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Cafe worker sliding a printed insert into a slim metal-framed menu board beside a coffee counter",
+    "prompt": "Photorealistic close photograph, 3:2, of a cafe worker's hands sliding a printed insert (abstract blocks of lines, no readable text) into a slim metal-framed menu board mounted on a pale wall beside a coffee counter, in soft morning light. Brushed steel, warm white and walnut palette with natural color on a ceramic cup. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-restaurants-opening-01": {
+    "page": "/nyc/restaurants/",
+    "section": "opening",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Project lead measuring a bare plaster wall in a restaurant under renovation, with an elevation drawing taped to the wall",
+    "prompt": "Photorealistic photograph, 3:2, of an unfinished restaurant space under renovation, with bare plaster walls, a taped-up paper elevation drawing (abstract lines, no readable text) and a project lead in a light jacket measuring a wall beside an installer holding a tape measure end. Soft window light; a palette of pale plaster, raw timber, and galvanized steel with natural color on a clipboard. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-restaurants-permits-01": {
+    "page": "/nyc/restaurants/",
+    "section": "permits",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Restaurant front door with a cut vinyl pattern on the glass and a small card mounted beside the door at eye height",
+    "prompt": "Photorealistic photograph, 3:2, of a restaurant front door seen from the sidewalk at midday, with a cut vinyl pattern (abstract, no readable text) on the glass, a small blank square card mounted beside the door at eye height and a delivery cyclist passing in soft focus. Painted dark-green door, brick and warm stone palette with natural color on the cyclist's jacket. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-restaurants-projects-01": {
+    "page": "/nyc/restaurants/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Restaurant Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Restaurant Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-restaurants-projects-02": {
+    "page": "/nyc/restaurants/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Restaurant Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Restaurant Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-restaurants-projects-03": {
+    "page": "/nyc/restaurants/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Restaurant Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Restaurant Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-restaurants-projects-04": {
+    "page": "/nyc/restaurants/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Four image slots, real photos only, no AI images. Choose any Restaurant Sign projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose any Restaurant Sign projects from other locations. Remove section if no project images are available.",
     "caption": ""
   },
   "nyc-school-signs-areas-01": {
