@@ -1,0 +1,224 @@
+{
+  "route": "/nyc/blade-signs/",
+  "source": "VGNYCLandingPages2312.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Blade Signs for NYC Storefronts",
+      "lead_html": "<p>A blade sign is a rigid sign mounted at a right angle to a building, visible along the sidewalk.</p><p>Vision Graphics makes custom blade signs in Salt Lake City and installs them through licensed partners. One project lead manages design, bracket details, permit questions, and the schedule.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
+      "image": "nyc-blade-signs-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Bracket Details",
+          "text": "Wall and mount checks",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        },
+        {
+          "title": "Permit Guidance",
+          "text": "DOB and LPC basics",
+          "icon": "check"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "features-grid",
+      "h2": "Types of Blade Signs",
+      "intro_html": "<p>Blade signs, also called projecting signs or bracket signs, hang from an arm so people see them along the block. Blade signs in NYC come in four main builds, and the double-sided option applies to any of them.</p>",
+      "items": [
+        {
+          "title": "Flat Panel",
+          "html": "<p>A flat panel blade sign is a rigid panel with printed or cut graphics, which makes it the simplest build. It puts a light load on the wall. Ask our team which panel materials fit your block. See <a href=\"/nyc/storefront-signs/\">storefront signs in NYC</a>.</p>"
+        },
+        {
+          "title": "Lit Cabinet",
+          "html": "<p>A lit cabinet holds LED lighting behind a translucent face, so the sign glows after dark. It needs electrical work and its own permit. Landmark districts limit internally lit bracket signs, so a lit blade sign on a historic block may need a different build.</p>"
+        },
+        {
+          "title": "Dimensional Letters",
+          "html": "<p>Dimensional letters stand off the sign face, adding depth in daylight. Historic districts allow applied or pin-mounted lettering on bracket signs, and total thickness is capped at 3 inches with raised lettering. Ask our team how the depth affects weight and mounting.</p>"
+        },
+        {
+          "title": "Custom Shape",
+          "html": "<p>A custom shape follows a logo outline, such as a circle, an arch, or a key. Landmark districts allow novelty shapes if they stay inside the area limits.</p>"
+        },
+        {
+          "title": "Double-Sided Signs",
+          "html": "<p>A double-sided sign shows the message from both directions along the block, like the hanging signs seen on busy shopping streets. In most commercial districts, zoning lets double- or multi-faceted signs project farther than single-faced ones.</p>"
+        }
+      ],
+      "image": "nyc-blade-signs-types-01",
+      "after_html": "<p>Blade signs often pair with a wall sign. For letters on the facade, see <a href=\"/nyc/channel-letter-signs/\">channel letter signs</a>.</p>",
+      "doc_section": 3
+    },
+    {
+      "type": "features-grid",
+      "h2": "What Decides Your Blade Sign's Size and Projection",
+      "intro_html": "<p>Three things decide the size and projection of a blade sign: the zoning district, landmark status, and lighting. These are the city's limits, and your address decides which ones apply.</p><table><thead><tr><th>Rule</th><th>Where it applies</th><th>Limit</th></tr></thead><tbody><tr><td>Zoning projection (ZR 32-652)</td><td>Most commercial districts (C1 to C5, most C6, C7, C8)</td><td>Up to 18 inches across the street line for double- or multi-faceted signs, 12 inches for other signs</td></tr><tr><td>Zoning projection (ZR 32-651)</td><td>C6-5 and C6-7 districts</td><td>Up to 8 feet</td></tr><tr><td>Zoning projection (ZR 42-641)</td><td>M1 to M3 districts</td><td>12 inches, or 18 for double- or multi-faceted signs, with a larger allowance in a few M1 districts</td></tr><tr><td>LPC staff approval</td><td>Commercial historic districts</td><td>Up to 18 x 24 inches, projecting up to 18 inches</td></tr><tr><td>LPC staff approval</td><td>Residential historic districts</td><td>Up to 12 x 18 inches, projecting up to 12 inches</td></tr><tr><td>LPC staff approval</td><td>Manufacturing historic districts</td><td>Up to 24 x 36 inches, projecting up to 40 inches</td></tr></tbody></table><p>Rules change, and exceptions exist, so send the address and our team looks up the rules before design starts.</p>",
+      "items": [
+        {
+          "title": "Zoning District",
+          "html": "<p>Zoning sets how far a sign may cross the street line and caps total sign area and height by district. The district depends on the lot, so look it up on the city's ZoLa map or send the address and our team looks up the rules before design starts.</p>"
+        },
+        {
+          "title": "Landmark Districts",
+          "html": "<p>In a historic district, the Landmarks Preservation Commission may review the sign. Staff can approve a bracket sign that meets its criteria, with one sign per storefront and corner storefronts sometimes allowed two.</p><p>Neon and vividly bright colors are not permitted. A proposal outside the criteria may go to a public hearing. See <a href=\"/nyc/brooklyn/\">Brooklyn signs</a> and <a href=\"/nyc/manhattan/\">Manhattan signs</a> for the blocks where this comes up most. Blade signs in Manhattan's historic districts follow the same staff criteria.</p>"
+        },
+        {
+          "title": "Mounting Height",
+          "html": "<p>In historic districts, the bracket goes below the second story, on a plain masonry, wood, or metal pier or inside the storefront opening, except on cast iron. Our team checks the wall and the clearance over the sidewalk from your photos and measurements.</p>"
+        }
+      ],
+      "image": "nyc-blade-signs-sizing-01",
+      "doc_section": 4
+    },
+    {
+      "type": "cta-band",
+      "h2": "Ready to Plan Your Blade Sign?",
+      "html": "<p>Send the address, a photo of the wall, and any bracket already there, plus your logo. Our team writes back with questions, a proof, and a quote.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "image-text",
+      "h2": "Lit and Non-Lit Blade Signs",
+      "html": "<p>A lit blade sign draws the eye after dark, while a non-lit one simplifies permits and upkeep. The table shows what changes.</p><table><thead><tr><th>Factor</th><th>Non-lit</th><th>Lit</th></tr></thead><tbody><tr><td>Look</td><td>Reads in daylight and shows the sign's finish</td><td>Glows after dark</td></tr><tr><td>Permits</td><td>DOB sign permit unless painted or about six square feet and unlit</td><td>Sign permit, a separate electrical permit, and an annual illuminated sign permit may apply when it extends past the building line</td></tr><tr><td>Landmark districts</td><td>Staff can review</td><td>Staff cannot approve internally lit bracket signs, though concealed or small discrete lighting may qualify</td></tr><tr><td>Upkeep</td><td>Cleaning</td><td>Lamps and power</td></tr></tbody></table><p>A lit sign suits a business that trades into the evening. In a historic district, concealed lighting may keep a sign readable at night where internal lighting isn't approved. Restaurants and bars often choose lit signs. See <a href=\"/nyc/restaurants/\">restaurant signs in NYC</a>.</p>",
+      "image": "nyc-blade-signs-lighting-01",
+      "doc_section": 5
+    },
+    {
+      "type": "features-grid",
+      "h2": "Permits, Brackets and Installation",
+      "intro_html": "<p>A projecting sign permit in NYC depends on the sign's size, lighting, and weight, and on how it attaches. This section covers what the city may require and how the work is planned.</p>",
+      "items": [
+        {
+          "title": "DOB Sign Permit",
+          "html": "<p>DOB generally requires a sign permit. A painted sign that is about six square feet or less and unlit may need none. A sign attached to a structure may also need an alteration permit, and a lit sign also needs its own electrical permit.</p><p>A lit sign that extends past the building line may also need an annual illuminated sign permit. Ask our team who would file for the sign at your address.</p>"
+        },
+        {
+          "title": "Brackets and Wall Mounting",
+          "html": "<p>The building code sets attachment rules, such as bolts or lag screws with expansion shields and no staples or nails.</p><p>Signs over 30 square feet per face need at least two supports on each side. The wall decides the bracket, so our team checks it from photos before design.</p>"
+        },
+        {
+          "title": "Existing Brackets",
+          "html": "<p>A sturdy bracket may take a new panel, but its anchors, load, and condition decide that. Send photos of the wall and the arm, and our team checks what can be reused.</p>"
+        },
+        {
+          "title": "Installation",
+          "html": "<p>Licensed installation partners handle the install, and the project lead sets the date around building access. The city's sign hanger rule exempts signs up to 75 square feet and 25 pounds, and a hanger can support up to 150 square feet and 300 pounds. A hanger must be installed at a place of business in New York City. For the wider process, see <a href=\"/nyc/sign-installation/\">sign installation in NYC</a>.</p>"
+        },
+        {
+          "title": "Timing",
+          "html": "<p>These are planning ranges, not a quote. A dimensional or metal blade sign takes about 2 to 4 weeks, and a lit exterior sign about 3 to 5 weeks plus DOB review. Freight from Salt Lake City comes on top.</p>"
+        }
+      ],
+      "image": "nyc-blade-signs-installation-01",
+      "after_html": "<p>Local Law 15 of 2026 pauses some sign violations through Feb. 8, 2028, and offers help to owners through Aug. 7, 2028. The dates are rechecked before publishing.</p>",
+      "doc_section": 6
+    },
+    {
+      "type": "rich-text",
+      "h2": "What a Blade Sign Costs",
+      "html": "<p>Price depends on size, material, lighting, the bracket, permit scope, and how hard the spot is to reach. A small flat panel on an existing bracket sits at one end, and a large lit sign with a new bracket sits at the other.</p><p>Our team quotes each job based on its details, and a proof shows the finished size before you approve. For a wider view, see <strong>storefront sign cost in NYC</strong>.</p>",
+      "doc_section": 7
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "They checked our wall from photos and the sign hung straight the first time.",
+          "name": "Ingrid Solberg",
+          "role": "Owner",
+          "company": "Solberg Florals"
+        },
+        {
+          "quote": "The proof showed the sign at its real size beside our door, so there were no surprises.",
+          "name": "Callum Ofori-Reyes",
+          "role": "Owner",
+          "company": "Ofori Wine Merchants"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 9
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "What is a blade sign?",
+          "a_html": "<p>A blade sign is a rigid sign mounted at a right angle to a building facade, so people see it along the sidewalk. It is also called a projecting sign or a bracket sign. The sign hangs from an arm, and the panel may be flat, shaped, lit, or double-sided.</p>"
+        },
+        {
+          "q": "Do I need a permit for a blade sign in NYC?",
+          "a_html": "<p>Usually yes. DOB generally requires a sign permit unless the sign is painted, unlit, and about six square feet or less. A lit sign needs an electrical permit, and a landmark building needs LPC approval. Ask <a href=\"#inquiry\">our team</a> who would file for a projecting sign at your address.</p>"
+        },
+        {
+          "q": "How far can a blade sign project?",
+          "a_html": "<p>In most commercial districts, a sign may project up to 18 inches across the street line if it is double- or multi-faceted, and 12 inches for other signs. C6-5 and C6-7 districts allow up to 8 feet. Historic districts add staff limits of 12 to 40 inches, so send the address to <a href=\"#inquiry\">our team</a>.</p>"
+        },
+        {
+          "q": "Can a blade sign be lit?",
+          "a_html": "<p>Often, yes. A lit blade sign needs a separate electrical permit, and an annual illuminated sign permit may apply when it extends past the building line. In a historic district, LPC staff cannot approve an internally lit bracket sign, though concealed or small discrete lighting may qualify.</p>"
+        },
+        {
+          "q": "Single or double-sided?",
+          "a_html": "<p>A double-sided sign shows the message from both directions along the block, and zoning lets a double- or multi-faceted sign project farther than a single-faced one in most commercial districts. A single-sided sign can also be mounted flush to the wall. Tell <a href=\"#inquiry\">our team</a> where people approach from.</p>"
+        },
+        {
+          "q": "Can you reuse my existing bracket?",
+          "a_html": "<p>Sometimes. A sturdy bracket may support a new panel, but its anchors, load, and condition will determine that. Send photos of the wall and the arm to <a href=\"#inquiry\">our team</a>, and they'll check what we can reuse.</p>"
+        },
+        {
+          "q": "Can I hang a blade sign in a landmark district?",
+          "a_html": "<p>Yes, with LPC approval. Staff can approve a bracket sign that meets its criteria: one per storefront, hung below the second story, within the size and thickness limits. Internally lit signs and neon colors are not approved at staff level. Larger changes may go to a public hearing.</p>"
+        },
+        {
+          "q": "How big can a blade sign be?",
+          "a_html": "<p>Limits depend on the building. In historic districts, LPC staff limits run from 12 x 18 inches in residential districts to 18 x 24 in commercial and 24 x 36 in manufacturing districts, with a 2-inch thickness cap. Elsewhere, zoning decides, so send the address to <a href=\"#inquiry\">our team</a>.</p>"
+        },
+        {
+          "q": "How long does a blade sign take?",
+          "a_html": "<p>A dimensional or metal blade sign usually takes about 2 to 4 weeks, and a lit exterior sign about 3 to 5 weeks plus DOB review, counted from an approved proof. Freight from Salt Lake City comes on top. These are planning ranges with no price implied, so send your date to <a href=\"#inquiry\">our team</a>.</p>"
+        },
+        {
+          "q": "Who makes blade signs and helps with permits in NYC?",
+          "a_html": "<p>Vision Graphics makes custom blade signs for NYC storefronts, with 60 years in the business, production in Salt Lake City, and installation through licensed partners. One project lead guides the permit questions. Send the address and a photo of the wall to start.</p>"
+        }
+      ],
+      "doc_section": 10
+    },
+    {
+      "type": "inquiry",
+      "h2": "Ready to Plan Your Blade Sign?",
+      "intro_html": "<p>Send the address, a photo of the wall, and any bracket already there, plus your logo. Our team writes back with questions, a proof, and a quote.</p>",
+      "doc_section": 11
+    }
+  ]
+}

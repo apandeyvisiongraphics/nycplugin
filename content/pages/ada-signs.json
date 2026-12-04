@@ -1,0 +1,256 @@
+{
+  "route": "/nyc/ada-signs/",
+  "source": "VGNYCLandingPages2312.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "ADA Signs in NYC",
+      "lead_html": "<p>ADA signs carry raised characters and Grade 2 braille to label permanent rooms, restrooms, and exit doors, mounted within a set height range.</p><p>Vision Graphics makes custom signs in Salt Lake City and installs them through licensed partners. One project lead manages the room list, proofs, and schedule.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
+      "image": "nyc-ada-signs-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Braille and Tactile",
+          "text": "Room, restroom and exit signs",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        },
+        {
+          "title": "One Project Lead",
+          "text": "Room list to install",
+          "icon": "user"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "features-grid",
+      "h2": "Which ADA Signs Your Space Needs",
+      "intro_html": "<p>The 2010 ADA Standards sort signs by job. Some need raised characters and braille, and others need only readable visual characters. ADA signs in NYC follow the same Standards as the rest of the country, and your project's design professional confirms which rules apply to the space.</p>",
+      "items": [
+        {
+          "title": "Room Signs",
+          "html": "<p>Signs that identify permanent rooms and spaces, such as room numbers, room names, and conference rooms, need raised characters and Grade 2 braille where provided.</p><p>The Standards do not require room signs, but any sign provided must follow them. Braille room numbers and names sit on the latch side of the door. See <a href=\"/nyc/door-signs/\">door signs in NYC</a>.</p>"
+        },
+        {
+          "title": "Restroom Signs",
+          "html": "<p>ADA restroom signs follow the same tactile rules, with the pictogram in a field at least 6 inches high and the raised text and braille below it. NYC also has rules for single-occupant restrooms so that the city may call for gender-neutral wording. See <a href=\"/nyc/restroom-signs/\">restroom signs in NYC</a>.</p>"
+        },
+        {
+          "title": "Exit and Stair Signs",
+          "html": "<p>Doors to exit stairs, exit passageways, and exit discharge need tactile signs with raised characters and braille. Exit labels elsewhere in the building need visual characters only, meaning a non-glare finish, contrast, and legible lettering. Tactile exit signs belong on the room list from the start.</p>"
+        },
+        {
+          "title": "Directional and Informational Signs",
+          "html": "<p>Signs that point to a room or give information need a non-glare finish, contrast, and legible characters, but no braille. Their character height depends on how high they hang and how far away people read them. See <a href=\"/nyc/wayfinding-signs/\">wayfinding signs in NYC</a>.</p>"
+        },
+        {
+          "title": "Entrance Signs and Exempt Signs",
+          "html": "<p>Building addresses, directories, occupant names and company names and logos are exempt from these rules. Accessible entrances carry the accessibility symbol, and NYC's Building Code uses its own dynamic version. Where a building has both accessible and inaccessible entrances, the city's guidance calls for signs that point to the nearest accessible one.</p>"
+        }
+      ],
+      "image": "nyc-ada-signs-sign-types-01",
+      "doc_section": 3
+    },
+    {
+      "type": "features-grid",
+      "h2": "ADA Sign Requirements at a Glance",
+      "intro_html": "<p>ADA signage in NYC follows the 2010 ADA Standards, section 703, alongside the city's Building Code accessibility rules. The table lists what the Standards say and states only the standard.</p><table><thead><tr><th>Item</th><th>What the 2010 ADA Standards say</th></tr></thead><tbody><tr><td>Where tactile applies</td><td>Permanent rooms and spaces, restrooms, and exit stairs, exit passageway, and exit discharge doors</td></tr><tr><td>Raised characters</td><td>Uppercase, sans serif, raised at least 1/32 inch, 1/2 to 2 inches tall, and 5/8 inch minimum when they also serve as the visual text</td></tr><tr><td>Grade 2 braille</td><td>Placed below the raised text, at least 3/8 inch from it</td></tr><tr><td>Finish and contrast</td><td>Non-glare finish, with light characters on a dark ground or dark on light</td></tr><tr><td>Mounting height</td><td>Baseline of the lowest tactile character at least 48 inches, and the highest no more than 60 inches above the floor</td></tr><tr><td>Location</td><td>Latch side of a single door, alongside the door, with an 18 x 18-inch clear floor space centered on the characters</td></tr><tr><td>Pictograms</td><td>Field at least 6 inches high, with the raised text and braille below it</td></tr><tr><td>Visual characters</td><td>Height depends on mounting height and reading distance, from 5/8 inch at 40 to 70 inches above the floor</td></tr></tbody></table>",
+      "items": [
+        {
+          "title": "NYC Building Code",
+          "html": "<p>Chapter 11 of the NYC Building Code adds its own accessibility rules. These include the dynamic accessibility symbol on accessible entrances, other required elements, and directional signs to the nearest accessible entrance, toilet, or elevator. Both sets of rules apply, and your design professional reconciles them.</p>"
+        },
+        {
+          "title": "Who Confirms What Applies",
+          "html": "<p>Rules change, and exceptions exist. The design professional or architect on your project confirms what applies, and our team lays out the signs to the specification you approve. The proof lists each sign, including its text, size, and location so that you can review the set before fabrication.</p>"
+        }
+      ],
+      "image": "nyc-ada-signs-requirements-01",
+      "doc_section": 4
+    },
+    {
+      "type": "features-grid",
+      "h2": "ADA Signs That Match Your Brand",
+      "intro_html": "<p>A tactile sign can still look like part of your brand. Finish and contrast rules set the limits, and color, shape, and material work within them.</p>",
+      "items": [
+        {
+          "title": "Materials",
+          "html": "<p>Ask our team which materials suit raised copy and braille, and which finishes keep a non-glare surface. The choice depends on the sign's size, location, and wear. A sample helps, since a finish reads differently on a screen than on a wall.</p>"
+        },
+        {
+          "title": "Color and Contrast",
+          "html": "<p>A brand color can serve as the sign's ground or its characters, as long as it meets contrast and non-glare rules. Send a color sample, and our team lays out options that keep the set readable.</p>"
+        },
+        {
+          "title": "Matching an Existing Set",
+          "html": "<p>If the building already has signs you like, send photos of a few. Our team reviews which of those can carry over, so the new signs read as one set with the old.</p>"
+        }
+      ],
+      "image": "nyc-ada-signs-brand-01",
+      "doc_section": 5
+    },
+    {
+      "type": "cta-band",
+      "h2": "Ready to Plan Your ADA Signs?",
+      "html": "<p>Send the room list or floor plan, photos of the doors, and any signs you want matched. Our team answers with questions first, then a proof and a quote.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "features-grid",
+      "h2": "ADA Sign Packages for Offices, Schools and Buildings",
+      "intro_html": "<p>Sign sets come from a room list. These three project types cover most requests, and each sits within <a href=\"/nyc/interior-signs/\">interior signs in NYC</a>.</p>",
+      "items": [
+        {
+          "title": "Office Fit-Outs",
+          "html": "<p>A fit-out set usually covers suites, conference rooms, restrooms and exit stair doors, with directional signs where people choose a route. ADA signs for offices in Manhattan and Brooklyn follow the same standard, and one room list can carry several floors. See <a href=\"/nyc/office-signs/\">office signs in NYC</a>.</p>"
+        },
+        {
+          "title": "Schools",
+          "html": "<p>A school set adds classroom numbers and names, restrooms and exit doors, with a plan for names that change each year. Corridor directional signs follow the visual rules. See <a href=\"/nyc/school-signs/\">school signs in NYC</a>.</p>"
+        },
+        {
+          "title": "Residential Buildings",
+          "html": "<p>A residential set covers amenity rooms, mechanical rooms, restrooms, and the exit stair doors on each floor. Floor-by-floor lists keep the numbering consistent from the roof to the cellar. For the entry, see <a href=\"/nyc/lobby-signs/\">lobby signs in NYC</a>.</p>"
+        }
+      ],
+      "doc_section": 6
+    },
+    {
+      "type": "process-steps",
+      "h2": "How We Make and Install ADA Signs",
+      "intro_html": "<p>An ADA sign job runs in five steps, and a single project lead follows it from the room list to the install.</p>",
+      "steps": [
+        "<h3>Survey</h3><p>Send the room list or a floor plan, plus photos of the doors and walls. Our team works from your photos and measurements, and asks about anything that looks unusual.</p>",
+        "<h3>Schedule</h3><p>A sign schedule lists each sign's text, size, and location, so we check the set as a whole before anything is made. Names, numbers, and spelling are easiest to fix here.</p>",
+        "<h3>Proof</h3><p>You approve a proof before fabrication. Changes made after approval may move the schedule, so check the proof closely.</p>",
+        "<h3>Fabrication</h3><p>Production takes place in Salt Lake City, and a few specialty items may come from other Vision Graphics sites or trusted partners. The approved proof sets the text, size, and finish, so nothing changes during production.</p>",
+        "<h3>Installation</h3><p>Licensed installation partners mount the signs on a date the project lead sets with the building. For the wider process, see <a href=\"/nyc/sign-installation/\">sign installation in NYC</a>.</p>"
+      ],
+      "after_html": "<h3>Building Requirements</h3><p>Buildings may ask for a certificate of insurance, drawing approval, after-hours work, or a booked freight elevator. Share the building's rules early, so the schedule allows for them.</p><h3>Timing</h3><p>The ranges here are planning figures with no price implied. Office and lobby signs take about 2 to 3 weeks from an approved proof, plus shipping from Salt Lake City. Rush production may be possible, so send your date.</p>",
+      "image": "nyc-ada-signs-installation-01",
+      "doc_section": 7
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-ada-signs-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-ada-signs-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-ada-signs-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-ada-signs-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Projects from other Vision Graphics locations show the range of our signage work. Browse <a href=\"/nyc/projects/\">more sign projects</a>.</p>",
+      "doc_section": 8
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "They worked from our room list and the whole floor arrived as one matching set.",
+          "name": "Adaeze Whitcombe",
+          "role": "Office Manager",
+          "company": "Whitcombe Legal Group"
+        },
+        {
+          "quote": "The proof listed each sign by room, so we caught two name changes before anything was made.",
+          "name": "Bartholomew Nkemelu",
+          "role": "Property Manager",
+          "company": "Nkemelu Court Residences"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 9
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "What makes a sign ADA compliant?",
+          "a_html": "<p>The 2010 ADA Standards set the rules. Tactile signs for permanent rooms and exit doors need raised characters and Grade 2 braille, a non-glare finish with contrast, and a set mounting height. NYC's Building Code adds its own rules, and your project's design professional confirms what applies to your space.</p>"
+        },
+        {
+          "q": "What height do ADA signs go?",
+          "a_html": "<p>The baseline of the lowest tactile character sits at least 48 inches above the floor, and the baseline of the highest is no more than 60 inches. The sign goes on the latch side of the door, with an 18-by-18-inch clear floor space in front of it. Ask <a href=\"#inquiry\">our team</a> to check your doors.</p>"
+        },
+        {
+          "q": "Do all doors need braille?",
+          "a_html": "<p>No. Signs for permanent rooms and spaces need raised characters and braille where provided, as do exit stair, passageway, and discharge doors. Directories, building addresses, occupant names, and temporary signs are exempt. The Standards do not require room signs, but any sign provided must follow them.</p>"
+        },
+        {
+          "q": "Can you match our existing signs?",
+          "a_html": "<p>Often. Send photos of a few existing signs, and <a href=\"#inquiry\">our team</a> will review which parts can carry over: size, color, and layout. Material and finish limits for raised copy and braille may change some details, so the proof shows the result before we make anything.</p>"
+        },
+        {
+          "q": "How fast can you deliver before an opening or inspection?",
+          "a_html": "<p>Office and lobby signs usually take about 2 to 3 weeks from proof approval, plus shipping from Salt Lake City. Rush production may be available on some jobs, so send your opening date and room list to our team, and we'll get back to you with the proof and dates.</p>"
+        },
+        {
+          "q": "Where on the wall does an ADA sign go?",
+          "a_html": "<p>For single doors, place the sign on the latch side, alongside the door. For a double door with one active leaf, place it on the inactive leaf; for one with two active leaves, place it on the wall to the right; if the latch side has no wall space, the nearest adjacent wall works.</p>"
+        },
+        {
+          "q": "Do exit signs need braille?",
+          "a_html": "<p>Only on exit stairs, exit passageway and exit discharge doors, which need tactile signs with raised characters and braille. Exit labels elsewhere in the building need visual characters only, with a non-glare finish and contrast. Ask <a href=\"#inquiry\">our team</a> to mark which doors on your plan need which.</p>"
+        },
+        {
+          "q": "What is Grade 2 braille?",
+          "a_html": "<p>Grade 2 braille is contracted braille, where some letter groups share one cell, so words take less space. The Standards require it on tactile signs, and it sits below the raised text with at least 3/8 inch between them. Unified English Braille is also acceptable.</p>"
+        },
+        {
+          "q": "What do I send to get started?",
+          "a_html": "<p>Send a room list or floor plan, photos of the doors and walls, your logo files, any signs you want matched, and your needed-by date. Upload them through the quote page. <a href=\"#inquiry\">Our team</a> reviews them and replies with questions before a proof is made.</p>"
+        },
+        {
+          "q": "Which NYC sign companies make ADA braille signs for offices?",
+          "a_html": "<p>Vision Graphics makes custom braille room, restroom, and exit signs for NYC offices. The company has produced signs for 60 years, makes them in Salt Lake City, and arranges installation through licensed partners, with one project lead over the room list and proofs. Send a room list to start.</p>"
+        }
+      ],
+      "doc_section": 10
+    },
+    {
+      "type": "inquiry",
+      "h2": "Ready to Plan Your ADA Signs?",
+      "intro_html": "<p>Send the room list or floor plan, photos of the doors, and any signs you want matched. Our team answers with questions first, then a proof and a quote.</p>",
+      "doc_section": 11
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "link_additions": {
+    "large-format-printing-services": [
+      {
+        "text": "Banners",
+        "href": "/nyc/banners/",
+        "bold": true
+      },
+      {
+        "text": "Retractable banners",
+        "href": "/nyc/retractable-banners/",
+        "bold": true
+      },
+      {
+        "text": "Floor graphics",
+        "href": "/nyc/floor-graphics/",
+        "bold": true
+      }
+    ],
+    "banners": [
+      {
+        "text": "Retractable banners",
+        "href": "/nyc/retractable-banners/",
+        "bold": true
+      }
+    ],
+    "blade-signs": [
+      {
+        "text": "channel letter signs",
+        "href": "/nyc/channel-letter-signs/",
+        "bold": true
+      },
+      {
+        "text": "sign installation in NYC",
+        "href": "/nyc/sign-installation/",
+        "bold": true
+      }
+    ]
+  },
+  "slot_keys": {
+    "brooklyn": {
+      "3": "signs",
+      "4": "neighborhoods",
+      "5": "permits",
+      "6": "process"
+    },
+    "restaurants": {
+      "3": "areas",
+      "4": "menu-boards",
+      "6": "opening",
+      "8": "permits"
+    },
+    "large-format-printing-services": {
+      "3": "products",
+      "5": "finishing",
+      "6": "ordering",
+      "7": "installation"
+    },
+    "banners": {
+      "3": "types",
+      "4": "materials",
+      "5": "uses",
+      "7": "installation"
+    },
+    "blade-signs": {
+      "3": "types",
+      "4": "sizing",
+      "5": "lighting",
+      "6": "installation"
+    },
+    "ada-signs": {
+      "3": "sign-types",
+      "4": "requirements",
+      "5": "brand",
+      "7": "installation"
+    }
+  },
+  "alts": {
+    "nyc-brooklyn-hero-01": "Converted brick warehouse courtyard with tall arched windows and a flat steel sign plate beside the entrance, with a cyclist wheeling a bike toward the door",
+    "nyc-brooklyn-signs-01": "Sample plates of cut metal and acrylic in different finishes laid in a row on a wooden worktable with a tape measure and a rolled elevation drawing",
+    "nyc-brooklyn-neighborhoods-01": "Tree-lined brownstone street in autumn with a corner cafe and a slim bracket blade sign above a painted green door",
+    "nyc-brooklyn-permits-01": "Studio desk by a tall window with a printed storefront elevation drawing, a scale ruler, a laptop and color sample cards",
+    "nyc-brooklyn-process-01": "Installer on a stepladder fixing a metal bracket to a brick wall beside a shop door while a colleague holds a flat sign panel",
+    "nyc-restaurants-hero-01": "Corner restaurant in early evening with warm light in the front windows and a slim bracket blade sign over the door",
+    "nyc-restaurants-areas-01": "Small restaurant dining room with a long hand-painted style leaf graphic on the feature wall above banquette seating",
+    "nyc-restaurants-menu-boards-01": "Cafe worker sliding a printed insert into a slim metal-framed menu board beside a coffee counter",
+    "nyc-restaurants-opening-01": "Project lead measuring a bare plaster wall in a restaurant under renovation, with an elevation drawing taped to the wall",
+    "nyc-restaurants-permits-01": "Restaurant front door with a cut vinyl pattern on the glass and a small card mounted beside the door at eye height",
+    "nyc-large-format-printing-services-hero-01": "Wide-format printer feeding a broad color print in a clean production bay while an operator checks the edge of the output",
+    "nyc-large-format-printing-services-products-01": "Row of printed materials on a studio table: paper poster, rolled adhesive vinyl, fabric panel, foam board and rigid composite panel",
+    "nyc-large-format-printing-services-finishing-01": "Finisher trimming the edge of a mounted print with a straight edge and blade on a cutting table",
+    "nyc-large-format-printing-services-ordering-01": "Two colleagues reviewing a long unrolled proof sheet on a large table, one holding a printed color chart",
+    "nyc-large-format-printing-services-installation-01": "Installer smoothing a large color-field wall graphic onto an office wall while a colleague holds a level",
+    "nyc-banners-hero-01": "Corner hardware store with a wide printed banner tied along the upper brick facade and the owner looking up at it from the sidewalk",
+    "nyc-banners-types-01": "Gloved hands setting a metal grommet into the hemmed edge of a printed vinyl banner on a workbench",
+    "nyc-banners-materials-01": "Hands holding a perforated mesh banner sample and a smooth vinyl sample up to a window so daylight shows through the mesh",
+    "nyc-banners-uses-01": "Construction site plywood fence with a large printed panel beside a green sidewalk shed",
+    "nyc-banners-installation-01": "Installer on a stepladder tying a printed banner to a shop entrance railing while a colleague holds the lower corner",
+    "nyc-blade-signs-hero-01": "Shopping block with round, arched and rectangular blade signs projecting at staggered heights over the sidewalk",
+    "nyc-blade-signs-types-01": "Black steel scroll bracket bolted to a stone pier beside a shop entrance, with a level on the arm and a gloved hand tightening a bolt",
+    "nyc-blade-signs-sizing-01": "Full-size cardboard mockup of an arched blade sign leaning against a brick wall with a tape measure stretched across it",
+    "nyc-blade-signs-lighting-01": "Florist's limestone shopfront at dusk with a softly lit round double-sided blade sign above buckets of flowers",
+    "nyc-blade-signs-installation-01": "Installer on a mobile work platform lifting a flat blade sign toward a bracket while a colleague steadies a guide rope",
+    "nyc-ada-signs-hero-01": "Office corridor with a row of matching tactile room signs beside pale wood doors and a visitor touching one sign",
+    "nyc-ada-signs-sign-types-01": "Hand holding a matte white sign plate against a painted wall beside an oak door to compare colors, with paint swatches nearby",
+    "nyc-ada-signs-requirements-01": "Stairwell landing with a small tactile sign mounted on the latch side of a painted steel stair door",
+    "nyc-ada-signs-brand-01": "Office floor plan on a staging table beside stacks of small sign plates sorted with colored paper tags",
+    "nyc-ada-signs-installation-01": "Installer setting a small rectangular sign onto a marked spot beside an office door while a colleague holds a paper template"
+  },
+  "meta_overrides": {},
+  "hero_cta": "Get a Quote",
+  "mid_ctas": true,
+  "after_cards": {
+    "brooklyn": [
+      "4"
+    ],
+    "large-format-printing-services": [
+      "7",
+      "9"
+    ],
+    "banners": [
+      "3",
+      "7"
+    ],
+    "blade-signs": [
+      "3",
+      "6"
+    ]
+  },
+  "drop_sections": {
+    "blade-signs": [
+      8
+    ]
+  }
+}

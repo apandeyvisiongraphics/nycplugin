@@ -1,0 +1,281 @@
+{
+  "route": "/nyc/brooklyn/",
+  "source": "VGNYCLandingPages2312.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Custom Signs for Brooklyn Businesses",
+      "lead_html": "<p>Vision Graphics creates custom Brooklyn signs for storefronts, offices, and buildings, with production in Salt Lake City and installation by licensed partners.</p><p>One project lead manages permit paperwork, building approvals, and scheduling with you. The neighborhood notes below show what each part of the borough usually needs.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
+      "image": "nyc-brooklyn-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Permit Guidance",
+          "text": "DOB, zoning and LPC rules",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        },
+        {
+          "title": "Landmark Planning",
+          "text": "Brooklyn districts and LPC rules",
+          "icon": "check"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "features-grid",
+      "h2": "Signs We Make for Brooklyn Businesses",
+      "intro_html": "<p>Brooklyn blocks run from brownstone retail strips to converted factories and glass office towers, and each calls for a different sign. Each sign type below has its own page with materials, options, and planning ranges.</p>",
+      "items": [
+        {
+          "title": "Storefront Signs",
+          "html": "<p>Storefront signage in Brooklyn often combines a sign band, a blade sign, and glass lettering, planned as one set. Lease terms and street rules shape size and lighting, so start with the facade. See <a href=\"/nyc/storefront-signs/\">storefront signs in NYC</a>.</p>"
+        },
+        {
+          "title": "Channel Letter Signs",
+          "html": "<p>Channel letters display a business name on a facade or sign band and read well after dark. Lit letters need extra checks in landmark districts, so confirm the address early. See <a href=\"/nyc/channel-letter-signs/\">channel letter signs in NYC</a>.</p>"
+        },
+        {
+          "title": "Blade Signs",
+          "html": "<p>A blade sign hangs at a right angle to the wall, so people walking the block see it from a distance. Brownstone-scale streets and busy avenues both use them, and the bracket needs a sound wall behind it. See <a href=\"/nyc/blade-signs/\">blade signs in NYC</a>.</p>"
+        },
+        {
+          "title": "Window Graphics and Film",
+          "html": "<p>Cut vinyl, printed panels and frosted film put hours, names and privacy bands right on the glass. Landlord rules may cap how much of a storefront window vinyl can cover. See <a href=\"/nyc/window-graphics/\">window graphics in NYC</a>.</p>"
+        },
+        {
+          "title": "Office and Lobby Signs",
+          "html": "<p>Office signs in Brooklyn cover suite entries, conference rooms and office door signs, while lobby signs carry the logo in reception. Managed buildings often set a sign standard first. See <a href=\"/nyc/office-signs/\">office signs in NYC</a> and <a href=\"/nyc/lobby-signs/\">lobby signs in NYC</a>.</p>"
+        },
+        {
+          "title": "Wayfinding and ADA Signs",
+          "html": "<p>Campuses, converted factories and multi-tenant buildings need directional and room signs that lead visitors to the right door. Under ADA standards, permanent room signs include tactile text and Braille, while directional and informational signs follow visual criteria alone. See <a href=\"/nyc/wayfinding-signs/\">wayfinding signs in NYC</a>.</p>"
+        }
+      ],
+      "image": "nyc-brooklyn-signs-01",
+      "doc_section": 3
+    },
+    {
+      "type": "features-grid",
+      "h2": "Brooklyn Neighborhoods and the Signs They Need",
+      "intro_html": "<p>Each part of Brooklyn has its own mix of buildings, landlords, and landmark rules. Read the notes for your area, then send an address when you are ready.</p>",
+      "items": [
+        {
+          "title": "Downtown Brooklyn",
+          "html": "<p>Downtown Brooklyn is mostly office towers, civic buildings, and mixed-use blocks with managed lobbies. Lobby logos, tenant directories, and suite signs follow each building's sign standard, so ask for them early. Wayfinding matters on large floors where visitors arrive unsure of the suite.</p>"
+        },
+        {
+          "title": "Industry City and Sunset Park",
+          "html": "<p>Industry City and the Sunset Park waterfront hold large converted industrial buildings with many tenants. Tenant ID plates, entrance signs, and loading-area wayfinding matter more here than one large facade sign. Send the tenant list and any property sign guidelines with the address.</p>"
+        },
+        {
+          "title": "Brooklyn Navy Yard",
+          "html": "<p>The Navy Yard is a working campus of studios, labs, offices and light industry spread across many buildings. Building ID, entrance signs and wayfinding between buildings are the usual needs. A campus manager may set sign rules, so send any standard you have.</p>"
+        },
+        {
+          "title": "Brooklyn Heights, Cobble Hill and Carroll Gardens",
+          "html": "<p>Parts of Brooklyn Heights, Cobble Hill and Carroll Gardens sit in LPC historic districts. Ground-floor shops and professional offices on brownstone-scale blocks usually call for small blades, restrained sign bands and limited glass vinyl. Confirm the exact address before choosing lighting.</p>"
+        },
+        {
+          "title": "Park Slope and Prospect Heights",
+          "html": "<p>Parts of Park Slope and Prospect Heights sit in LPC historic districts. Shops, cafes and studios along the avenue strips should confirm landmark status for the exact block. Blade signs and window graphics often carry more of the load than a big sign band.</p>"
+        },
+        {
+          "title": "DUMBO and Fort Greene",
+          "html": "<p>Parts of DUMBO and Fort Greene sit in LPC historic districts. DUMBO's converted warehouses house offices, studios, and galleries, and Fort Greene adds shops and cafes in older townhouses and commercial buildings. Entry signs and sign bands follow the building's age and the lease.</p>"
+        },
+        {
+          "title": "Williamsburg and Greenpoint",
+          "html": "<p>Williamsburg and Greenpoint mix storefronts, studios, offices, and new residential buildings with ground-floor retail. Parts of Greenpoint sit in an LPC historic district, and landmark status varies by block elsewhere. Send photos of the facade with the address, and the plan starts from what the wall can hold.</p>"
+        },
+        {
+          "title": "Bay Ridge",
+          "html": "<p>Bay Ridge is a corner of the borough with retail strips, medical and professional offices, and family-owned shops. Window graphics, blade signs, and channel letters on a sign band are the common choices, and the lease sets the limits. Clear, readable names matter on busy avenues.</p>"
+        }
+      ],
+      "image": "nyc-brooklyn-neighborhoods-01",
+      "after_html": "<p>Looking at the other side of the East River? See <a href=\"/nyc/manhattan/\">our Manhattan sign services</a>.</p>",
+      "doc_section": 4
+    },
+    {
+      "type": "cta-band",
+      "h2": "Ready to Plan Your Brooklyn Signs?",
+      "html": "<p>Share the address, photos of the wall or storefront, and the lease sign clause or building standard. Our team replies with questions, then sends a drawing and a quote.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "features-grid",
+      "h2": "Permits, Landmark Districts and Building Rules",
+      "intro_html": "<p>Many Brooklyn sign delays start with paperwork. These points cover what the city and your building may require before you can make anything.</p>",
+      "items": [
+        {
+          "title": "DOB Sign Permits",
+          "html": "<p>Exterior signs in the city generally need a DOB permit. The exception is small: a sign that is not lit and measures about six square feet or less, or a painted sign, may need none. Zoning rules apply as well, so the district and the facade both matter.</p>"
+        },
+        {
+          "title": "Lit Signs and Electrical Work",
+          "html": "<p>A lit sign may need a separate electrical permit in addition to the sign permit. A licensed electrician connects the sign, and the project lead coordinates that step with the installation.</p>"
+        },
+        {
+          "title": "Sign Hanger Rules",
+          "html": "<p>Under the city's sign hanger rule, signs up to 75 square feet and 25 pounds may be exempt. Larger signs, up to 150 square feet and 300 pounds, can have a hanger as the applicant, and that hanger must keep a place of business in New York City. Our team settles who files once we have your address.</p>"
+        },
+        {
+          "title": "Landmark Districts and LPC Review",
+          "html": "<p>Parts of Brooklyn sit in LPC historic districts, where exterior signs get a landmark review. LPC staff cannot approve exterior signs that are lit from within. Halo-lit letters pinned off the wall may qualify when they stay within 18 inches in height and 2 inches of projection. Vinyl on storefront glass may cover no more than 20 percent of the glazed area.</p>"
+        },
+        {
+          "title": "Landlord and Building Approvals",
+          "html": "<p>Many landlords and managed buildings want to see the drawing before fabrication begins. Share the lease sign clause or building standard early, and the drawing will follow their required format.</p>"
+        },
+        {
+          "title": "Violations and Local Law 15 of 2026",
+          "html": "<p>Local Law 15 of 2026 sets a moratorium on certain sign violations through February 8, 2028, with assistance through August 7, 2028. Owners with an older sign on the wall should check the current terms before acting.</p>"
+        },
+        {
+          "title": "What to Send for Your Brooklyn Block",
+          "html": "<p>Gather the address, a few photos of the wall or storefront, rough sizes, and the lease sign clause. A photo of any existing sign helps with removal planning, and a property manager's contact speeds up the review process.</p>"
+        }
+      ],
+      "image": "nyc-brooklyn-permits-01",
+      "doc_section": 5
+    },
+    {
+      "type": "process-steps",
+      "h2": "How a Brooklyn Sign Project Works",
+      "intro_html": "<p>Six steps carry a Brooklyn sign from first photo to finished install, with one Vision Graphics project lead throughout.</p>",
+      "steps": [
+        "<h3>Send Your Address and Photos</h3><p>Share the address, photos of the wall or storefront, and any lease or building sign standards. Our team replies with follow-up questions.</p>",
+        "<h3>Site Review</h3><p>Photos and measurements confirm wall condition, mounting points, and access. Where a site visit is needed, the installation partner and the project lead handle it together.</p>",
+        "<h3>Design and Permit Paperwork</h3><p>A drawing shows the sign in place for your review and for the landlord or building. Where required, permit paperwork is prepared before production starts.</p>",
+        "<h3>Fabrication</h3><p>Production takes place in Salt Lake City, and the finished pieces ship to the job address in Brooklyn. A few specialty items may be made at other Vision Graphics locations or by trusted partners.</p>",
+        "<h3>Installation</h3><p>Licensed partners hang the sign, and a licensed electrician handles the wiring for any lit sign. The project lead coordinates timing and access, including evenings or weekends in buildings that require it. Read more about <a href=\"/nyc/sign-installation/\">sign installation in NYC</a>.</p>",
+        "<h3>Old Sign Removal</h3><p>The project scope includes removing an existing sign and patching or paint-up of the wall behind it. Tell us what is on the wall now, with a photo.</p>"
+      ],
+      "image": "nyc-brooklyn-process-01",
+      "doc_section": 6
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-brooklyn-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-brooklyn-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-brooklyn-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-brooklyn-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Projects from other Vision Graphics locations show the range of our signage work. Browse <a href=\"/nyc/projects/\">more sign projects</a>.</p>",
+      "doc_section": 7
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "The drawing went to our landlord with the facade photos attached, and the approval came back without a second round.",
+          "name": "Tomasz Wierzbicki",
+          "role": "Managing Partner",
+          "company": "Wierzbicki Dental Studio"
+        },
+        {
+          "quote": "They asked about our lease sign clause before anything else, which saved us a redesign.",
+          "name": "Ayesha Brennan-Cole",
+          "role": "Owner",
+          "company": "Brennan-Cole Books"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 8
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "Do you cover all of Brooklyn?",
+          "a_html": "<p>Yes. We take projects across the borough, from Greenpoint and Williamsburg through Downtown Brooklyn and DUMBO to Park Slope, Sunset Park and Bay Ridge. Signs ship from Salt Lake City, and <a href=\"#inquiry\">our team</a> sets the schedule for your block after you send the address.</p>"
+        },
+        {
+          "q": "Do I need a DOB permit for a Brooklyn sign?",
+          "a_html": "<p>Often, yes. The city generally requires a DOB permit for exterior signs, with a narrow exception for painted signs and small, unlit signs of about six square feet or less. Lit signs also need an electrical permit. <a href=\"#inquiry\">Our team</a> settles who files for your address.</p>"
+        },
+        {
+          "q": "What changes for a sign in a Brooklyn landmark district?",
+          "a_html": "<p>A landmark district adds LPC review for exterior signs. Signs lit from within cannot get staff approval, though halo-lit letters pinned off the wall may qualify. Window vinyl may cover only 20 percent of the glazed area. Send the address, and we will confirm the district status.</p>"
+        },
+        {
+          "q": "Can installation happen after hours?",
+          "a_html": "<p>Yes, where a building or street requires it. Installation partners can work evenings or weekends, and work outside business hours may add labor charges listed in your quote. Your project lead coordinates timing and access with the building.</p>"
+        },
+        {
+          "q": "How long does a Brooklyn sign project take?",
+          "a_html": "<p>Timing depends on the sign. Counting from an approved drawing, simple graphics need about 1 to 2 weeks, lobby and office signs 2 to 3, and lit exterior signs 3 to 5. Permit review, landlord sign-off, and freight from Salt Lake City come on top.</p>"
+        },
+        {
+          "q": "Can you remove my old sign?",
+          "a_html": "<p>Yes. The project scope includes removing the old sign, along with any patching or paint-up of the wall behind it. Send a photo of what is on the wall now, and the quote reflects the extra work.</p>"
+        },
+        {
+          "q": "Who installs signs in Brooklyn, and where are they made?",
+          "a_html": "<p>Production is in Salt Lake City, and the signs ship to your Brooklyn address. Licensed partners handle the installation, and a licensed electrician covers the wiring on any lit sign. You deal with one Vision Graphics project lead from first photo to finished install.</p>"
+        },
+        {
+          "q": "Do you handle landlord and building approvals?",
+          "a_html": "<p>We prepare the drawing in the format your landlord or building asks for, and the project lead coordinates the review with you. The landlord or building decides on approval, so send the lease sign clause or building standard early to avoid a second round.</p>"
+        },
+        {
+          "q": "How do I start a Brooklyn sign project?",
+          "a_html": "<p>Start on the quote page with the address, photos of the wall or storefront, and any lease or building sign standard. Rough sizes help. <a href=\"#inquiry\">Our team</a> answers with questions first, then a drawing once the details are settled.</p>"
+        },
+        {
+          "q": "Who makes custom business signs in Brooklyn?",
+          "a_html": "<p>Vision Graphics designs and makes custom business signs for Brooklyn storefronts, offices, and buildings. With 60 years behind it, the company produces signs in Salt Lake City and works with licensed installation partners on site, under one project lead. Share a photo of the wall or storefront, and we'll follow up with a drawing and quote.</p>"
+        }
+      ],
+      "doc_section": 9
+    },
+    {
+      "type": "inquiry",
+      "h2": "Ready to Plan Your Brooklyn Signs?",
+      "intro_html": "<p>Share the address, photos of the wall or storefront, and the lease sign clause or building standard. Our team replies with questions, then sends a drawing and a quote.</p>",
+      "doc_section": 10
+    }
+  ]
+}
