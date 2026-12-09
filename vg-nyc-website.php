@@ -2,13 +2,13 @@
 /**
  * Plugin Name: Vision Graphics NYC Website
  * Description: Customer-facing New York signs and graphics website at /nyc/, using your existing WordPress inquiry form.
- * Version: 1.7.0
+ * Version: 1.8.0
  * Requires at least: 6.4
  * Requires PHP: 7.4
  * Author: Vision Graphics
  */
 if (!defined('ABSPATH')) { http_response_code(404); exit; }
-if (!defined('VGNYC_VERSION')) { define('VGNYC_VERSION', '1.7.0'); }
+if (!defined('VGNYC_VERSION')) { define('VGNYC_VERSION', '1.8.0'); }
 // Updates: the live site checks GitHub Releases and shows "Update now" on the Plugins screen.
 if (is_readable(__DIR__ . '/vendor/plugin-update-checker/plugin-update-checker.php')) {
     require_once __DIR__ . '/vendor/plugin-update-checker/plugin-update-checker.php';
@@ -122,7 +122,8 @@ function vgnyc_kses($html) {
 function vgnyc_content_file($page) {
     $template = $page['template'] ?? '';
     $content = (string)($page['content'] ?? '');
-    $patterns = array('service' => '#^content/services/[a-z0-9-]+\.json$#D', 'raw' => '#^pages/[a-z0-9-]+\.php$#D', 'landing' => '#^content/pages/[a-z0-9-]+\.json$#D', 'blog' => '#^content/blog/[a-z0-9-]+\.json$#D');
+    // "{slug}.draft.json" = a fix awaiting review (scripts/apply_fixes.py), served only through ?vgnyc_preview=1.
+    $patterns = array('service' => '#^content/services/[a-z0-9-]+(?:\.draft)?\.json$#D', 'raw' => '#^pages/[a-z0-9-]+\.php$#D', 'landing' => '#^content/pages/[a-z0-9-]+(?:\.draft)?\.json$#D', 'blog' => '#^content/blog/[a-z0-9-]+(?:\.draft)?\.json$#D');
     $pattern = $patterns[$template] ?? null;
     if (!$pattern || !preg_match($pattern, $content) || !is_file(__DIR__ . '/' . $content)) { return null; }
     return __DIR__ . '/' . $content;
@@ -343,7 +344,13 @@ add_action('template_redirect', function () {
     $query = wp_parse_url($uri, PHP_URL_QUERY);
     $suffix = $query ? '?' . $query : '';
     if ($path !== $raw) { wp_safe_redirect(home_url($path) . $suffix, 301); exit; }
-    if (in_array($path, array('/nyc/request-quote/', '/nyc/meet-ed/'), true)) { wp_safe_redirect(home_url('/nyc/contact/') . $suffix, 301); exit; }
+    // Retired routes: one 301 hop to the page that replaced them.
+    $moved = array(
+        '/nyc/request-quote/' => '/nyc/contact/',
+        '/nyc/meet-ed/' => '/nyc/contact/',
+        '/nyc/directional-signs/' => '/nyc/wayfinding-signs/', // merged into wayfinding (SEO queue, Dec 2026)
+    );
+    if (isset($moved[$path])) { wp_safe_redirect(home_url($moved[$path]) . $suffix, 301); exit; }
     if ($path === '/nyc/privacy/') {
         if (vgnyc_privacy_valid($o['privacy'])) { wp_safe_redirect($o['privacy'], 302); exit; }
         status_header(503); echo 'Privacy information is being prepared. Please contact ekerins@visiondoesit.com.'; exit;

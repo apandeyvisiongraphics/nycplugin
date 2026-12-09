@@ -125,13 +125,6 @@
     "x-robots-tag": "index, follow",
     "location": null
   },
-  "directional-signs": {
-    "route": "/nyc/directional-signs/",
-    "status": 200,
-    "content-type": "text/html; charset=UTF-8",
-    "x-robots-tag": "index, follow",
-    "location": null
-  },
   "door-signs": {
     "route": "/nyc/door-signs/",
     "status": 200,

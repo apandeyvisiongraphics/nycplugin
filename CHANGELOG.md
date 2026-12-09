@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.8.0 — 9 December 2026 (SEO queue fixes)
+
+- **Redirect:** `/nyc/directional-signs/` 301 to `/nyc/wayfinding-signs/`; out of the manifest and sitemap; 9 internal links repointed. Old content in `legacy/superseded-queue-2026-12-09/`.
+- **Meta titles:** Manhattan and Brooklyn end in "Vision Graphics NYC"; Channel Letter Signs uses the queue card wording (71 characters, by request).
+- **Internal links:** home (new Schools card, large format line), interior-signs, lobby-signs, office-signs, channel-letter-signs, sign-installation, contact, project-brief, lobby-sign-cost-nyc, restaurants (Café Rio), banners. Copy exactly as on the queue cards.
+- **Header:** "Environmental graphics" in Products → Interior signs.
+- **Alt text:** 40 project images on 10 pages.
+- **card-grid:** optional `after_html` below the cards.
+- **Tooling:** `scripts/apply_fixes.py` applies approved fixes as `{file}.draft.json` drafts (preview with `?vgnyc_preview=1`), `--publish` moves them live.
+- Includes v1.7.0, which was merged but never published as a GitHub Release.
+
 ## 1.7.0 — 4 December 2026 (6 landing pages)
 
 - **Replaced pages (landing design):** `/nyc/brooklyn/`, `/nyc/restaurants/`, `/nyc/large-format-printing-services/`, `/nyc/banners/`, `/nyc/blade-signs/`, `/nyc/ada-signs/`. Copy, testimonials and facts verbatim from `VGNYCLandingPages2312.html`; titles and descriptions as written in the doc. Bold product names link to their existing NYC pages. Old content moved to `legacy/superseded-1.7.0/`.

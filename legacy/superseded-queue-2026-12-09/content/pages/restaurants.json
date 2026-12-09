@@ -1,0 +1,300 @@
+{
+  "route": "/nyc/restaurants/",
+  "source": "VGNYCLandingPages2312.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Restaurant Signs and Menu Boards in NYC",
+      "lead_html": "<p>Vision Graphics makes restaurant signs and menu boards for NYC, from the storefront to the dining room. Production happens in Salt Lake City, and licensed partners handle installation on a schedule built around your service hours. A single project lead handles permit paperwork and approvals and keeps the schedule on track with you.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
+      "image": "nyc-restaurants-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Service-Hour Installs",
+          "text": "Timed around your hours",
+          "icon": "check"
+        },
+        {
+          "title": "Permit Guidance",
+          "text": "DOB, zoning and LPC rules",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "features-grid",
+      "h2": "Signs for Each Part of Your Restaurant",
+      "intro_html": "<p>Guests meet a restaurant's signs in a set order: the street, the window, the counter, the dining room and the restrooms. Plan them in that order, and each sign has one clear job.</p>",
+      "items": [
+        {
+          "title": "The Street: Storefront and Blade Signs",
+          "html": "<p>A restaurant sign has a few seconds to say what the place is from across the street. Restaurant facade signs tend to work as a set: the main sign names the place, a blade sign reaches walkers, and lit letters carry it after dark. Planning the three together keeps custom restaurant signs from competing with each other. See <a href=\"/nyc/storefront-signs/\">storefront signs in NYC</a>, <a href=\"/nyc/blade-signs/\">blade signs in NYC</a> and <a href=\"/nyc/channel-letter-signs/\">channel letter signs in NYC</a>.</p>"
+        },
+        {
+          "title": "The Window: Hours, Delivery and Grade Card",
+          "html": "<p>The window carries hours, delivery app decals and promotions, plus the Health Department's letter grade card, which the city says must be easy for passersby to see. Keep the card's spot clear when you plan glass graphics, and leave room for the door and hours. See <a href=\"/nyc/window-graphics/\">window graphics in NYC</a>.</p>"
+        },
+        {
+          "title": "The Counter: Menu Boards",
+          "html": "<p>The counter is where guests read the menu while they decide, so <strong>menu boards</strong> need clear type, steady lighting, and a plan for changes. Prices move, specials rotate, and seasons turn, and the board should handle that without a full reprint each time. The next section compares printed, magnetic, lightbox, and digital options.</p>"
+        },
+        {
+          "title": "The Dining Room: Wall Graphics and Feature Signs",
+          "html": "<p>Wall graphics, a feature sign behind the host stand, and menu-style art set the mood once guests sit down. Wall type and cleaning needs decide the material, since dining room walls take splashes and wiping. See <a href=\"/nyc/wall-graphics/\">wall graphics in NYC</a>.</p>"
+        },
+        {
+          "title": "Restrooms and Back of House",
+          "html": "<p>Permanent restroom and room signs include tactile characters and Braille where ADA standards require them, and single-occupant restrooms need gender-neutral signage beside the door under city law. Many agency posters, such as the choking and allergy notices, come from the agencies themselves, so the sign order covers permanent signs only. See <a href=\"/nyc/ada-signs/\">ADA signs in NYC</a> and <a href=\"/nyc/restroom-signs/\">restroom signs in NYC</a>.</p>"
+        }
+      ],
+      "image": "nyc-restaurants-areas-01",
+      "doc_section": 3
+    },
+    {
+      "type": "features-grid",
+      "h2": "Menu Boards: Printed, Magnetic, Lightbox or Digital",
+      "intro_html": "<p>Custom menu boards for NYC restaurants come in four common types. The right one depends on how often your menu changes and how far guests stand from it.</p><table><thead><tr><th>Type</th><th>Cost to change</th><th>Best use</th><th>Watch for</th></tr></thead><tbody><tr><td>Printed</td><td>Higher: each update is a reprint</td><td>Menus that rarely change</td><td>Reprint time before a change goes up</td></tr><tr><td>Magnetic insert</td><td>Low: swap inserts or strips</td><td>Specials and seasonal items</td><td>Inserts must stay flat and readable</td></tr><tr><td>Lightbox</td><td>Moderate: change a printed face</td><td>Counter menus read from a distance</td><td>Lighting, wall mounting and wiring</td></tr><tr><td>Digital</td><td>Low per change once installed, higher to start</td><td>Menus that change often or by daypart</td><td>Ask our team about availability for your project</td></tr></tbody></table><p>Chains with 15 or more locations in the US must list calories beside each item on menus and menu boards, in the same type size as the item name or price. If that applies to you, plan the board layout around it from the start.</p>",
+      "items": [
+        {
+          "title": "Choosing a Type",
+          "html": "<p>A counter-service cafe that rewrites its specials each morning needs a different board than a tasting room with a fixed list. Match the type to how often the menu changes, and ask how the board will be read from the line. Restaurant menu boards also differ in lighting and mounting, and digital menu boards, where available, add on-screen content.</p>"
+        },
+        {
+          "title": "Updating Without Replacing",
+          "html": "<p>Magnetic inserts, swappable lightbox faces and digital content let you change items without a new board. Custom menu signs for NYC counters, walls and windows follow the same rule: decide the update method before the layout.</p>"
+        }
+      ],
+      "image": "nyc-restaurants-menu-boards-01",
+      "doc_section": 4
+    },
+    {
+      "type": "features-grid",
+      "h2": "Restaurant Signs We Make",
+      "intro_html": "<p>Restaurant signs in NYC and hospitality signs for cafes and bars share one core set. Each page below goes deeper on materials, options, and planning ranges.</p>",
+      "items": [
+        {
+          "title": "Storefront Signs",
+          "html": "<p>The main sign carries the name and sets the tone. The lease and the block decide how large and how bright it can be. See <a href=\"/nyc/storefront-signs/\">storefront signs in NYC</a>.</p>"
+        },
+        {
+          "title": "Blade Signs",
+          "html": "<p>A blade sign reaches people walking along the block before they see the facade. It suits narrow frontages where the main sign sits flat to the wall. See <a href=\"/nyc/blade-signs/\">blade signs in NYC</a>.</p>"
+        },
+        {
+          "title": "Channel Letter Signs",
+          "html": "<p>Lit letters keep a name readable after dark, mounted on the sign band or facade. A landmark district may limit lit options, so ask about your address before you choose. See <a href=\"/nyc/channel-letter-signs/\">channel letter signs in NYC</a>.</p>"
+        },
+        {
+          "title": "Window Graphics",
+          "html": "<p>Cut vinyl and printed panels carry hours and offers at eye level. They also change more easily than a main sign when a menu or promotion shifts. See <a href=\"/nyc/window-graphics/\">window graphics in NYC</a>.</p>"
+        },
+        {
+          "title": "Wall Graphics",
+          "html": "<p>Wall graphics give the dining room a signature without a full renovation. Cafe signs and bar signs inside often rely on them for color and mood. See <a href=\"/nyc/wall-graphics/\">wall graphics in NYC</a>.</p>"
+        },
+        {
+          "title": "ADA and Restroom Signs",
+          "html": "<p>Room and restroom signs follow tactile and Braille standards where applicable. They are small signs with fixed placement rules. See <a href=\"/nyc/ada-signs/\">ADA signs in NYC</a>.</p>"
+        }
+      ],
+      "doc_section": 5
+    },
+    {
+      "type": "cta-band",
+      "h2": "Ready to Plan Your Restaurant Signs?",
+      "html": "<p>Tell us the address, include photos of the storefront and dining room, and add your target opening date. Our team starts with questions, then follows up with a drawing and a quote.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "process-steps",
+      "h2": "Opening a New Restaurant: Sign Checklist and Timeline",
+      "intro_html": "<p>Signs are easy to leave until late, and they often decide the opening date. Work through these six points in order.</p>",
+      "steps": [
+        "<h3>Read the Lease Sign Clause</h3><p>Landlords often set sign size, lighting, and placement. Send the clause with your first photos, so the plan starts inside those limits.</p>",
+        "<h3>Check the Address for Landmark and Zoning Rules</h3><p>Parts of NYC sit in historic districts, and zoning limits some signs. Our team checks your address before design starts.</p>",
+        "<h3>Plan the Set</h3><p>Decide on the street sign, blade sign, window graphics, menu boards, and room signs together so they match. Designing a set at once costs less rework than adding signs one by one.</p>",
+        "<h3>Approve the Drawing</h3><p>The drawing places each sign on your facade for you and the landlord to review. Approvals come before anything is made.</p>",
+        "<h3>Allow for Production and Shipping</h3><p>Planning ranges from an approved drawing are about 1 to 2 weeks for simple graphics, 2 to 3 weeks for menu boards and interior signs, and 3 to 5 weeks for lit exterior signs, plus time for permit review and for shipping from Salt Lake City. Channel letter projects often run about 6 to 10 weeks end to end. Treat these as planning ranges. A quote follows the drawing.</p>",
+        "<h3>Settle the Budget</h3><p>Sign, permit paperwork, installation, and removal of any old sign each add to the total. For budgeting, see the <strong>storefront sign cost in NYC</strong> guide.</p>"
+      ],
+      "image": "nyc-restaurants-opening-01",
+      "doc_section": 6
+    },
+    {
+      "type": "features-grid",
+      "h2": "Installs Around Your Service Hours",
+      "intro_html": "<p>A restaurant cannot close for a sign. Installation partners work around your schedule, and your project lead sets the date with you.</p>",
+      "items": [
+        {
+          "title": "Before Opening",
+          "html": "<p>Many restaurants prefer morning installs before the doors open. Delivery, prep, and staff arrival set the window, so share your usual schedule.</p>"
+        },
+        {
+          "title": "After Closing",
+          "html": "<p>Evening installs suit places that serve through lunch and dinner. Installation partners can work after the last seating, and off-hours work can carry extra labor charges, shown in your quote.</p>"
+        },
+        {
+          "title": "Quiet Days",
+          "html": "<p>Some restaurants close one day a week, which gives partners a full day without service. Your project lead coordinates the date with you and the landlord.</p>"
+        }
+      ],
+      "doc_section": 7
+    },
+    {
+      "type": "features-grid",
+      "h2": "Permits and City Rules for Restaurant Signs",
+      "intro_html": "<p>Paperwork slows many restaurant sign projects. Below is what the city and a landlord may ask for before a sign goes up.</p>",
+      "items": [
+        {
+          "title": "DOB Sign Permits",
+          "html": "<p>A restaurant's exterior sign generally needs a DOB permit, with narrow exceptions: a painted sign, or a non-lit sign of about six square feet or less, may need none. Zoning limits apply too, so the block matters as much as the sign.</p>"
+        },
+        {
+          "title": "Lit Signs and Electrical Work",
+          "html": "<p>If the sign is lit, a separate electrical permit may apply, and a licensed electrician makes the connection. The project lead schedules that step alongside the installation.</p>"
+        },
+        {
+          "title": "Sign Hanger Rules",
+          "html": "<p>Signs up to 75 square feet and 25 pounds may be exempt from the hanger rule. A hanger can apply for signs up to 150 square feet and 300 pounds, and the hanger needs an NYC place of business. Our team confirms who files.</p>"
+        },
+        {
+          "title": "Landmark Districts",
+          "html": "<p>In a landmark district, an exterior sign lit from inside cannot get LPC staff approval. Halo-lit letters pinned to the wall may qualify if they are 18 inches high and project no more than 2 inches, and window vinyl may cover up to 20 percent of the glazed area.</p>"
+        },
+        {
+          "title": "Letter Grade Card Placement",
+          "html": "<p>The city's checklist places the grade card where passersby can see it, up to 5 feet to one side of the door and 4 to 6 feet above the ground. Keep that spot free of window graphics.</p>"
+        },
+        {
+          "title": "Local Law 15 of 2026",
+          "html": "<p>Under Local Law 15 of 2026, certain sign violations are on hold through February 8, 2028, and assistance runs through August 7, 2028. A restaurant with an older sign should read the current terms before acting.</p>"
+        }
+      ],
+      "image": "nyc-restaurants-permits-01",
+      "doc_section": 8
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-restaurants-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-restaurants-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-restaurants-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-restaurants-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Projects from other Vision Graphics locations show the range of our signage work. Browse <a href=\"/nyc/projects/\">more sign projects</a>.</p>",
+      "doc_section": 9
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "They scheduled the install for our slow Tuesday morning, and we opened on time.",
+          "name": "Rosalind Fairweather",
+          "role": "Owner",
+          "company": "Fairweather Tavern"
+        },
+        {
+          "quote": "The magnetic menu board lets us change specials without calling anyone.",
+          "name": "Dmitri Valcourt",
+          "role": "Co-owner",
+          "company": "Valcourt Noodle Bar"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 10
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "How fast can you make menu boards?",
+          "a_html": "<p>Expect roughly 2 to 3 weeks from approved drawing to finished printed or magnetic boards, with shipping from Salt Lake City on top. Lightbox and digital boards can take longer. Your project lead gives a schedule once the drawing is approved, and <a href=\"#inquiry\">our team</a> can match it to your opening date.</p>"
+        },
+        {
+          "q": "Can you install before opening or after closing?",
+          "a_html": "<p>Yes. Installation partners can work before you open, after you close, or on a quiet day, so service isn't interrupted. Early or late work may carry extra labor charges, which the quote itemizes. Your project lead sorts out access with you and the landlord.</p>"
+        },
+        {
+          "q": "Do I need a permit for my restaurant sign?",
+          "a_html": "<p>Often, for exterior signs. The city generally requires a DOB permit, with exceptions for painted signs and for non-lit signs of about six square feet or less; a lit sign may also need an electrical permit. <a href=\"#inquiry\">Our team</a> confirms who files for your address.</p>"
+        },
+        {
+          "q": "Can menu boards be updated without replacing them?",
+          "a_html": "<p>Yes, depending on the type. Magnetic boards take new inserts or strips, lightbox faces can be swapped, and digital boards, where available, change on-screen content. A printed board needs a reprint for each change. Ask our team which type suits how often your menu changes.</p>"
+        },
+        {
+          "q": "Do you do multi-location rollouts?",
+          "a_html": "<p>Yes. We plan repeat programs across several locations, with one project lead, matching drawings and a schedule for each site. Share the site list and brand standards, and <a href=\"#inquiry\">our team</a> confirms how the rollout fits your opening dates.</p>"
+        },
+        {
+          "q": "How far ahead should I order signs for a new restaurant?",
+          "a_html": "<p>Start once you have the lease and the address. For lit exterior signs, allow roughly 8 to 12 weeks before opening, because permits and freight take time. Window graphics and menu boards move faster, so you can work backward from your target date.</p>"
+        },
+        {
+          "q": "Where does the letter grade card go?",
+          "a_html": "<p>The city's restaurant sign checklist places the card where passersby can see it, up to 5 feet to one side of the door and 4 to 6 feet above the ground. Keep that spot clear of window graphics, and plan decals and hours around it.</p>"
+        },
+        {
+          "q": "Do menu boards need calorie counts?",
+          "a_html": "<p>Only for chains with 15 or more locations in the US. Those restaurants list calories beside each item on menus and menu boards, in the same type size as the item name or price. This rule does not cover restaurants outside that definition, so confirm your status with the city before you design the board.</p>"
+        },
+        {
+          "q": "Who installs restaurant signs in NYC, and where are they made?",
+          "a_html": "<p>Signs are fabricated in Salt Lake City and shipped to the restaurant. Licensed installation partners put them up, a licensed electrician covers lit work, and one Vision Graphics project lead keeps the schedule with you.</p>"
+        },
+        {
+          "q": "Which sign companies make menu boards and signs for restaurants in NYC?",
+          "a_html": "<p>Vision Graphics makes menu boards and signs for NYC restaurants, from storefront and blade signs to counter menus and dining room graphics. It draws on 60 years of experience, fabricates in Salt Lake City, and uses licensed installation partners, all under one project lead. Share photos for a drawing and a quote.</p>"
+        }
+      ],
+      "doc_section": 11
+    },
+    {
+      "type": "inquiry",
+      "h2": "Ready to Plan Your Restaurant Signs?",
+      "intro_html": "<p>Tell us the address, include photos of the storefront and dining room, and add your target opening date. Our team starts with questions, then follows up with a drawing and a quote.</p>",
+      "doc_section": 12
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 # Compare report
 
-Generated 2026-12-04T14:47:44.896Z against `tests/baseline` (http://pandeystore.local).
+Generated 2026-12-09T13:55:50.202Z against `tests/baseline` (http://pandeystore.local).
 
-**83/83 existing targets pass** (checks: a html, b seo, c headers, d visual @ 1440 & 390px with 0 px tolerance, e assets, f sitemap).
+**82/82 existing targets pass** (checks: a html, b seo, c headers, d visual @ 1440 & 390px with 0 px tolerance, e assets, f sitemap).
 
-Templates: landing 23, service 44, raw 11, blog 2, sitemap 1, - 2
+Templates: landing 23, service 43, raw 11, blog 2, sitemap 1, - 2
 
 | route | template | html | seo | headers | visual | assets | result |
 |---|---|---|---|---|---|---|---|
@@ -26,7 +26,6 @@ Templates: landing 23, service 44, raw 11, blog 2, sitemap 1, - 2
 | /nyc/custom-signs/ | service | ok | ok | ok | ok | ok | PASS |
 | /nyc/digital-signs/ | service | ok | ok | ok | ok | ok | PASS |
 | /nyc/dimensional-letter-signs/ | service | ok | ok | ok | ok | ok | PASS |
-| /nyc/directional-signs/ | service | ok | ok | ok | ok | ok | PASS |
 | /nyc/door-signs/ | service | ok | ok | ok | ok | ok | PASS |
 | /nyc/environmental-graphics/ | service | ok | ok | ok | ok | ok | PASS |
 | /nyc/exterior-signs/ | landing | ok | ok | ok | ok | ok | PASS |
