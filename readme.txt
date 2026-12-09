@@ -3,7 +3,7 @@ Contributors: visiongraphics
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.7.0
+Stable tag: 1.8.0
 License: Proprietary
 
 Customer-facing New York signs and graphics website at /nyc/, using your existing Contact Form 7 inquiry form.
@@ -15,6 +15,10 @@ Renders the Vision Graphics New York site under /nyc/: home, about, contact, pro
 Updates are delivered from GitHub Releases and appear as "Update now" on the Plugins screen.
 
 == Changelog ==
+
+= 1.8.0 — 9 December 2026 =
+* SEO fixes: /nyc/directional-signs/ redirects to /nyc/wayfinding-signs/, new internal links on 11 pages, new meta titles for Manhattan, Brooklyn and Channel Letter Signs, alt text for 40 project images.
+* Header: Environmental graphics added to the Interior signs menu.
 
 = 1.7.0 — 4 December 2026 =
 * Six pages rebuilt in the landing design: /nyc/brooklyn/, /nyc/restaurants/, /nyc/large-format-printing-services/, /nyc/banners/, /nyc/blade-signs/, /nyc/ada-signs/ (new copy, 50 new images, quote popup form).
