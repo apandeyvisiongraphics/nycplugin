@@ -122,7 +122,8 @@ function vgnyc_kses($html) {
 function vgnyc_content_file($page) {
     $template = $page['template'] ?? '';
     $content = (string)($page['content'] ?? '');
-    $patterns = array('service' => '#^content/services/[a-z0-9-]+\.json$#D', 'raw' => '#^pages/[a-z0-9-]+\.php$#D', 'landing' => '#^content/pages/[a-z0-9-]+\.json$#D', 'blog' => '#^content/blog/[a-z0-9-]+\.json$#D');
+    // "{slug}.draft.json" = a fix awaiting review (scripts/apply_fixes.py), served only through ?vgnyc_preview=1.
+    $patterns = array('service' => '#^content/services/[a-z0-9-]+(?:\.draft)?\.json$#D', 'raw' => '#^pages/[a-z0-9-]+\.php$#D', 'landing' => '#^content/pages/[a-z0-9-]+(?:\.draft)?\.json$#D', 'blog' => '#^content/blog/[a-z0-9-]+(?:\.draft)?\.json$#D');
     $pattern = $patterns[$template] ?? null;
     if (!$pattern || !preg_match($pattern, $content) || !is_file(__DIR__ . '/' . $content)) { return null; }
     return __DIR__ . '/' . $content;

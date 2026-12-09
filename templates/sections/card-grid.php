@@ -1,7 +1,7 @@
 <?php
 /**
  * Section: card-grid (image cards). Fields: h2, intro_html?, and either
- * items [{title, html?, image}] or groups [{label, intro_html?, items [...]}].
+ * items [{title, html?, image}] or groups [{label, intro_html?, items [...]}], after_html? (below the cards).
  * Card titles are H3, or H4 inside a labeled group (the group label is the H3).
  */
 if (!defined('ABSPATH')) { http_response_code(404); exit; }
@@ -33,5 +33,6 @@ return function (array $s, array $ctx) {
     } else {
         $h .= $cards($s['items'] ?? array(), 'h3');
     }
+    if (!empty($s['after_html'])) { $h .= '<div class="vg-prose vg-cards__after">' . vgnyc_kses($s['after_html']) . '</div>'; }
     return $h . '</section>';
 };
