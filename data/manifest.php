@@ -119,7 +119,7 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "image": "nyc-channel-letter-signs-hero-01",
     "draft_template": "landing",
     "draft_content": "content/pages/channel-letter-signs.draft.json",
-    "draft_title": "Channel Letter Signs NYC | Front-Lit & Halo-Lit",
+    "draft_title": "Channel Letter Signs NYC | Front-Lit and Halo-Lit | Vision Graphics NYC",
     "draft_description": "Custom channel letter signs for New York City storefronts. Front-lit, halo-lit, and combination LED letters, with permit guidance, fabrication, and installation."
   },
   "/nyc/contact/": {
