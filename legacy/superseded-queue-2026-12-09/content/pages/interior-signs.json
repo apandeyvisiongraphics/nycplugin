@@ -6,7 +6,7 @@
       "type": "hero",
       "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
       "h1": "Interior Signs in New York City for Lobbies, Offices and Commercial Buildings",
-      "lead_html": "<p>Vision Graphics designs and makes interior signs for NYC offices, lobbies, and commercial buildings. We also manage installation through licensed partners. Our indoor signs NYC range runs from a single lobby logo to a full package of room, ADA, directory, and <a href=\"/nyc/wayfinding-signs/\">wayfinding signs</a>.</p><p>One project lead keeps the design consistent from the first photo to the final install across all five boroughs.</p>",
+      "lead_html": "<p>Vision Graphics designs and makes interior signs for NYC offices, lobbies, and commercial buildings. We also manage installation through licensed partners. Our indoor signs NYC range runs from a single lobby logo to a full package of room, ADA, directory, and wayfinding signs.</p><p>One project lead keeps the design consistent from the first photo to the final install across all five boroughs.</p>",
       "ctas": [
         {
           "label": "Get a Quote",
@@ -90,7 +90,7 @@
             {
               "title": "Directional Signs",
               "image": "nyc-interior-signs-types-07",
-              "html": "<p>Wayfinding for lobbies, corridors, and elevator banks that points visitors to the right floor and room without a stop at the desk. <a href=\"/nyc/wayfinding-signs/\">Directional signs in NYC</a></p>"
+              "html": "<p>Wayfinding for lobbies, corridors, and elevator banks that points visitors to the right floor and room without a stop at the desk. <a href=\"/nyc/directional-signs/\">Directional signs in NYC</a></p>"
             },
             {
               "title": "Interior Directory Signs",
@@ -131,7 +131,7 @@
             {
               "title": "Vinyl Signs",
               "image": "nyc-interior-signs-types-14",
-              "html": "<p>Printed or cut vinyl signs for walls, glass, and panels, a flexible and budget-friendly interior option that is easy to update later. Privacy needed? Add <a href=\"/nyc/window-film/\">window film for NYC interiors</a>. <a href=\"/nyc/vinyl-signs/\">Vinyl signs in NYC</a></p>"
+              "html": "<p>Printed or cut vinyl signs for walls, glass, and panels, a flexible and budget-friendly interior option that is easy to update later. <a href=\"/nyc/vinyl-signs/\">Vinyl signs in NYC</a></p>"
             }
           ],
           "intro_html": "<p>Custom wall signage NYC offices use to carry brand and color, from full murals to wall signage in NY buildings that limit drilling.</p>"
@@ -149,7 +149,7 @@
     {
       "type": "rich-text",
       "h2": "Interior Sign Materials",
-      "html": "<p>The right material depends on the wall, the light, and how much a sign gets touched. Not sure which suits your lobby? See how materials affect price in our <a href=\"/nyc/resources/lobby-sign-cost-nyc/\">lobby sign cost guide</a>.</p><table><thead><tr><th>Material</th><th>Look</th><th>Best use</th><th>Durability</th></tr></thead><tbody><tr><td>Acrylic</td><td>Glossy, vivid color, takes backlighting</td><td>Lobby and reception signs, logo walls</td><td>Durable indoors. It can scratch, and long direct sun may yellow it.</td></tr><tr><td>Painted aluminum</td><td>Smooth, solid color in a chosen finish</td><td>Room signs, plaques, architectural panels</td><td>Durable and lightweight, with a finish that wears well indoors.</td></tr><tr><td>Brushed metal</td><td>Textured metallic grain with a refined look</td><td>Lobby walls and corporate interiors</td><td>High durability; resists wear in busy areas.</td></tr><tr><td>PVC</td><td>Smooth, matte surface</td><td>Room signs, wall signs, indoor panels</td><td>Good for indoor use. It is softer than metal, so avoid heavy contact.</td></tr><tr><td>Vinyl</td><td>Printed or cut color on flexible film</td><td>Walls, glass, floors, decals</td><td>Lasts for years indoors and is easy to update or remove.</td></tr></tbody></table>",
+      "html": "<p>The right material depends on the wall, the light, and how much a sign gets touched. Not sure which suits your lobby? See how materials affect price in our <strong>lobby sign cost guide</strong>.</p><table><thead><tr><th>Material</th><th>Look</th><th>Best use</th><th>Durability</th></tr></thead><tbody><tr><td>Acrylic</td><td>Glossy, vivid color, takes backlighting</td><td>Lobby and reception signs, logo walls</td><td>Durable indoors. It can scratch, and long direct sun may yellow it.</td></tr><tr><td>Painted aluminum</td><td>Smooth, solid color in a chosen finish</td><td>Room signs, plaques, architectural panels</td><td>Durable and lightweight, with a finish that wears well indoors.</td></tr><tr><td>Brushed metal</td><td>Textured metallic grain with a refined look</td><td>Lobby walls and corporate interiors</td><td>High durability; resists wear in busy areas.</td></tr><tr><td>PVC</td><td>Smooth, matte surface</td><td>Room signs, wall signs, indoor panels</td><td>Good for indoor use. It is softer than metal, so avoid heavy contact.</td></tr><tr><td>Vinyl</td><td>Printed or cut color on flexible film</td><td>Walls, glass, floors, decals</td><td>Lasts for years indoors and is easy to update or remove.</td></tr></tbody></table>",
       "doc_section": 5
     },
     {
@@ -220,8 +220,7 @@
           "html": "<p>Interior signs that carry the brand into the room. <strong>Retail and consultation rooms</strong> use wall graphics, door signs, and small brand plaques.</p>"
         }
       ],
-      "doc_section": 8,
-      "after_html": "<p>Schools and campuses can start with our <a href=\"/nyc/school-signs/\">NYC school signage</a>.</p>"
+      "doc_section": 8
     },
     {
       "type": "features-grid",
@@ -312,7 +311,7 @@
         },
         {
           "q": "What material is best for a lobby sign?",
-          "a_html": "<p>Acrylic and brushed metal are two popular choices. Acrylic offers glossy color and supports backlighting, while brushed metal provides a refined look that holds up well in busy areas. The best choice depends on your wall, your lighting, and your brand. See our <a href=\"/nyc/resources/lobby-sign-cost-nyc/\">lobby sign cost guide</a> for price differences.</p>"
+          "a_html": "<p>Acrylic and brushed metal are two popular choices. Acrylic offers glossy color and supports backlighting, while brushed metal provides a refined look that holds up well in busy areas. The best choice depends on your wall, your lighting, and your brand. See our <strong>lobby sign cost guide</strong> for price differences.</p>"
         },
         {
           "q": "Do interior signs need building management approval in NYC?",

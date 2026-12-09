@@ -98,7 +98,7 @@
     {
       "type": "inquiry",
       "h2": "Ready to Send Your Checklist?",
-      "intro_html": "<p>Send photos, sizes, and your logo, and we will come back with questions and a quote. We serve all five boroughs. <a href=\"#inquiry\">Request a sign quote</a>.</p>"
+      "intro_html": "<p>Send photos, sizes, and your logo, and we will come back with questions and a quote. We serve all five boroughs. Prefer to talk it through first? Go to our <a href=\"/nyc/contact/\">NYC quote page</a>. <a href=\"#inquiry\">Request a sign quote</a>.</p>"
     }
   ],
   "aside_cta": {

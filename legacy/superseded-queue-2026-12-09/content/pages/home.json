@@ -118,8 +118,7 @@
           "html": "<p>Clear identification at every door. <strong>Door signs</strong> carry suite numbers, tenant names, and room labels in one consistent style across a building.</p>"
         }
       ],
-      "doc_section": 5,
-      "after_html": "<p>Need banners, wall prints or event graphics? See <a href=\"/nyc/large-format-printing-services/\">large format printing in NYC</a>.</p>"
+      "doc_section": 5
     },
     {
       "type": "features-grid",
@@ -180,11 +179,6 @@
           "title": "Offices and Properties",
           "image": "nyc-home-industries-03",
           "html": "<p>Tenant signage that keeps a building consistent. Lobby directories, suite signs, and landlord-approved exterior panels give property managers one design standard for every tenant. <a href=\"/nyc/offices-properties/\">Learn more about signs for offices and properties.</a></p>"
-        },
-        {
-          "title": "Schools",
-          "image": "nyc-school-signs-areas-01",
-          "html": "<p>Classroom, hallway and campus signs. See <a href=\"/nyc/school-signs/\">school signs in NYC</a>.</p>"
         }
       ],
       "doc_section": 7
