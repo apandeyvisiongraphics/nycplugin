@@ -54,7 +54,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "landing",
     "content": "content/pages/banners.json",
     "service": true,
-    "image": "nyc-banners-hero-01"
+    "image": "nyc-banners-hero-01",
+    "draft_template": "landing",
+    "draft_content": "content/pages/banners.draft.json",
+    "draft_title": "Custom Banners NYC | Vinyl, Mesh & Fabric | Vision Graphics",
+    "draft_description": "Custom vinyl, mesh and fabric banners for NYC storefronts, events and job sites, with grommets, pole pockets and hems, plus delivery or installation options."
   },
   "/nyc/blade-signs/": {
     "title": "Blade Signs NYC | Projecting Signs | Vision Graphics",
@@ -72,7 +76,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "landing",
     "content": "content/pages/brooklyn.json",
     "service": true,
-    "image": "nyc-brooklyn-hero-01"
+    "image": "nyc-brooklyn-hero-01",
+    "draft_template": "landing",
+    "draft_content": "content/pages/brooklyn.draft.json",
+    "draft_title": "Brooklyn Signs: Custom Business Signs | Vision Graphics NYC",
+    "draft_description": "Custom signs for Brooklyn storefronts, offices, and buildings, from Williamsburg to Bay Ridge. Design, fabrication, permit guidance, and partner installation."
   },
   "/nyc/building-signs/": {
     "title": "Building identification with the site in mind | Vision Graphics New York",
@@ -108,7 +116,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "landing",
     "content": "content/pages/channel-letter-signs.json",
     "service": true,
-    "image": "nyc-channel-letter-signs-hero-01"
+    "image": "nyc-channel-letter-signs-hero-01",
+    "draft_template": "landing",
+    "draft_content": "content/pages/channel-letter-signs.draft.json",
+    "draft_title": "Channel Letter Signs NYC | Front-Lit & Halo-Lit",
+    "draft_description": "Custom channel letter signs for New York City storefronts. Front-lit, halo-lit, and combination LED letters, with permit guidance, fabrication, and installation."
   },
   "/nyc/contact/": {
     "title": "Request a Sign Quote in NYC | Vision Graphics NYC",
@@ -117,7 +129,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "landing",
     "content": "content/pages/contact.json",
     "service": false,
-    "image": "/nyc/assets/vg-logo-dark.webp"
+    "image": "/nyc/assets/vg-logo-dark.webp",
+    "draft_template": "landing",
+    "draft_content": "content/pages/contact.draft.json",
+    "draft_title": "Request a Sign Quote in NYC | Vision Graphics NYC",
+    "draft_description": "Send photos and a few details about your NYC sign project. A Vision Graphics project lead replies within one business day with next steps and a quote."
   },
   "/nyc/corrugated-signage/": {
     "title": "Corrugated signs for planned short-term use | Vision Graphics New York",
@@ -144,7 +160,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "service",
     "content": "content/services/custom-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-service-custom-signs-960.webp"
+    "image": "/nyc/assets/mcs-new-service-custom-signs-960.webp",
+    "draft_template": "service",
+    "draft_content": "content/services/custom-signs.draft.json",
+    "draft_title": "Custom signs shaped around the job | Vision Graphics New York",
+    "draft_description": "A custom sign starts with a communication problem, not a predetermined material."
   },
   "/nyc/digital-signs/": {
     "title": "Digital sign project planning | Vision Graphics New York",
@@ -163,15 +183,6 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "content": "content/services/dimensional-letter-signs.json",
     "service": true,
     "image": "/nyc/assets/mcs-new-dimensional-lobby-letters-960.webp"
-  },
-  "/nyc/directional-signs/": {
-    "title": "Directional signs at the moment of decision | Vision Graphics New York",
-    "description": "Directional signs are most useful where someone must choose a route.",
-    "file": "directional-signs.php",
-    "template": "service",
-    "content": "content/services/directional-signs.json",
-    "service": true,
-    "image": "/nyc/assets/vg-wayfinding-ada-960.webp"
   },
   "/nyc/door-signs/": {
     "title": "Door signs that identify the destination | Vision Graphics New York",
@@ -225,7 +236,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "service",
     "content": "content/services/floor-graphics.json",
     "service": true,
-    "image": "/nyc/assets/mcs-interior-signs-960.webp"
+    "image": "/nyc/assets/mcs-interior-signs-960.webp",
+    "draft_template": "service",
+    "draft_content": "content/services/floor-graphics.draft.json",
+    "draft_title": "Floor graphics with a defined purpose | Vision Graphics New York",
+    "draft_description": "Floor graphics put a message into the path people use, which makes placement and material suitability essential."
   },
   "/nyc/gallery/custom-signs/": {
     "title": "Custom sign design inspiration | Vision Graphics New York",
@@ -288,7 +303,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "service",
     "content": "content/services/hanging-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-service-exterior-signs-960.webp"
+    "image": "/nyc/assets/mcs-new-service-exterior-signs-960.webp",
+    "draft_template": "service",
+    "draft_content": "content/services/hanging-signs.draft.json",
+    "draft_title": "Hanging signs that use the overhead space | Vision Graphics New York",
+    "draft_description": "Hanging signs can make a destination visible when wall space is limited or when a message needs to be seen above surrounding activity."
   },
   "/nyc/": {
     "title": "Custom Signs NYC: Design, Build & Install | Vision Graphics",
@@ -297,7 +316,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "landing",
     "content": "content/pages/home.json",
     "service": false,
-    "image": "nyc-home-hero-01"
+    "image": "nyc-home-hero-01",
+    "draft_template": "landing",
+    "draft_content": "content/pages/home.draft.json",
+    "draft_title": "Custom Signs NYC: Design, Build & Install | Vision Graphics",
+    "draft_description": "Custom signs for New York City businesses and property managers. Storefront, lobby, and office signs from design to installation. Send a photo for a quote."
   },
   "/nyc/interior-directory-signs/": {
     "title": "Office Directory Signs NYC | Building & Lobby Directories",
@@ -306,7 +329,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "landing",
     "content": "content/pages/interior-directory-signs.json",
     "service": true,
-    "image": "nyc-interior-directory-signs-hero-01"
+    "image": "nyc-interior-directory-signs-hero-01",
+    "draft_template": "landing",
+    "draft_content": "content/pages/interior-directory-signs.draft.json",
+    "draft_title": "Office Directory Signs NYC | Building & Lobby Directories",
+    "draft_description": "Office and building directory signs for NYC lobbies and multi-tenant buildings. Changeable tenant inserts, clear layouts, and installation. Get a quote."
   },
   "/nyc/interior-signs/": {
     "title": "Interior Signs NYC: Lobby, Office & ADA | Vision Graphics",
@@ -315,7 +342,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "landing",
     "content": "content/pages/interior-signs.json",
     "service": true,
-    "image": "nyc-interior-signs-hero-01"
+    "image": "nyc-interior-signs-hero-01",
+    "draft_template": "landing",
+    "draft_content": "content/pages/interior-signs.draft.json",
+    "draft_title": "Interior Signs NYC: Lobby, Office & ADA | Vision Graphics",
+    "draft_description": "Interior signs for New York City offices and buildings. Lobby, office, ADA, and wayfinding signs, designed, made, and installed through one project lead."
   },
   "/nyc/large-format-printing-services/": {
     "title": "Large Format Printing NYC | Posters, Banners & Wall Graphics",
@@ -333,7 +364,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "landing",
     "content": "content/pages/lobby-signs.json",
     "service": true,
-    "image": "nyc-lobby-signs-hero-01"
+    "image": "nyc-lobby-signs-hero-01",
+    "draft_template": "landing",
+    "draft_content": "content/pages/lobby-signs.draft.json",
+    "draft_title": "Lobby Signs NYC: Custom Reception Signage | Vision Graphics",
+    "draft_description": "Lobby and reception signs for NYC offices. Acrylic, brushed metal, and dimensional logo signs, with old sign removal and after-hours installs. Get a quote."
   },
   "/nyc/magnetic-signs/": {
     "title": "Magnetic signs for suitable removable applications | Vision Graphics New York",
@@ -351,7 +386,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "landing",
     "content": "content/pages/manhattan.json",
     "service": true,
-    "image": "nyc-manhattan-hero-01"
+    "image": "nyc-manhattan-hero-01",
+    "draft_template": "landing",
+    "draft_content": "content/pages/manhattan.draft.json",
+    "draft_title": "Signs Manhattan: Offices & Storefronts | Vision Graphics NYC",
+    "draft_description": "Sign company for Manhattan offices, lobbies, and storefronts: building approvals, insurance certificates, after-hours installs, and landmark district planning."
   },
   "/nyc/metal-signs/": {
     "title": "Metal signs with a considered finish | Vision Graphics New York",
@@ -387,7 +426,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "landing",
     "content": "content/pages/office-signs.json",
     "service": true,
-    "image": "nyc-office-signs-hero-01"
+    "image": "nyc-office-signs-hero-01",
+    "draft_template": "landing",
+    "draft_content": "content/pages/office-signs.draft.json",
+    "draft_title": "Office Signs NYC | Custom Office Signage | Vision Graphics",
+    "draft_description": "Custom office signs for NYC workplaces. Room ID, wall, suite, and wayfinding signs, designed as one system and installed around your business hours. Get a quote."
   },
   "/nyc/offices-properties/": {
     "title": "Signs for offices and managed properties | Vision Graphics New York",
@@ -405,7 +448,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "service",
     "content": "content/services/parking-signs.json",
     "service": true,
-    "image": "/nyc/assets/vg-wayfinding-ada-960.webp"
+    "image": "/nyc/assets/vg-wayfinding-ada-960.webp",
+    "draft_template": "service",
+    "draft_content": "content/services/parking-signs.draft.json",
+    "draft_title": "Parking and property-use signs | Vision Graphics New York",
+    "draft_description": "Parking signs help a property explain where vehicles should go and which spaces have a particular purpose."
   },
   "/nyc/political-signs/": {
     "title": "Campaign signs with clear approved artwork | Vision Graphics New York",
@@ -423,7 +470,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "service",
     "content": "content/services/post-and-panel-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-service-custom-signs-960.webp"
+    "image": "/nyc/assets/mcs-new-service-custom-signs-960.webp",
+    "draft_template": "service",
+    "draft_content": "content/services/post-and-panel-signs.draft.json",
+    "draft_title": "Post and panel sign concepts for property information | Vision Graphics New York",
+    "draft_description": "A post and panel sign places a defined message between or alongside supports, often near a property entrance or an approved temporary display area."
   },
   "/nyc/products/": {
     "title": "Explore signs and graphics by purpose | Vision Graphics New York",
@@ -504,7 +555,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "blog",
     "content": "content/blog/resources--lobby-sign-cost-nyc.json",
     "service": false,
-    "image": "nyc-lobby-sign-cost-nyc-hero-01"
+    "image": "nyc-lobby-sign-cost-nyc-hero-01",
+    "draft_template": "blog",
+    "draft_content": "content/blog/resources--lobby-sign-cost-nyc.draft.json",
+    "draft_title": "Lobby Sign Cost in NYC: 2026 Price Guide | Vision Graphics",
+    "draft_description": "Lobby sign prices in NYC by material, plus the costs most guides miss: removal, wall patching, after-hours installs and building insurance requirements."
   },
   "/nyc/resources/material-lifecycle/": {
     "title": "Questions to ask about a sign’s useful life | Vision Graphics New York",
@@ -522,7 +577,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "blog",
     "content": "content/blog/resources--project-brief.json",
     "service": false,
-    "image": "nyc-project-brief-hero-01"
+    "image": "nyc-project-brief-hero-01",
+    "draft_template": "blog",
+    "draft_content": "content/blog/resources--project-brief.draft.json",
+    "draft_title": "Sign Quote Checklist for NYC: What to Send | Vision Graphics",
+    "draft_description": "Get an accurate sign quote in NYC the first time. Photos, measurements, artwork, materials, and building requirements to send, in one checklist. Start here."
   },
   "/nyc/resources/seasonal-signage/": {
     "title": "Plan seasonal graphics as a repeatable program | Vision Graphics New York",
@@ -540,7 +599,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "landing",
     "content": "content/pages/restaurants.json",
     "service": true,
-    "image": "nyc-restaurants-hero-01"
+    "image": "nyc-restaurants-hero-01",
+    "draft_template": "landing",
+    "draft_content": "content/pages/restaurants.draft.json",
+    "draft_title": "Restaurant Signs & Menu Boards NYC | Vision Graphics",
+    "draft_description": "Restaurant signs and menu boards for NYC, from the storefront to the dining room, plus permit guidance and installs scheduled around your service hours."
   },
   "/nyc/restroom-signs/": {
     "title": "Restroom signs within a clear interior system | Vision Graphics New York",
@@ -549,7 +612,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "service",
     "content": "content/services/restroom-signs.json",
     "service": true,
-    "image": "/nyc/assets/vg-wayfinding-ada-960.webp"
+    "image": "/nyc/assets/vg-wayfinding-ada-960.webp",
+    "draft_template": "service",
+    "draft_content": "content/services/restroom-signs.draft.json",
+    "draft_title": "Restroom signs within a clear interior system | Vision Graphics New York",
+    "draft_description": "Restroom identification is a small part of a building’s sign program with an important practical role."
   },
   "/nyc/retail/": {
     "title": "Signs for retail and local-service businesses | Vision Graphics New York",
@@ -585,7 +652,11 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "content": "content/pages/sign-installation.json",
     "service": true,
     "image": "nyc-sign-installation-hero-01",
-    "status": "published"
+    "status": "published",
+    "draft_template": "landing",
+    "draft_content": "content/pages/sign-installation.draft.json",
+    "draft_title": "Sign Installation in NYC: Removal & Repair | Vision Graphics",
+    "draft_description": "Sign installation in NYC for offices and storefronts. Old sign removal, wall patching, after-hours installs, and a certificate of insurance for your building."
   },
   "/nyc/signs-for-golf-tournaments/": {
     "title": "Golf tournament signs for an organized event | Vision Graphics New York",

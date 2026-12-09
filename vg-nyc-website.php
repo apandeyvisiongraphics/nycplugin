@@ -344,7 +344,13 @@ add_action('template_redirect', function () {
     $query = wp_parse_url($uri, PHP_URL_QUERY);
     $suffix = $query ? '?' . $query : '';
     if ($path !== $raw) { wp_safe_redirect(home_url($path) . $suffix, 301); exit; }
-    if (in_array($path, array('/nyc/request-quote/', '/nyc/meet-ed/'), true)) { wp_safe_redirect(home_url('/nyc/contact/') . $suffix, 301); exit; }
+    // Retired routes: one 301 hop to the page that replaced them.
+    $moved = array(
+        '/nyc/request-quote/' => '/nyc/contact/',
+        '/nyc/meet-ed/' => '/nyc/contact/',
+        '/nyc/directional-signs/' => '/nyc/wayfinding-signs/', // merged into wayfinding (SEO queue, Dec 2026)
+    );
+    if (isset($moved[$path])) { wp_safe_redirect(home_url($moved[$path]) . $suffix, 301); exit; }
     if ($path === '/nyc/privacy/') {
         if (vgnyc_privacy_valid($o['privacy'])) { wp_safe_redirect($o['privacy'], 302); exit; }
         status_header(503); echo 'Privacy information is being prepared. Please contact ekerins@visiondoesit.com.'; exit;

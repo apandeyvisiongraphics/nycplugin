@@ -1,0 +1,143 @@
+{
+  "batch": "queue-2026-12-09",
+  "source": "Abhishek Queue (SEO queue), NYC cards added Nov 25, Nov 30, Dec 3 and Dec 8; read 9 Dec 2026. Copy is exactly as on the cards.",
+  "files": {
+    "content/pages/channel-letter-signs.json": [
+      {"card": "vg-channel-letter-signs", "op": "insert_after",
+       "find": "Channel letters in NY suit shops, restaurants, and offices.",
+       "html": " They are one of several <a href=\"/nyc/exterior-signs/\">exterior signs in NYC</a> we design and make."}
+    ],
+    "content/blog/resources--project-brief.json": [
+      {"card": "vg-project-brief", "op": "insert_after",
+       "find": "We serve all five boroughs.",
+       "html": " Prefer to talk it through first? Go to our <a href=\"/nyc/contact/\">NYC quote page</a>."}
+    ],
+    "content/pages/sign-installation.json": [
+      {"card": "vg-sign-installation", "op": "link",
+       "find": "Planning a budget? Read our <strong>lobby sign cost guide</strong>.",
+       "text": "lobby sign cost guide", "href": "/nyc/resources/lobby-sign-cost-nyc/"}
+    ],
+    "content/pages/interior-signs.json": [
+      {"card": "vg-interior-signs", "op": "link", "all": true,
+       "find": "<strong>lobby sign cost guide</strong>",
+       "text": "lobby sign cost guide", "href": "/nyc/resources/lobby-sign-cost-nyc/"},
+      {"card": "vg-interior-signs (Dec 3)", "op": "link",
+       "find": "a full package of room, ADA, directory, and wayfinding signs",
+       "text": "wayfinding signs", "href": "/nyc/wayfinding-signs/"},
+      {"card": "vg-interior-signs (Dec 3)", "op": "insert_after",
+       "find": "a flexible and budget-friendly interior option that is easy to update later.",
+       "html": " Privacy needed? Add <a href=\"/nyc/window-film/\">window film for NYC interiors</a>."},
+      {"card": "vg-interior-signs (Dec 3)", "op": "append", "section": "Where Interior Signs Work", "field": "after_html",
+       "html": "<p>Schools and campuses can start with our <a href=\"/nyc/school-signs/\">NYC school signage</a>.</p>"},
+      {"card": "nyc-wayfinding-directional-redirect", "op": "replace_href", "from": "/nyc/directional-signs/", "to": "/nyc/wayfinding-signs/"}
+    ],
+    "content/pages/home.json": [
+      {"card": "nyc-lk-home", "op": "add_item", "section": "Signs in New York City for Every Industry", "after": "Offices and Properties",
+       "item": {"title": "Schools", "image": "nyc-school-signs-areas-01", "html": "<p>Classroom, hallway and campus signs. See <a href=\"/nyc/school-signs/\">school signs in NYC</a>.</p>"}},
+      {"card": "nyc-lk-home", "op": "append", "section": "Interior Signs for NYC Offices and Lobbies", "field": "after_html",
+       "html": "<p>Need banners, wall prints or event graphics? See <a href=\"/nyc/large-format-printing-services/\">large format printing in NYC</a>.</p>"}
+    ],
+    "content/pages/lobby-signs.json": [
+      {"card": "nyc-lk-lobby", "op": "link",
+       "find": "Elevator lobby signs here are wayfinding signs.",
+       "text": "wayfinding signs", "href": "/nyc/wayfinding-signs/"},
+      {"card": "nyc-lk-lobby", "op": "append", "section": "Where Lobby Signs Work", "item": "Tenant Entrances", "inline": true,
+       "html": " Glass entry? Pair the sign with <a href=\"/nyc/window-film/\">frosted and branded window film</a>."}
+    ],
+    "content/pages/office-signs.json": [
+      {"card": "nyc-lk-office", "op": "link",
+       "find": "from room ID and wall signs to directories and wayfinding",
+       "text": "directories and wayfinding", "href": "/nyc/wayfinding-signs/"},
+      {"card": "nyc-lk-office", "op": "append", "section": "Office Sign Materials", "field": "html",
+       "html": "<p>Add <a href=\"/nyc/window-film/\">privacy film to glass meeting rooms</a>.</p>"},
+      {"card": "nyc-wayfinding-directional-redirect", "op": "replace_href", "from": "/nyc/directional-signs/", "to": "/nyc/wayfinding-signs/"}
+    ],
+    "content/pages/interior-directory-signs.json": [
+      {"card": "nyc-wayfinding-directional-redirect", "op": "replace_href", "from": "/nyc/directional-signs/", "to": "/nyc/wayfinding-signs/"}
+    ],
+    "content/pages/contact.json": [
+      {"card": "nyc-lk-contact", "op": "link",
+       "find": "Send photos of your wall or storefront, rough sizes, and the building address",
+       "text": "Send photos of your wall or storefront", "href": "/nyc/resources/project-brief/"}
+    ],
+    "content/blog/resources--lobby-sign-cost-nyc.json": [
+      {"card": "nyc-lk-lobby-cost", "op": "append", "section": "How to Get an Accurate Quote", "field": "html",
+       "html": "<p>Our <a href=\"/nyc/resources/project-brief/\">NYC sign project brief</a> lists what to gather.</p>"}
+    ],
+    "content/pages/restaurants.json": [
+      {"card": "nyc-restaurants", "op": "append", "section": "Projects", "field": "intro_html",
+       "html": "<p>See how we coordinated graphics for restaurants in our <a href=\"/nyc/projects/cafe-rio/\">Café Rio project</a>.</p>"}
+    ],
+    "content/pages/banners.json": [
+      {"card": "nyc-banners", "op": "append", "section": "Banner Types", "field": "after_html",
+       "html": "<p>Need more than banners? See our <a href=\"/nyc/large-format-printing-services/\">large format printing in NYC</a> and <a href=\"/nyc/trade-show-displays/\">trade show displays in NYC</a>.</p>"}
+    ],
+    "content/services/custom-signs.json": [
+      {"card": "nyc-wayfinding-directional-redirect", "op": "replace_href", "from": "/nyc/directional-signs/", "to": "/nyc/wayfinding-signs/"}
+    ],
+    "content/services/floor-graphics.json": [
+      {"card": "nyc-wayfinding-directional-redirect", "op": "replace_href", "from": "/nyc/directional-signs/", "to": "/nyc/wayfinding-signs/"}
+    ],
+    "content/services/hanging-signs.json": [
+      {"card": "nyc-wayfinding-directional-redirect", "op": "replace_href", "from": "/nyc/directional-signs/", "to": "/nyc/wayfinding-signs/"}
+    ],
+    "content/services/parking-signs.json": [
+      {"card": "nyc-wayfinding-directional-redirect", "op": "replace_href", "from": "/nyc/directional-signs/", "to": "/nyc/wayfinding-signs/"}
+    ],
+    "content/services/post-and-panel-signs.json": [
+      {"card": "nyc-wayfinding-directional-redirect", "op": "replace_href", "from": "/nyc/directional-signs/", "to": "/nyc/wayfinding-signs/"}
+    ],
+    "content/services/restroom-signs.json": [
+      {"card": "nyc-wayfinding-directional-redirect", "op": "replace_href", "from": "/nyc/directional-signs/", "to": "/nyc/wayfinding-signs/"}
+    ]
+  },
+  "meta": {
+    "/nyc/manhattan/": {"title": "Signs Manhattan: Offices & Storefronts | Vision Graphics NYC"},
+    "/nyc/brooklyn/": {"title": "Brooklyn Signs: Custom Business Signs | Vision Graphics NYC"}
+  },
+  "remove_routes": {
+    "/nyc/directional-signs/": "/nyc/wayfinding-signs/"
+  },
+  "alts": {
+    "nyc-storefront-signs-projects-01": "Completed storefront sign on a New York City shopfront",
+    "nyc-storefront-signs-projects-02": "Storefront sign project for a street-level business in NYC",
+    "nyc-storefront-signs-projects-03": "Close view of a storefront sign installed in New York City",
+    "nyc-storefront-signs-projects-04": "Storefront sign seen from the sidewalk on an NYC street",
+    "nyc-window-film-projects-01": "Frosted window film installed on an office glass wall in NYC",
+    "nyc-window-film-projects-02": "Frosted privacy film on a conference room in a New York office",
+    "nyc-window-film-projects-03": "Cut logo frosting on office glass in New York City",
+    "nyc-window-film-projects-04": "Window film applied to glass partitions in an NYC office",
+    "nyc-window-graphics-projects-01": "Cut vinyl lettering on a storefront window in New York City",
+    "nyc-window-graphics-projects-02": "Printed window graphic on an NYC shop window",
+    "nyc-window-graphics-projects-03": "Perforated window graphic on a New York storefront",
+    "nyc-window-graphics-projects-04": "Seasonal promotion graphic on a shop window in NYC",
+    "nyc-school-signs-projects-01": "School sign project in a New York City school building",
+    "nyc-school-signs-projects-02": "Classroom and hallway signs installed in an NYC school",
+    "nyc-school-signs-projects-03": "School pride wall graphic in a New York school",
+    "nyc-school-signs-projects-04": "Campus sign installed at a school in New York City",
+    "nyc-manhattan-projects-01": "Office lobby sign installed in a Manhattan building",
+    "nyc-manhattan-projects-02": "Storefront sign on a Manhattan street",
+    "nyc-manhattan-projects-03": "Office sign project in a Manhattan high-rise",
+    "nyc-manhattan-projects-04": "Manhattan sign project, installed in an occupied building",
+    "nyc-brooklyn-projects-01": "Custom sign project for a Brooklyn storefront",
+    "nyc-brooklyn-projects-02": "Office sign project in a Brooklyn building",
+    "nyc-brooklyn-projects-03": "Channel letter sign installed on a Brooklyn commercial block",
+    "nyc-brooklyn-projects-04": "Brooklyn sign project, installed by our team",
+    "nyc-restaurants-projects-01": "Restaurant sign project in New York City",
+    "nyc-restaurants-projects-02": "Storefront and menu board project for an NYC restaurant",
+    "nyc-restaurants-projects-03": "Restaurant window graphics installed in New York",
+    "nyc-restaurants-projects-04": "Restaurant sign installed in NYC, finished project",
+    "nyc-large-format-printing-services-projects-01": "Large format print project delivered in New York City",
+    "nyc-large-format-printing-services-projects-02": "Wall graphic printed and installed for an NYC office",
+    "nyc-large-format-printing-services-projects-03": "Printed banners and posters for a New York project",
+    "nyc-large-format-printing-services-projects-04": "Large format printing project, finished and installed in NYC",
+    "nyc-banners-projects-01": "Custom banner project for a New York City business",
+    "nyc-banners-projects-02": "Printed vinyl banner hung on an NYC storefront",
+    "nyc-banners-projects-03": "Banner installed at a construction site in New York",
+    "nyc-banners-projects-04": "Event banner project in NYC, finished and hung",
+    "nyc-ada-signs-projects-01": "ADA braille sign project in an NYC office",
+    "nyc-ada-signs-projects-02": "Tactile room signs installed in a New York building",
+    "nyc-ada-signs-projects-03": "ADA restroom and exit signs for an NYC school",
+    "nyc-ada-signs-projects-04": "ADA sign set installed, finished project in New York"
+  }
+}
