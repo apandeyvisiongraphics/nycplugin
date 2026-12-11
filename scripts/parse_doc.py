@@ -181,6 +181,17 @@ def page(bl, source):
            'meta_description': None, 'h1': None, 'title_line': None, 'sections': [], 'images': [], 'links': []}
     cur = {'n': 0, 'label': '(preamble)', 'blocks': []}
     doc['sections'].append(cur)
+    # Some docs put the bold "Image" label in its own paragraph and the prompt ("AI Image: …")
+    # in the next one (batch 2026-12-11). Join them into the usual single "Image AI Image: …" block.
+    joined = []
+    for b in bl:
+        if (joined and re.match(r'^image\s*:?$', joined[-1]['text'], re.I)
+                and re.match(r'^ai image\s*:', b['text'], re.I)):
+            prev = joined.pop()
+            b = dict(b, text=prev['text'].rstrip(': ') + ' ' + b['text'],
+                     html=prev['html'] + ' ' + b['html'])
+        joined.append(b)
+    bl = joined
     for b in bl:
         t = b['text']
         m = SECTION.match(t)

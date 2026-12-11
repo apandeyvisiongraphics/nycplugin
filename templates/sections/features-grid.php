@@ -1,7 +1,7 @@
 <?php
 /**
  * Section: features-grid. Fields: h2, intro_html?, items_heading?, image? (slot id, shown beside the intro),
- * images? (2 slot ids, shown as a pair beside the intro), after_html? (below the cards, e.g. a table), and either items [{title, html?, image?}]
+ * images? (2 slot ids shown as a pair beside the intro; 3 show as one wide image over a pair), after_html? (below the cards, e.g. a table), and either items [{title, html?, image?}]
  * or groups [{label, intro_html?, image?, items [...]}] (group label H3 with its image beside it, card titles H4).
  */
 if (!defined('ABSPATH')) { http_response_code(404); exit; }
@@ -27,7 +27,7 @@ return function (array $s, array $ctx) {
     if (!empty($s['intro_html'])) { $h .= '<div class="vg-prose vg-intro">' . vgnyc_kses($s['intro_html']) . '</div>'; }
     $h .= '</div>';
     if ($pair) {
-        $h .= '<div class="vg-media vg-media--pair">';
+        $h .= '<div class="vg-media vg-media--pair' . (count($s['images']) === 3 ? ' vg-media--trio' : '') . '">';
         foreach ($s['images'] as $slot) { $h .= '<figure>' . vgnyc_image($slot, array('sizes' => '(max-width: 700px) 50vw, 25vw')) . '</figure>'; }
         $h .= '</div>';
     } elseif ($img) {
