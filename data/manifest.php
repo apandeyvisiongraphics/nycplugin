@@ -162,7 +162,12 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "service",
     "content": "content/services/dimensional-letter-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-dimensional-lobby-letters-960.webp"
+    "image": "/nyc/assets/mcs-new-dimensional-lobby-letters-960.webp",
+    "draft_template": "landing",
+    "draft_content": "content/pages/dimensional-letter-signs.json",
+    "draft_title": "Dimensional Letters & 3D Signs NYC | Vision Graphics",
+    "draft_description": "Custom 3D dimensional letters for NYC lobbies, offices, and storefronts in metal, acrylic, or PVC. Compare materials and mounting, with partner installation.",
+    "draft_image": "nyc-dimensional-letter-signs-hero-01"
   },
   "/nyc/door-signs/": {
     "title": "Door signs that identify the destination | Vision Graphics New York",
@@ -171,7 +176,12 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "service",
     "content": "content/services/door-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-service-custom-signs-960.webp"
+    "image": "/nyc/assets/mcs-new-service-custom-signs-960.webp",
+    "draft_template": "landing",
+    "draft_content": "content/pages/door-signs.json",
+    "draft_title": "Custom Door Signs & Nameplates NYC | Vision Graphics",
+    "draft_description": "Custom door signs and nameplates for NYC offices and buildings: suite numbers, room IDs, changeable inserts and door numbers, with installation options.",
+    "draft_image": "nyc-door-signs-hero-01"
   },
   "/nyc/environmental-graphics/": {
     "title": "Environmental graphics for a connected place | Vision Graphics New York",
@@ -360,7 +370,12 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "service",
     "content": "content/services/mission-statement-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-hero-image-960.webp"
+    "image": "/nyc/assets/mcs-new-hero-image-960.webp",
+    "draft_template": "landing",
+    "draft_content": "content/pages/mission-statement-signs.json",
+    "draft_title": "Mission Statement Signs & Values Walls | Vision Graphics",
+    "draft_description": "Mission statement signs and core values walls for NYC offices, schools, and clinics in dimensional letters, acrylic panels, wall graphics, or vinyl lettering.",
+    "draft_image": "nyc-mission-statement-signs-hero-01"
   },
   "/nyc/monument-signs/": {
     "title": "Monument sign concepts for a property entrance | Vision Graphics New York",
@@ -558,7 +573,12 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "service",
     "content": "content/services/retractable-banners.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-service-retractable-banners-960.webp"
+    "image": "/nyc/assets/mcs-new-service-retractable-banners-960.webp",
+    "draft_template": "landing",
+    "draft_content": "content/pages/retractable-banners.json",
+    "draft_title": "Retractable Banners & Pull-Up Stands NYC | Vision Graphics",
+    "draft_description": "Retractable banner stands for NYC trade shows, lobbies, and events. Compare stand types and sizes, ask about replacement graphics, and plan your event date.",
+    "draft_image": "nyc-retractable-banners-hero-01"
   },
   "/nyc/school-signs/": {
     "title": "School Signs NYC | Signage for Schools | Vision Graphics",
@@ -657,7 +677,12 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "service",
     "content": "content/services/vinyl-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-service-custom-signs-960.webp"
+    "image": "/nyc/assets/mcs-new-service-custom-signs-960.webp",
+    "draft_template": "landing",
+    "draft_content": "content/pages/vinyl-signs.json",
+    "draft_title": "Vinyl Signs & Vinyl Lettering NYC | Vision Graphics",
+    "draft_description": "Custom vinyl signs and lettering for NYC doors, glass, walls, and suites. Compare cut and printed vinyl, then plan installation through licensed partners.",
+    "draft_image": "nyc-vinyl-signs-hero-01"
   },
   "/nyc/wall-decals/": {
     "title": "Wall decals for focused messages | Vision Graphics New York",
@@ -675,7 +700,12 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "service",
     "content": "content/services/wall-graphics.json",
     "service": true,
-    "image": "/nyc/assets/mcs-interior-signs-960.webp"
+    "image": "/nyc/assets/mcs-interior-signs-960.webp",
+    "draft_template": "landing",
+    "draft_content": "content/pages/wall-graphics.json",
+    "draft_title": "Custom Wall Graphics & Murals NYC | Vision Graphics",
+    "draft_description": "Custom wall graphics and murals for NYC offices, schools, retail and gyms: wall wraps, cut decals and logo walls, with installation through licensed partners.",
+    "draft_image": "nyc-wall-graphics-hero-01"
   },
   "/nyc/wall-murals/": {
     "title": "Custom wall murals for immersive interiors | Vision Graphics New York",

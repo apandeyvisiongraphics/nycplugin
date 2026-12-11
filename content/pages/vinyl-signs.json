@@ -1,0 +1,241 @@
+{
+  "route": "/nyc/vinyl-signs/",
+  "source": "NYCLandingPages812.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Vinyl Signs and Lettering in NYC",
+      "lead_html": "<p>Vinyl lettering puts your name, hours, and suite number straight onto your doors, glass, and walls.</p><p>Vision Graphics makes vinyl signs in Salt Lake City and installs them through licensed partners.</p><p>One project lead manages your measurements, proof, and installation date.</p><p><strong>CTA buttons: <a href=\"#inquiry\">Get a Quote</a></strong> | <a href=\"#inquiry\">Send a Photo</a></p>",
+      "image": "nyc-vinyl-signs-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Cut or Printed",
+          "text": "Chosen for your artwork",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        },
+        {
+          "title": "5 Boroughs",
+          "text": "Citywide service",
+          "icon": "map-pin"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "rich-text",
+      "h2": "Vinyl Signs for NYC Businesses",
+      "html": "<p>Vinyl signs are film graphics cut or printed to shape, then applied to an existing surface.</p><p>They suit door lettering, business names on glass, wall messages, and room or suite details. No separate sign panel is needed for these.</p><p>Send a photo of the door or glass, a rough width and height, and the wording. We reply with questions, then a proof and quote.</p>",
+      "doc_section": 3
+    },
+    {
+      "type": "features-grid",
+      "h2": "Vinyl Lettering in New York, NY for Doors, Glass and Walls",
+      "intro_html": "<p>Custom vinyl lettering handles the practical messages visitors look for first. Decide what someone needs at the door, then set the rest in smaller type or leave it off.</p>",
+      "items": [
+        {
+          "title": "Store Hours and Door Lettering",
+          "html": "<p>Post opening hours, entry notes, and delivery directions where people stop. Keep the wording short, so store hours lettering reads from a step or two back. Check holiday and weekend times before you approve the proof.</p>"
+        },
+        {
+          "title": "Suite Numbers and Business Names",
+          "html": "<p>Suite number lettering and a company name can sit together on a glass or painted door. For fixed plates and changing names, see <a href=\"/nyc/door-signs/\">door signs and nameplates</a>.</p>"
+        },
+        {
+          "title": "Logos on Glass",
+          "html": "<p>Cut a one-color mark, or print a logo with several colors or shading. Larger window designs belong with <a href=\"/nyc/window-graphics/\">window graphics</a>.</p>"
+        },
+        {
+          "title": "Wall Lettering",
+          "html": "<p>Vinyl letters can carry a room name, a short value statement, or a directional note. Tell us how the wall is painted and textured, since both affect how film holds.</p>"
+        },
+        {
+          "title": "Safety Markings on Glass",
+          "html": "<p>Clear doors and large panes may need markings that people can see. Our <a href=\"/nyc/window-film/\">window film page</a> covers glass marking. Ask <a href=\"#inquiry\">our team</a> what we can supply.</p>"
+        }
+      ],
+      "image": "nyc-vinyl-signs-lettering-01",
+      "doc_section": 4
+    },
+    {
+      "type": "image-text",
+      "h2": "Cut Vinyl vs Printed Vinyl",
+      "html": "<p>Cut vinyl suits solid-color letters and simple shapes. Printed vinyl suits photos, gradients, and many colors.</p><table><thead><tr><th>Point</th><th>Cut vinyl</th><th>Printed vinyl</th></tr></thead><tbody><tr><td>What it is</td><td>Shapes cut from colored film</td><td>Artwork printed on film, then trimmed</td></tr><tr><td>Artwork it suits</td><td>Text and flat logos</td><td>Photos, gradients and detailed marks</td></tr><tr><td>Color</td><td>One film color per piece</td><td>Full color</td></tr><tr><td>Background</td><td>Surface shows between letters</td><td>Film covers the printed area, unless clear film is used</td></tr><tr><td>Typical uses</td><td>Hours, names, suite numbers</td><td>Detailed logos and graphic panels</td></tr><tr><td>What to send</td><td>Wording, font and color codes</td><td>Vector or high-resolution artwork</td></tr></tbody></table><p>A job can use both, such as a printed logo above cut hours. If you only have a photo of an old sign, send it and ask what artwork we still need.</p>",
+      "image": "nyc-vinyl-signs-cut-printed-01",
+      "doc_section": 5
+    },
+    {
+      "type": "cta-band",
+      "h2": "Send a Photo of the Door or Glass",
+      "html": "<p>Add the wording and a rough size. We will tell you what else is needed to draw and price it.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "rich-text",
+      "h2": "Which Vinyl Film Suits the Job?",
+      "html": "<p>The surface, exposure, and time it needs to stay up determine the film.</p><p>Cast film is generally the longer-lasting type and follows curves well. Calendered film often suits flat surfaces and shorter-term messages.</p><p>Indoor paint, exterior glass and textured walls each ask something different of the adhesive. Ask which film we propose for yours, and say how long you expect to keep it. We can also talk through <strong>sign materials</strong> for your surface and exposure.</p>",
+      "doc_section": 6
+    },
+    {
+      "type": "features-grid",
+      "h2": "Installation, After-Hours Work and Removal",
+      "intro_html": "<p>A clean result starts with accurate sizes and a surface that is ready for film.</p>",
+      "items": [
+        {
+          "title": "Measuring and Proof",
+          "html": "<p>Share straight-on photos and measurements of each door, pane, or wall. You approve wording, size, and color on a proof before production.</p>"
+        },
+        {
+          "title": "Installation Timing",
+          "html": "<p>Licensed installation partners apply the vinyl, and you can request evening or weekend slots. After-hours labor may add cost, as confirmed in the quote. See <a href=\"/nyc/sign-installation/\">sign installation</a>.</p>"
+        },
+        {
+          "title": "Removal and Replacement",
+          "html": "<p>Tell us if old lettering has to come off first. Results vary with film age, adhesive, and surface. Ask our team how removal and any paint repair would be scoped.</p>"
+        },
+        {
+          "title": "Permits and Landmark Rules",
+          "html": "<p>Exterior lettering over six square feet, or lit, may need a city sign permit, and zoning still applies. In landmark districts, vinyl on storefront glass may be limited to 20 percent of the glass area. Your landlord may have rules too.</p>"
+        },
+        {
+          "title": "Lead Time",
+          "html": "<p>Allow about one to two weeks from approved proof for simple graphics, plus freight from Salt Lake City. Treat this as a planning range. It implies no price.</p>"
+        }
+      ],
+      "image": "nyc-vinyl-signs-installation-01",
+      "doc_section": 7
+    },
+    {
+      "type": "features-grid",
+      "h2": "Where Vinyl Fits in Your Space",
+      "intro_html": "<p>Vinyl graphics for New York businesses also include larger and shaped work. Choose the page that matches your surface.</p>",
+      "items": [
+        {
+          "title": "Window Graphics",
+          "html": "<p>Storefront displays, promotions and perforated one-way film for larger panes of glass. See <a href=\"/nyc/window-graphics/\">window graphics options</a>.</p>"
+        },
+        {
+          "title": "Wall Graphics",
+          "html": "<p>Printed panels and branded artwork for office, retail and shared interior walls where lettering alone is too small. See <a href=\"/nyc/wall-graphics/\">wall graphics</a>.</p>"
+        },
+        {
+          "title": "Custom Decals",
+          "html": "<p>Individual shapes and repeated marks for products, equipment, counters and displays, ordered as pieces or sets. See <a href=\"/nyc/custom-decals/\">custom decals</a>.</p>"
+        },
+        {
+          "title": "Window Film",
+          "html": "<p>Frosted and privacy film for meeting rooms, suite entries and glass partitions that need screening. See <a href=\"/nyc/window-film/\">window film</a>.</p>"
+        }
+      ],
+      "after_html": "<p>For a full suite package, see <a href=\"/nyc/office-signs/\">office signs</a>. For the main sign above your entrance, see <a href=\"/nyc/storefront-signs/\">storefront signs</a>.</p>",
+      "doc_section": 8
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-vinyl-signs-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-vinyl-signs-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-vinyl-signs-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-vinyl-signs-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Vinyl lettering and graphics from other Vision Graphics locations. Browse <a href=\"/nyc/projects/\">more sign projects</a>.</p>",
+      "doc_section": 9
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "Seeing the hours drawn on a photo of our door made sizing an easy call.",
+          "name": "Sunniva Radcliffe",
+          "role": "Director",
+          "company": "Radcliffe Tutoring"
+        },
+        {
+          "quote": "We sent three door photos and got clear questions back before any design work.",
+          "name": "Emeka Vandersloot",
+          "role": "Owner",
+          "company": "Vandersloot Framing"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 10
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "Who does vinyl lettering for office doors and storefronts in NYC?",
+          "a_html": "<p>Vision Graphics does vinyl lettering for NYC office doors, storefront glass, and interior walls. The company makes the graphics in Salt Lake City, licensed partners apply them, and a project lead handles measurements, proof, and scheduling. Send a photo of the door or glass to start.</p>"
+        },
+        {
+          "q": "How long does vinyl lettering last?",
+          "a_html": "<p>There is no single lifespan. Film type, adhesive, sun, weather, cleaning, contact, and the surface all affect how long lettering stays sharp. Indoor work usually faces less wear than an exterior door. Tell us where it will go and how long you need it.</p>"
+        },
+        {
+          "q": "Can vinyl lettering be removed cleanly?",
+          "a_html": "<p>Often it can, though no result is certain in advance: older film, direct sun, the adhesive type, and the surface underneath all matter. Painted walls may need touch-up afterward. Send close photos of the existing lettering so our team can discuss removal.</p>"
+        },
+        {
+          "q": "Can you match our brand colors?",
+          "a_html": "<p>Send your color codes and logo files, and we will review the closest options. Cut film comes in set colors, while printed film is mixed during printing, so that results can differ. Approve the choice on a proof, and ask our team about physical samples.</p>"
+        },
+        {
+          "q": "What is the difference between cut and printed vinyl?",
+          "a_html": "<p>Cut vinyl is trimmed from colored film into letters or simple shapes. Printed vinyl carries artwork printed onto film, which suits photos, gradients, and many colors. Hours and suite numbers usually work well in cut vinyl. A detailed logo often calls for printing.</p>"
+        },
+        {
+          "q": "Does vinyl lettering need a permit in NYC?",
+          "a_html": "<p>It may, on the exterior. City guidance exempts signs painted on a building and unlit signs under six square feet from the sign permit. Zoning still applies, and landmark districts add limits. Interior lettering is a separate matter, so confirm rules with your landlord.</p>"
+        },
+        {
+          "q": "Can you install after hours?",
+          "a_html": "<p>You can request an evening or weekend slot, and we'll plan around your building's access rules. After-hours labor may add cost, which appears in your quote. Share loading, security, and certificate of insurance requirements early so we can confirm the date.</p>"
+        },
+        {
+          "q": "What is the smallest vinyl job you take?",
+          "a_html": "<p>Ask our team before you assume a job is too small. We have not published a minimum. A single door with hours or a suite number is worth describing, with a photo, rough size, and wording, so the answer fits your project.</p><p>Have a different question? Ask <a href=\"#inquiry\">our team</a>.</p>"
+        }
+      ],
+      "doc_section": 11
+    },
+    {
+      "type": "inquiry",
+      "h2": "Send a Photo of the Door or Glass",
+      "intro_html": "<p>Add the wording and a rough size. We will tell you what else is needed to draw and price it.</p>",
+      "doc_section": 12
+    }
+  ]
+}

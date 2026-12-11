@@ -677,6 +677,246 @@
     "notes": "Four image slots, real photos only, no AI images. Choose any channel letter sign projects from other locations. Remove section if no project images available.",
     "caption": ""
   },
+  "nyc-dimensional-letter-signs-hero-01": {
+    "page": "/nyc/dimensional-letter-signs/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Office entry with large raised terracotta and brushed metal shapes on a limewash wall casting crisp shadows in afternoon sun",
+    "prompt": "Photorealistic wide photograph, 16:9, of a gallery-like office entry where large raised abstract geometric shapes in painted terracotta and brushed metal sit on a limewash wall, long afternoon sunlight throwing crisp shadows beneath them. A visitor with a rolled drawing walks past on a pale stone floor. Warm neutral palette, natural color on the visitor's olive coat. Calm space at upper left; no readable letters or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-dimensional-letter-signs-mounting-01": {
+    "page": "/nyc/dimensional-letter-signs/",
+    "section": "mounting",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Side view of a painted dimensional shape mounted flush against a plaster wall, a fingertip showing there is no gap",
+    "prompt": "Photorealistic close photograph, 3:2, side view of a thick painted abstract curved shape sitting flat against a pale plaster wall, a fingertip touching its edge to show there is no gap. Soft window light from the left, shallow depth of field, cream and sand palette with natural color on a rust sleeve cuff. Tight composition, subject central. No readable letters, logos, or visible text. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-dimensional-letter-signs-mounting-02": {
+    "page": "/nyc/dimensional-letter-signs/",
+    "section": "mounting",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Brushed aluminum shape held off a clay-colored wall on short metal standoff pins, showing the gap and shadow",
+    "prompt": "Photorealistic macro photograph, 3:2, low side angle of a brushed aluminum abstract ring shape held slightly off a deep clay-colored wall on short round metal pins, the gap and soft shadow clearly visible. Warm raking light, fine metal grain, blurred room edge at right with natural color from a green plant leaf. Subject in the central 60%; no readable letters or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-dimensional-letter-signs-mounting-03": {
+    "page": "/nyc/dimensional-letter-signs/",
+    "section": "mounting",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Fabricator positioning raised metal shapes onto an oak backer panel resting on padded trestles",
+    "prompt": "Photorealistic photograph, 3:2, of a fabricator positioning raised abstract metal shapes onto an oval oak backer panel resting on padded trestles, a pencil guide sheet underneath. Bright workshop window light; angled overhead view; timber, silver, and canvas tones, with natural color on the fabricator's mustard sleeve. Subject central. No readable letters, logos, or brand marks. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-dimensional-letter-signs-projects-01": {
+    "page": "/nyc/dimensional-letter-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use dimensional letter projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use dimensional letter projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-dimensional-letter-signs-projects-02": {
+    "page": "/nyc/dimensional-letter-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use dimensional letter projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use dimensional letter projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-dimensional-letter-signs-projects-03": {
+    "page": "/nyc/dimensional-letter-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use dimensional letter projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use dimensional letter projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-dimensional-letter-signs-projects-04": {
+    "page": "/nyc/dimensional-letter-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use dimensional letter projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use dimensional letter projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-door-signs-building-01": {
+    "page": "/nyc/door-signs/",
+    "section": "building",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Property manager and tenant in an office corridor holding a sample plate next to an existing door plate to compare size and finish",
+    "prompt": "Photorealistic photograph, 3:2, of a property manager and a tenant standing in an upper-floor corridor, holding a blank sample plate up next to an existing blank wall plate to compare size and finish, a ring binder tucked under one arm. Warm wall sconces, taupe carpet, painted wood doors, side view. Soft neutral palette with natural color on the binder. No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-door-signs-hero-01": {
+    "page": "/nyc/door-signs/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "View from inside a small office of a visitor knocking on an open oak door, with a matte sign plate mounted on the wall beside the frame",
+    "prompt": "Photorealistic wide photograph, 16:9, taken from inside a small office looking out as a visitor knocks lightly on the open oak door, a blank matte sign plate mounted on the plaster wall beside the frame. The occupant's desk edge and a ceramic mug sit softly in the foreground. Warm morning light, cream and oak palette with natural color on the visitor's rust jacket. Calm space at upper left; no readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-door-signs-nameplates-01": {
+    "page": "/nyc/door-signs/",
+    "section": "nameplates",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "New employee carrying a box with a plant toward an office door with a slim nameplate holder beside it",
+    "prompt": "Photorealistic photograph, 3:2, of a new employee carrying a cardboard box with a plant toward an office door with an empty slim nameplate holder beside it, and a colleague smiling from the next desk. Bright open office, late-morning daylight, pale ash wood and soft gray walls, camera at shoulder height. Warm neutral palette with natural color on the plant's leaves. No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-door-signs-process-01": {
+    "page": "/nyc/door-signs/",
+    "section": "process",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Hands peeling protective film from a brushed metal door plate on a workshop bench beside finished plates",
+    "prompt": "Photorealistic close photograph, 3:2, of a finisher's hands peeling clear protective film from a small blank brushed metal plate on a rubber-topped workbench, a few finished plates laid on folded felt and a steel ruler nearby. Directional workshop window light, charcoal, sand and silver palette with natural color on the finisher's olive sleeve. Shallow depth of field. No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-door-signs-projects-01": {
+    "page": "/nyc/door-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use door sign or nameplate projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use door sign or nameplate projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-door-signs-projects-02": {
+    "page": "/nyc/door-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use door sign or nameplate projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use door sign or nameplate projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-door-signs-projects-03": {
+    "page": "/nyc/door-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use door sign or nameplate projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use door sign or nameplate projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-door-signs-projects-04": {
+    "page": "/nyc/door-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use door sign or nameplate projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use door sign or nameplate projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-door-signs-types-01": {
+    "page": "/nyc/door-signs/",
+    "section": "types",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Green painted wooden office door with a brushed metal number plate beside it as a courier arrives with two parcels",
+    "prompt": "Photorealistic photograph, 3:2, low three-quarter angle of a deep green painted wooden door in an older office building with a small blank brushed metal number plate beside it, a courier with two parcels arriving and checking the doorway. Cream plaster walls, terrazzo floor, side light from a stairwell window. Warm palette with natural color on the courier's yellow cap. No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
   "nyc-exterior-signs-hero-01": {
     "page": "/nyc/exterior-signs/",
     "section": "hero",
@@ -2002,6 +2242,105 @@
     "notes": "",
     "caption": ""
   },
+  "nyc-mission-statement-signs-hero-01": {
+    "page": "/nyc/mission-statement-signs/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Small team with coffee cups in an office nook beside a wall of four sand, clay and cream panels as one colleague points to the largest",
+    "prompt": "Photorealistic wide photograph, 16:9, of a small team gathered with coffee cups in an office nook beside a wall holding one tall and three smaller blank panels in warm sand, clay and cream, thin raised abstract lines on each. A woman gestures toward the largest panel. Soft side daylight, light oak floor, natural color on her teal blouse. Calm space at upper left; no readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-mission-statement-signs-places-01": {
+    "page": "/nyc/mission-statement-signs/",
+    "section": "places",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Older visitor in a bright clinic waiting area looking up at three frosted panels mounted on standoffs on the wall",
+    "prompt": "Photorealistic photograph, 3:2, of a bright clinic waiting area where a seated older visitor looks up at three blank frosted panels mounted on standoffs on a warm white wall, a potted fig tree to one side. Gentle diffused daylight, pale timber chairs, eye-level view from across the room. Natural color on the visitor's coral scarf: no readable text, medical symbols, or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-mission-statement-signs-process-01": {
+    "page": "/nyc/mission-statement-signs/",
+    "section": "process",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Top-down view of two pairs of hands arranging paper strips of different widths into a layout on a wooden table",
+    "prompt": "Photorealistic photograph, 3:2, top-down view of two pairs of hands arranging blank paper strips of three different widths into a clear stacked order on a pale wooden table, a pencil and a few color chips beside them. Soft morning window light; cream, oat, and walnut tones, with natural color on one sage color chip. Subjects central. No writing, readable text, or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-mission-statement-signs-projects-01": {
+    "page": "/nyc/mission-statement-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use mission or values wall projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use mission or values wall projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-mission-statement-signs-projects-02": {
+    "page": "/nyc/mission-statement-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use mission or values wall projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use mission or values wall projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-mission-statement-signs-projects-03": {
+    "page": "/nyc/mission-statement-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use mission or values wall projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use mission or values wall projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-mission-statement-signs-projects-04": {
+    "page": "/nyc/mission-statement-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use mission or values wall projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use mission or values wall projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
   "nyc-office-signs-hero-01": {
     "page": "/nyc/office-signs/",
     "section": "hero",
@@ -2367,6 +2706,105 @@
     "alt": "Restaurant sign installed in NYC, finished project",
     "prompt": "Four image slots, real photos only, no AI images. Choose any Restaurant Sign projects from other locations. Remove section if no project images are available.",
     "notes": "Four image slots, real photos only, no AI images. Choose any Restaurant Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-retractable-banners-events-01": {
+    "page": "/nyc/retractable-banners/",
+    "section": "events",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Exhibitor carrying a long banner stand case and a rolling suitcase toward the glass doors of a large exhibition hall",
+    "prompt": "Photorealistic photograph, 3:2, of an exhibitor walking briskly with a long slim carry case over one shoulder and a small rolling suitcase toward the glass doors of a large modern hall, early morning sun on pale pavement. Side view, soft warm tones of stone and glass, natural color on the exhibitor's terracotta scarf; no readable text, signage, or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-retractable-banners-hero-01": {
+    "page": "/nyc/retractable-banners/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Two tall retractable banner stands flanking a welcome table in a bright event foyer as a host greets a guest",
+    "prompt": "Photorealistic wide photograph, 16:9, of a bright event foyer where two tall, slim retractable banner stands with soft abstract shapes in clay, cream and sage flank a linen-covered welcome table, a host greeting an arriving guest. Morning light from tall windows, pale stone floor, slight side angle. Natural color on the guest's plum jacket. Calm space at upper left; no readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-retractable-banners-projects-01": {
+    "page": "/nyc/retractable-banners/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use banner stand or event projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use banner stand or event projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-retractable-banners-projects-02": {
+    "page": "/nyc/retractable-banners/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use banner stand or event projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use banner stand or event projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-retractable-banners-projects-03": {
+    "page": "/nyc/retractable-banners/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use banner stand or event projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use banner stand or event projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-retractable-banners-projects-04": {
+    "page": "/nyc/retractable-banners/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use banner stand or event projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use banner stand or event projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-retractable-banners-replacement-01": {
+    "page": "/nyc/retractable-banners/",
+    "section": "replacement",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Hands sliding a printed banner graphic out of a slim aluminum top rail next to an empty banner stand base",
+    "prompt": "Photorealistic close photograph, 3:2, of two hands easing a printed sheet with soft abstract bands out of a slim aluminum top rail, an empty banner stand base and a small screwdriver on a pale wooden workbench. Warm side light, shallow depth of field, silver, oat and charcoal tones with natural color on a mustard sleeve. Subject central. No readable text or logos. Complete as generated.",
+    "notes": "",
     "caption": ""
   },
   "nyc-school-signs-areas-01": {
@@ -2875,6 +3313,246 @@
     "alt": "",
     "prompt": "Four image slots, real photos only, no AI images. Choose any trade show projects from other locations. Remove section if no project images available.",
     "notes": "Four image slots, real photos only, no AI images. Choose any trade show projects from other locations. Remove section if no project images available.",
+    "caption": ""
+  },
+  "nyc-vinyl-signs-cut-printed-01": {
+    "page": "/nyc/vinyl-signs/",
+    "section": "cut-printed",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Office manager by a window comparing a single-color cut vinyl sample with a multicolor printed vinyl sample",
+    "prompt": "Photorealistic photograph, 3:2, of an office manager by a bright window comparing two clear sample sheets, one carrying a solid single-color abstract shape and the other a soft multicolor abstract print. Cream wall, light wood table with a few offcuts, over-the-shoulder view. Gentle afternoon daylight, warm neutral palette with natural color on the printed sample. No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-vinyl-signs-hero-01": {
+    "page": "/nyc/vinyl-signs/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Designer and office manager holding a paper layout against a glass office door to judge the lettering height and position",
+    "prompt": "Photorealistic wide photograph, 16:9, of a designer and an office manager standing at a clear glass office door, holding a blank paper layout taped to the glass to judge height and position. A calm reception area shows softly behind the door. Late-morning daylight, pale oak and plaster tones, side angle, natural color on the manager's mustard cardigan. Calm space at upper left; no readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-vinyl-signs-installation-01": {
+    "page": "/nyc/vinyl-signs/",
+    "section": "installation",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Installer removing old vinyl film from a glass office door with a plastic scraper after business hours",
+    "prompt": "Photorealistic photograph, 3:2, of an installer in a canvas work apron easing old film shapes off a glass office door with a small plastic scraper after business hours, a folded drop cloth on the floor. Warm ceiling lights, empty desks softly behind, stone and oak tones, three-quarter view at chest height. Natural color on the installer's green shirt; no readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-vinyl-signs-lettering-01": {
+    "page": "/nyc/vinyl-signs/",
+    "section": "lettering",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Production worker lifting waste film from freshly cut vinyl shapes with a weeding hook on a workbench",
+    "prompt": "Photorealistic close photograph, 3:2, of a production worker using a small weeding hook to lift waste film from freshly cut abstract shapes on a pale workbench, a steel ruler and a roll of film nearby. Directional window light, shallow depth of field, sand, white and charcoal palette with natural color on the worker's terracotta apron strap. Camera at a low angle across the bench. No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-vinyl-signs-projects-01": {
+    "page": "/nyc/vinyl-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use vinyl lettering or graphics projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use vinyl lettering or graphics projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-vinyl-signs-projects-02": {
+    "page": "/nyc/vinyl-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use vinyl lettering or graphics projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use vinyl lettering or graphics projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-vinyl-signs-projects-03": {
+    "page": "/nyc/vinyl-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use vinyl lettering or graphics projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use vinyl lettering or graphics projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-vinyl-signs-projects-04": {
+    "page": "/nyc/vinyl-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use vinyl lettering or graphics projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use vinyl lettering or graphics projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-wall-graphics-design-01": {
+    "page": "/nyc/wall-graphics/",
+    "section": "design",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Designer and studio owner watching abstract shapes projected onto a blank wall to judge the scale of a mural",
+    "prompt": "Photorealistic photograph, 3:2, of a designer and a studio owner in a dimmed empty room watching soft abstract shapes projected onto a blank plaster wall to judge scale, a small projector on a wooden stool in the foreground. Warm light from a doorway, oak floor, view from behind at an angle. Natural color on the owner's rust scarf; no readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-wall-graphics-hero-01": {
+    "page": "/nyc/wall-graphics/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Large abstract mural in ochre, clay and sage along a tall office stairwell as two colleagues climb the oak stairs",
+    "prompt": "Photorealistic wide photograph, 16:9, of a tall interior stairwell where a large abstract mural of layered hill shapes in ochre, clay, and sage rises along the wall, two colleagues talking as they climb the oak stairs. Soft skylight from above, plaster and pale timber surroundings, low camera angle from the landing. Natural color on one colleague's burgundy sweater. Calm space at upper left; no readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-wall-graphics-installation-01": {
+    "page": "/nyc/wall-graphics/",
+    "section": "installation",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Two installers aligning a tall printed wall graphic panel on a shop wall, one on a stepladder",
+    "prompt": "Photorealistic photograph, 3:2, of two installers aligning the edge of a tall printed panel with soft abstract curves on a shop wall before opening, one on a low stepladder and one smoothing from below. Covered display tables behind, early daylight through the front window, sand and olive palette with natural color on a rust tool pouch. Three-quarter view. No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-wall-graphics-projects-01": {
+    "page": "/nyc/wall-graphics/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use images of EOS wall graphics as shown in pics.io.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use images of EOS wall graphics as shown in pics.io.",
+    "caption": ""
+  },
+  "nyc-wall-graphics-projects-02": {
+    "page": "/nyc/wall-graphics/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use images of EOS wall graphics as shown in pics.io.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use images of EOS wall graphics as shown in pics.io.",
+    "caption": ""
+  },
+  "nyc-wall-graphics-projects-03": {
+    "page": "/nyc/wall-graphics/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use images of EOS wall graphics as shown in pics.io.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use images of EOS wall graphics as shown in pics.io.",
+    "caption": ""
+  },
+  "nyc-wall-graphics-projects-04": {
+    "page": "/nyc/wall-graphics/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use images of EOS wall graphics as shown in pics.io.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use images of EOS wall graphics as shown in pics.io.",
+    "caption": ""
+  },
+  "nyc-wall-graphics-types-01": {
+    "page": "/nyc/wall-graphics/",
+    "section": "types",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Clothing shop with one feature wall wrapped in an oversized terracotta and cream botanical print beside a clothing rail",
+    "prompt": "Photorealistic photograph, 3:2, of a clothing shop interior with one feature wall wrapped in an oversized abstract botanical print in terracotta and cream, a shopper browsing a rail of neutral garments beside it. Warm track lighting, pale concrete floor, straight-on view with slight depth. Natural color on the shopper's green tote. Subjects in the central 60%. No readable text, logos, or brand marks. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-wall-graphics-walls-01": {
+    "page": "/nyc/wall-graphics/",
+    "section": "walls",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Hand pressing a small test patch of film onto a painted wall next to a pencil mark and a tape measure",
+    "prompt": "Photorealistic close photograph, 3:2, of a hand pressing a small square test patch of film onto a pale painted wall, a pencil tick beside it and a tape measure resting in the other hand. Raking afternoon light that reveals the paint surface, cream and taupe palette with natural color on a mustard shirt cuff. Shallow depth of field, side angle; no readable text or logos. Complete as generated.",
+    "notes": "",
     "caption": ""
   },
   "nyc-wayfinding-signs-buildings-01": {

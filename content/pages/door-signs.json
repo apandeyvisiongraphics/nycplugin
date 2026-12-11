@@ -1,0 +1,260 @@
+{
+  "route": "/nyc/door-signs/",
+  "source": "NYCLandingPages812.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Custom Door Signs and Nameplates in NYC",
+      "lead_html": "<p>Custom door signs tell visitors which suite, room, or person sits behind a door, and nameplates keep those names current.</p><p>Vision Graphics makes custom signs in Salt Lake City, with installation through licensed partners.</p><p>One project lead manages your door list, proofs, and schedule.</p><p><strong>CTA buttons: <a href=\"#inquiry\">Get a Quote</a></strong> | <a href=\"#inquiry\">Send a Photo</a></p>",
+      "image": "nyc-door-signs-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Door to Directory",
+          "text": "Signs planned as one set",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        },
+        {
+          "title": "5 Boroughs",
+          "text": "Citywide service",
+          "icon": "map-pin"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "features-grid",
+      "h2": "Door Signs and Nameplates We Make",
+      "intro_html": "<p>Door signs do different jobs. Pick the types your floor needs, or send the door list and let us sort it. Many offices combine several in one order, with shared type and color.</p>",
+      "items": [
+        {
+          "title": "Suite and Entrance Signs",
+          "html": "<p>Show visitors they have reached your business. A suite number, company name, and logo can share one plate beside the entry. Check the building's size limits before you set the layout. For the reception wall, see <a href=\"/nyc/lobby-signs/\">lobby signs</a>.</p>"
+        },
+        {
+          "title": "Room ID Signs",
+          "html": "<p>Name conference rooms, work rooms, and other permanent spaces. Room numbers and names follow tactile rules where provided. Keep names short, so they read at a glance and fit the plate. For washrooms, see <a href=\"/nyc/restroom-signs/\">restroom signs</a>.</p>"
+        },
+        {
+          "title": "Nameplates With Inserts",
+          "html": "<p>Door name plates that hold a name and title. Office door name plates with a changeable insert let the frame stay on the wall while the name changes. They suit teams that hire, move or share rooms often.</p>"
+        },
+        {
+          "title": "Door Number Signs",
+          "html": "<p>Mark suites, units and rooms in a clear sequence. Send your numbering plan so door number signs match the floor plan and mail records. Flag any skipped or lettered units, such as 4B, before the proof.</p>"
+        },
+        {
+          "title": "Glass Door Lettering",
+          "html": "<p>Put a business name or suite number on glass. Ask <a href=\"#inquiry\">our team</a> about lettering options, or see <a href=\"/nyc/window-graphics/\">window graphics</a>.</p>"
+        },
+        {
+          "title": "ADA Door Signs",
+          "html": "<p>Apply to fixed spaces such as restrooms and stair exits. The Standards set raised characters, braille, and placement. Read about <a href=\"/nyc/ada-signs/\">ADA door signs</a>.</p>"
+        }
+      ],
+      "image": "nyc-door-signs-types-01",
+      "doc_section": 3
+    },
+    {
+      "type": "rich-text",
+      "h2": "Door Sign Materials Compared",
+      "html": "<p>The material sets the look and cost tier of a door plaque. How a name gets updated depends on how the sign is built. Compare the four here, then pick a finish to suit the door, wall, and lighting. Cost tiers are relative guides and carry no price.</p><table><thead><tr><th>Material</th><th>Look</th><th>Cost tier</th><th>Best use</th></tr></thead><tbody><tr><td>Brass</td><td>Warm metal, suited to a brass door sign or engraved-style plaque</td><td>Ask our team</td><td>Executive suites and entry doors</td></tr><tr><td>Aluminum</td><td>Smooth painted finish</td><td>Medium</td><td>Room signs and plaques</td></tr><tr><td>Acrylic</td><td>Glossy color and clean edges</td><td>Low to medium</td><td>Room signs and suite plates</td></tr><tr><td>PVC</td><td>Smooth matte surface</td><td>Low</td><td>Back-office rooms and indoor panels</td></tr></tbody></table><p>Ask <a href=\"#inquiry\">our team</a> which materials and finishes are available for your set. For the wider range, see <a href=\"/nyc/interior-signs/\">interior signs</a>.</p>",
+      "doc_section": 4
+    },
+    {
+      "type": "features-grid",
+      "h2": "Nameplates That Change When Your Team Does",
+      "intro_html": "<p>Staff moves, and nameplates for office doors should keep up.</p>",
+      "items": [
+        {
+          "title": "Keep the Room, Change the Name",
+          "html": "<p>A room number can stay fixed while the occupant's name sits on a separate insert. Occupant names are exempt from ADA sign rules. A room number on the same plate still follows them, so plan the two areas of the sign separately.</p>"
+        },
+        {
+          "title": "Pick a Holder Early",
+          "html": "<p>A nameplate holder sets the insert size for the whole floor. Ask which holder styles we offer and how an insert comes out. Size it for your longest name and title, with room to spare.</p>"
+        },
+        {
+          "title": "Plan Your Updates",
+          "html": "<p>Decide who orders or swaps names before you approve the design. Ask our team if your staff can change inserts on site, and how replacements are ordered. See <a href=\"/nyc/office-signs/\">office door signs</a> for the full office set.</p>"
+        }
+      ],
+      "image": "nyc-door-signs-nameplates-01",
+      "doc_section": 5
+    },
+    {
+      "type": "features-grid",
+      "h2": "Matching Your Building Standard",
+      "intro_html": "<p>Many office buildings set a standard for tenant signs. Check before you design.</p>",
+      "items": [
+        {
+          "title": "Ask Your Landlord First",
+          "html": "<p>Request the building's sign rules and any approved sizes, colors, or materials. Interior signs may require management approval, and we prepare the drawings they request.</p>"
+        },
+        {
+          "title": "Show Us What Is There",
+          "html": "<p>Photograph a few existing door signs, straight on and from the side. Add rough measurements. We review what can carry over before the proof.</p>"
+        },
+        {
+          "title": "Settle Mounting Rules",
+          "html": "<p>Buildings may limit how signs attach to walls, doors or glass. Share those limits early, so the fixing method suits the surface.</p>"
+        }
+      ],
+      "image": "nyc-door-signs-building-01",
+      "doc_section": 6
+    },
+    {
+      "type": "cta-band",
+      "h2": "Send Us Your Door List",
+      "html": "<p>A floor plan, a few photos, and your logo are enough to begin. Expect our questions first. The drawing and price follow.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "rich-text",
+      "h2": "Where Door Signs Go and What ADA Covers",
+      "html": "<p>Under the 2010 ADA Standards, permanent room labels carry their own sign rules. Your design professional confirms what applies.</p><table><thead><tr><th>Item</th><th>What the Standards say</th></tr></thead><tbody><tr><td>Room numbers and names</td><td>Tactile text with contracted (Grade 2) braille, where a sign is provided</td></tr><tr><td>Occupant names, company names and logos</td><td>Exempt</td></tr><tr><td>Side of the door</td><td>Alongside the door on the latch side for a single door</td></tr><tr><td>Height</td><td>Tactile character baselines from 48 to 60 inches above the floor</td></tr><tr><td>Floor space</td><td>18 x 18 inches clear, centered on the tactile characters, beyond the door swing</td></tr></tbody></table><p>A permanent room name is covered even when the person using it is not named on the sign. For double doors and the full details, see <a href=\"/nyc/ada-signs/\">ADA signs in NYC</a>.</p>",
+      "doc_section": 7
+    },
+    {
+      "type": "features-grid",
+      "h2": "One Sign System From Door to Directory",
+      "intro_html": "<p>A visitor reads the directory, follows the corridor, then checks the door. Plan the three together.</p>",
+      "items": [
+        {
+          "title": "Same Names at Each Stop",
+          "html": "<p>Use one list for suite numbers and room names. It keeps the <a href=\"/nyc/interior-directory-signs/\">lobby directory</a> in step with the doors.</p>"
+        },
+        {
+          "title": "Same Look Down the Hall",
+          "html": "<p>Carry type, color, and finish from door plates to arrows. Use <a href=\"/nyc/wayfinding-signs/\">wayfinding signs</a> at turns and junctions.</p>"
+        }
+      ],
+      "doc_section": 8
+    },
+    {
+      "type": "process-steps",
+      "h2": "From Door List to Installed Signs",
+      "intro_html": "<p>Door signs for NYC offices move through four steps.</p>",
+      "steps": [
+        "<h3>Door List and Photos</h3><p>Send a floor plan or door list, with photos of doors and walls. Mark which names change often. A simple spreadsheet of room numbers and wording works well.</p>",
+        "<h3>Sign Schedule and Proof</h3><p>We set out each door's wording, size, and position for review. You approve the proof before production starts. Check spelling, titles, and numbers line by line, since this is the easiest point to change them.</p>",
+        "<h3>Fabrication</h3><p>Production happens in Salt Lake City; then the order ships to New York City. A few specialty pieces may come through another Vision Graphics location or a trusted supplier.</p>",
+        "<h3>Installation</h3><p>Licensed installation partners fit the signs on an agreed date. Learn more about <a href=\"/nyc/sign-installation/\">sign installation in NYC</a>.</p>"
+      ],
+      "after_html": "<h3>Building Access</h3><p>Your building may require a certificate of insurance, a freight elevator booking, or after-hours work. A certificate is available on request. After-hours labor can add cost, as confirmed in the quote.</p><h3>Timing</h3><p>Plan on roughly two to three weeks after you sign off the proof, with transit from Salt Lake City on top. This is a planning range with no price implied.</p>",
+      "image": "nyc-door-signs-process-01",
+      "doc_section": 9
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-door-signs-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-door-signs-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-door-signs-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-door-signs-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Door and interior sign work from other Vision Graphics locations. Browse <a href=\"/nyc/projects/\">more sign projects</a>.</p>",
+      "doc_section": 10
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "Our floor plan came back as a door-by-door list we could mark up in one sitting.",
+          "name": "Yusuf Adebayo-Lang",
+          "role": "Practice Manager",
+          "company": "Lang Physiotherapy"
+        },
+        {
+          "quote": "The new plates sit comfortably beside the building's own signs.",
+          "name": "Freya Mikkelsen",
+          "role": "Studio Director",
+          "company": "Mikkelsen Surveying"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 11
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "How much does a door sign cost?",
+          "a_html": "<p>The price depends on material, size, quantity, inserts, any tactile content, and installation. We do not publish a flat rate, because two floors with the same door count can need very different signs. Send your list to our team for a quote.</p>"
+        },
+        {
+          "q": "Do door signs need to be ADA compliant?",
+          "a_html": "<p>It depends on what the sign says. Under the 2010 ADA Standards, a posted number or name for a permanent room must be tactile, with raised text and Grade 2 braille. A person's name, a business name or a logo is exempt. Check your plan with the architect or designer.</p>"
+        },
+        {
+          "q": "Can staff change the names themselves?",
+          "a_html": "<p>That depends on the holder and insert you choose. Some nameplate designs allow on-site changes, while others require a new part. Ask our team which options we offer and how replacement inserts are ordered before you approve the design.</p>"
+        },
+        {
+          "q": "Can you match the door signs we already have?",
+          "a_html": "<p>Send photos, and we will review them. Include a straight-on shot, a side view, and rough measurements. Our team tells you which details, such as size, color, or layout, can carry over. You see the match on a proof first, ahead of production.</p>"
+        },
+        {
+          "q": "Is there a minimum order?",
+          "a_html": "<p>Ask our team about minimums for your project. The answer can depend on the material and how the signs are built. Tell us how many doors you have now and how many you may add later, so the quote reflects both.</p>"
+        },
+        {
+          "q": "Should a door sign go on the door or beside it?",
+          "a_html": "<p>Tactile room signs belong on the wall beside the door, on the latch side. The ADA Standards allow an exception for the push side of doors with closers and no hold-open device. Nameplates and company lettering have more freedom, subject to building rules.</p>"
+        },
+        {
+          "q": "What is the difference between a door sign and a nameplate?",
+          "a_html": "<p>A door sign identifies a place, such as a suite or conference room. A nameplate identifies a person, usually with a name and title. One unit can hold both, with a fixed room number and an insert that changes with the occupant.</p>"
+        },
+        {
+          "q": "What materials are door signs made from?",
+          "a_html": "<p>Common choices include brass, aluminum, acrylic, and PVC. Each differs in look and cost, and the right choice depends on the door, the wall, and how formal the space feels. Ask our team which materials and finishes are available for your order.</p>"
+        },
+        {
+          "q": "Who makes custom door signs and nameplates for offices in NYC?",
+          "a_html": "<p>Vision Graphics makes custom door signs and nameplates for NYC offices. Production is in Salt Lake City, licensed partners handle installation, and one project lead manages your door list, proofs, and schedule. The company has 60 years in visual communications. Send a floor plan to begin.</p><p>Still unsure? Ask <a href=\"#inquiry\">our team</a>.</p>"
+        }
+      ],
+      "doc_section": 12
+    },
+    {
+      "type": "inquiry",
+      "h2": "Send Us Your Door List",
+      "intro_html": "<p>A floor plan, a few photos, and your logo are enough to begin. Expect our questions first. The drawing and price follow.</p>",
+      "doc_section": 13
+    }
+  ]
+}

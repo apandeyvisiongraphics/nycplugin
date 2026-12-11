@@ -1,0 +1,64 @@
+{
+  "door-signs": [
+    "**Process with trailing H3s** (section 9): steps 1–4 as the numbered steps layout, \"Building Access\" and \"Timing\" below the steps.",
+    "**Tables** in sections 4 and 7: shown as styled tables.",
+    "**Replacement** of the current page. The current version stays live until you approve. Preview it at `/nyc/door-signs/?vgnyc_preview=1`.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide (decided 2026-11-19).",
+    "**Testimonials, prices, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page.",
+    "**Doc format:** the image label (\"Image\") and the prompt (\"AI Image: …\") are separate paragraphs in this doc. The parser now joins them; prompts are unchanged."
+  ],
+  "vinyl-signs": [
+    "**Bold but not linked:** \"sign materials\" (section 6). There's no NYC page for it, so it stays bold.",
+    "**Closing line below the cards:** section 8 (\"For a full suite package, see office signs…\"). Wording unchanged.",
+    "**Table** in section 5: shown as a styled table.",
+    "**Replacement** of the current page. The current version stays live until you approve. Preview it at `/nyc/vinyl-signs/?vgnyc_preview=1`.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide (decided 2026-11-19).",
+    "**Testimonials, prices, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page.",
+    "**Doc format:** the image label (\"Image\") and the prompt (\"AI Image: …\") are separate paragraphs in this doc. The parser now joins them; prompts are unchanged."
+  ],
+  "wall-graphics": [
+    "**Projects** (section 10): the designer note asks for EōS Fitness wall graphics from pics.io. 4 placeholder slots until the photos arrive.",
+    "**Tables** in sections 5 and 6: shown as styled tables.",
+    "**Replacement** of the current page. The current version stays live until you approve. Preview it at `/nyc/wall-graphics/?vgnyc_preview=1`.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide (decided 2026-11-19).",
+    "**Testimonials, prices, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page.",
+    "**Doc format:** the image label (\"Image\") and the prompt (\"AI Image: …\") are separate paragraphs in this doc. The parser now joins them; prompts are unchanged."
+  ],
+  "dimensional-letter-signs": [
+    "**Three images in section 6** (Mounting and Depth): shown beside the cards (flush, standoff, backer panel).",
+    "**Tables** in sections 5 and 7: shown as styled tables.",
+    "**Replacement** of the current page. The current version stays live until you approve. Preview it at `/nyc/dimensional-letter-signs/?vgnyc_preview=1`.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide (decided 2026-11-19).",
+    "**Testimonials, prices, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page.",
+    "**Doc format:** the image label (\"Image\") and the prompt (\"AI Image: …\") are separate paragraphs in this doc. The parser now joins them; prompts are unchanged."
+  ],
+  "mission-statement-signs": [
+    "**Closing line below the cards:** section 4 (\"Read the draft from where people will stand…\"). Wording unchanged.",
+    "**Process with a trailing H3** (section 7): steps 1–4 as the numbered steps layout, \"Timing\" below.",
+    "**Table** in section 6: shown as a styled table.",
+    "**Replacement** of the current page. The current version stays live until you approve. Preview it at `/nyc/mission-statement-signs/?vgnyc_preview=1`.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide (decided 2026-11-19).",
+    "**Testimonials, prices, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page.",
+    "**Doc format:** the image label (\"Image\") and the prompt (\"AI Image: …\") are separate paragraphs in this doc. The parser now joins them; prompts are unchanged."
+  ],
+  "retractable-banners": [
+    "**Lists under H3s** (section 9: Four Steps, File Checklist): shown as cards with bullet lists, as written.",
+    "**Tables** in sections 5 and 6: shown as styled tables.",
+    "**Replacement** of the current page. The current version stays live until you approve. Preview it at `/nyc/retractable-banners/?vgnyc_preview=1`.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide (decided 2026-11-19).",
+    "**Testimonials, prices, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page.",
+    "**Doc format:** the image label (\"Image\") and the prompt (\"AI Image: …\") are separate paragraphs in this doc. The parser now joins them; prompts are unchanged."
+  ]
+}
