@@ -51,8 +51,12 @@ def text_of(h):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', h))).strip()
 
 
+# A label whose bold run carries on into a link: "<strong>CTA buttons: <a …>Get a Quote</a></strong>" (batch 2026-12-11).
+LABEL_INTO_LINK = re.compile(r'^\s*<strong>\s*([A-Za-z][A-Za-z0-9 ]{0,40}?):\s*(?=<a\b)', re.S)
+
+
 def label_of(b):
-    m = LABEL.match(b['html'])
+    m = LABEL.match(b['html']) or LABEL_INTO_LINK.match(b['html'])
     return m.group(1).strip().lower() if m else None
 
 

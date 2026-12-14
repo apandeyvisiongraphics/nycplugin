@@ -107,6 +107,8 @@ for (const slug of slugs) {
   const missing = expected.filter((t) => (typeof t === 'object' ? !t.any.some((x) => pageText.includes(x)) : !pageText.includes(norm(t)))).map((t) => (typeof t === 'object' ? t.any.join(' / ') : t));
   check('Copy matches the doc', missing.length === 0, missing.length ? `${expected.length - missing.length}/${expected.length} doc text blocks found verbatim` : `${expected.length}/${expected.length} doc text blocks found verbatim`);
   missing.forEach((m) => r.issues.push(`Copy not found verbatim: “${m.slice(0, 160)}”`));
+  const labels = pageText.match(/\b(?:CTA buttons?|Eyebrow|H1|Intro|Header|Lead form fields|AI Image):/g);
+  check('No writer labels left on the page', !labels, labels ? labels.join(', ') : '');
 
   // Links
   const links = find(main, (n) => n.tagName === 'a').map((a) => ({ href: attrs(a).href || '', text: textOf(a), cls: attrs(a).class || '' }));
