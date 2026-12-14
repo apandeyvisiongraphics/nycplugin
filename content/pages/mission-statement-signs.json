@@ -1,0 +1,238 @@
+{
+  "route": "/nyc/mission-statement-signs/",
+  "source": "NYCLandingPages812.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Mission Statement and Core Values Wall Signs",
+      "lead_html": "<p>Mission statement signs put your purpose where staff and visitors in your NYC space can read it.</p><p>Vision Graphics makes mission statement signs in Salt Lake City and installs them through licensed partners.</p><p>One project lead manages your approved wording, proof, and installation date.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
+      "image": "nyc-mission-statement-signs-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Four Wall Formats",
+          "text": "Letters, panels, graphics, vinyl",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        },
+        {
+          "title": "5 Boroughs",
+          "text": "Citywide service",
+          "icon": "map-pin"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "rich-text",
+      "h2": "Mission Statement Signs and Values Walls for Your Office",
+      "html": "<p>A mission statement wall displays your organization's own words as a permanent or changeable feature.</p><p>You may also hear it called a core values wall, culture wall, purpose wall, or vision statement display. The idea is the same: choose what matters, set it clearly, and place it where people pause. Good ones read quickly and still sound like the team that wrote them.</p><p>A mission statement sign can be one line beside a door or a full mission and vision wall. Send your text and a photo of the space to begin.</p>",
+      "doc_section": 3
+    },
+    {
+      "type": "features-grid",
+      "h2": "What to Put on the Wall",
+      "intro_html": "<p>Include the words people should remember. Leave longer explanations for handbooks and web pages. Not all four parts below are needed, so use the ones your organization already stands behind.</p>",
+      "items": [
+        {
+          "title": "Mission",
+          "html": "<p>What your organization does now, and for whom. One or two sentences usually read better on a wall than a paragraph.</p>"
+        },
+        {
+          "title": "Vision",
+          "html": "<p>Where you intend to go; set it apart from the mission so readers don't blend the two.</p>"
+        },
+        {
+          "title": "Values",
+          "html": "<p>The behaviors you expect from one another. Short words or phrases, each with an optional line of explanation, work well on a values wall.</p>"
+        },
+        {
+          "title": "Purpose",
+          "html": "<p>Why the work matters; a single sentence can serve as the headline above everything else.</p>"
+        }
+      ],
+      "after_html": "<p>Read the draft from where people will stand. If it feels long at that distance, cut it or move detail to smaller secondary text.</p>",
+      "doc_section": 4
+    },
+    {
+      "type": "features-grid",
+      "h2": "Mission Statement Wall Formats",
+      "intro_html": "<p>Mission statement signage commonly takes one of four forms, or a mix. A raised headline above flat or panel text is one way to build order into a single wall.</p>",
+      "items": [
+        {
+          "title": "Dimensional Letters",
+          "html": "<p>Raised words that cast a shadow, suited to a short headline. See <a href=\"/nyc/dimensional-letter-signs/\">dimensional letters</a> for materials and mounting.</p>"
+        },
+        {
+          "title": "Acrylic Panels",
+          "html": "<p>Separate panels that can group mission, vision, and each value. They keep content organized. See <a href=\"/nyc/acrylic-signs/\">acrylic panels</a>.</p>"
+        },
+        {
+          "title": "Printed Wall Graphics",
+          "html": "<p>Large printed pieces that combine words, color, and imagery. They suit longer stories or photography. See <a href=\"/nyc/wall-graphics/\">wall graphics</a> for surface checks.</p>"
+        },
+        {
+          "title": "Vinyl Lettering",
+          "html": "<p>Cut words applied straight to a wall or glass. A direct option for short statements, and often simple to plan. Glass meeting rooms and plain painted walls are typical places for it.</p>"
+        }
+      ],
+      "doc_section": 5
+    },
+    {
+      "type": "cta-band",
+      "h2": "Send Your Mission Text and a Photo of the Wall",
+      "html": "<p>Draft wording is fine at this stage. Tell us which parts are final and roughly how large the wall is.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "rich-text",
+      "h2": "Formats Compared",
+      "html": "<p>Choose letters for presence, panels for order, graphics for story, and vinyl for simplicity.</p><table><thead><tr><th>Format</th><th>Look</th><th>Relative cost</th><th>How easy to update</th></tr></thead><tbody><tr><td>Dimensional letters</td><td>Depth and shadow</td><td>Higher</td><td>Harder; new letters and possible wall repair</td></tr><tr><td>Acrylic panels</td><td>Crisp, framed groups</td><td>Low to medium</td><td>Moderate; one panel can often be replaced</td></tr><tr><td>Printed wall graphics</td><td>Color and imagery</td><td>Low to medium</td><td>Moderate; a section or the whole piece is reprinted</td></tr><tr><td>Vinyl lettering</td><td>Flat, clean words</td><td>Lower</td><td>Easier; remove and apply new text</td></tr></tbody></table><p>Cost levels compare these formats with one another and are not quotes. Size, word count, and wall condition change the total.</p>",
+      "doc_section": 6
+    },
+    {
+      "type": "process-steps",
+      "h2": "From Wording to Installed Wall",
+      "intro_html": "<p>Settle the words first, then the design. Late text edits can change spacing across the whole wall.</p>",
+      "steps": [
+        "<h3>Approve the Text</h3><p>Send the final mission, vision, and values, signed off by whoever owns them. Check names, punctuation, and spelling now.</p>",
+        "<h3>Review a Layout</h3><p>We arrange the content by importance for your wall size. Ask our team if a mockup on your wall photo can be prepared.</p>",
+        "<h3>Sign Off the Proof</h3><p>Confirm wording, sizes, colors, and position. Production begins after your approval.</p>",
+        "<h3>Installation</h3><p>Licensed installation partners mount or apply the finished pieces. See <a href=\"/nyc/sign-installation/\">sign installation</a> for how a visit is arranged.</p>"
+      ],
+      "after_html": "<h3>Timing</h3><p>Vinyl and simple graphics often need one to two weeks from proof approval, and letters or panels two to three. Delivery from Salt Lake City takes extra time. Both ranges are for planning and include no pricing.</p>",
+      "image": "nyc-mission-statement-signs-process-01",
+      "doc_section": 7
+    },
+    {
+      "type": "features-grid",
+      "h2": "Where Values Walls Work",
+      "intro_html": "<p>Place the wall where people have a moment to read. A waiting spot or a gathering area gives longer text a better chance than a narrow passage.</p>",
+      "items": [
+        {
+          "title": "Office Lobbies and Work Areas",
+          "html": "<p>A reception wall or break area can introduce who you are. Coordinate with <a href=\"/nyc/lobby-signs/\">lobby signs</a> and <a href=\"/nyc/office-signs/\">office signs</a>.</p>"
+        },
+        {
+          "title": "Schools",
+          "html": "<p>Entrance halls and common areas can share a motto or student values. See <a href=\"/nyc/school-signs/\">school signs</a> for the wider set.</p>"
+        },
+        {
+          "title": "Clinics",
+          "html": "<p>Waiting areas can state care commitments in plain language. Keep contrast clear and place text away from busy notice boards.</p>"
+        }
+      ],
+      "image": "nyc-mission-statement-signs-places-01",
+      "doc_section": 8
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-mission-statement-signs-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-mission-statement-signs-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-mission-statement-signs-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-mission-statement-signs-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Statement and values walls from Vision Graphics work outside New York. Browse <a href=\"/nyc/projects/\">more sign projects</a>.</p>",
+      "doc_section": 9
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "Putting our five values in order on a draft settled a long internal debate.",
+          "name": "Delphine Arquette",
+          "role": "Operations Director",
+          "company": "Arquette Care Partners"
+        },
+        {
+          "quote": "The layout showed us our statement was too long before we made anything.",
+          "name": "Hollis Verhoeven",
+          "role": "Head of School",
+          "company": "Verhoeven Preparatory"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 10
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "How much does a values wall cost?",
+          "a_html": "<p>The cost depends on the format, overall size, number of words, finish, wall condition, and installation access. Raised letters usually cost more than flat vinyl for the same message. Send your text, wall photo, and rough measurements, and we'll follow up with a quote based on your design.</p>"
+        },
+        {
+          "q": "Can we update the wording later?",
+          "a_html": "<p>Yes, with planning, though the effort differs by format. Vinyl is usually the easiest to change; panels can often be swapped one at a time, and raised letters need new pieces. Say which lines may change, so the layout leaves room for them.</p>"
+        },
+        {
+          "q": "Do you help with layout?",
+          "a_html": "<p>We arrange your approved wording by importance, size and spacing, and show it on a proof for review. You keep control of what the statement says. Ask our team about further design help, such as a visual of the wall in place.</p>"
+        },
+        {
+          "q": "How long does it take?",
+          "a_html": "<p>Plan on one to two weeks for vinyl or simple graphics, and two to three weeks for letters or panels, counted from proof approval. Shipping from Salt Lake City is added. Internal sign-off on wording often takes longer than expected, so start there.</p>"
+        },
+        {
+          "q": "Who makes mission statement and core values walls for offices in NYC?",
+          "a_html": "<p>Vision Graphics makes mission statement and core values walls for NYC offices. The pieces are produced in Salt Lake City, licensed partners install them, and a project lead manages wording approval, proof, and scheduling. Send your text and a wall photo to begin.</p>"
+        },
+        {
+          "q": "What is the difference between mission, vision, and values?",
+          "a_html": "<p>A mission says what an organization does and for whom. A vision describes the future it is working toward. Values name the behaviors and principles that guide daily decisions. Some organizations also state a purpose, which explains why the work matters.</p>"
+        },
+        {
+          "q": "Can a long mission statement be shortened?",
+          "a_html": "<p>Often it can. One approach is to lift a short headline from the full statement and set the remaining text smaller, or leave it for other materials. Any change to the wording needs your approval. Ask our team what help is available.</p><p>Still deciding what belongs on the wall? Talk it through with <a href=\"#inquiry\">our team</a>.</p>"
+        }
+      ],
+      "doc_section": 11
+    },
+    {
+      "type": "inquiry",
+      "h2": "Send Your Mission Text and a Photo of the Wall",
+      "intro_html": "<p>Draft wording is fine at this stage. Tell us which parts are final and roughly how large the wall is.</p>",
+      "doc_section": 12
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "route": "/nyc/dimensional-letter-signs/",
+  "source": "NYCLandingPages812.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Dimensional Letter Signs in NYC",
+      "lead_html": "<p>Dimensional letters are separate raised pieces that spell your name or shape your logo on a wall.</p><p>Vision Graphics makes dimensional letters in Salt Lake City and installs them through licensed partners.</p><p>One project lead manages your artwork, wall details, and schedule.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
+      "image": "nyc-dimensional-letter-signs-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Metal to PVC",
+          "text": "Materials chosen for the wall",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        },
+        {
+          "title": "5 Boroughs",
+          "text": "Citywide service",
+          "icon": "map-pin"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "rich-text",
+      "h2": "3D Signage Built From Dimensional Letters",
+      "html": "<p>Dimensional signage uses depth and shadow to set a name apart from a flat surface. Each letter or shape is made as its own piece, then placed to match your approved layout.</p><p>These 3D letters and logo signs suit reception walls, office entries, conference areas, and some storefronts. For the whole arrival area, see <a href=\"/nyc/lobby-signs/\">lobby signs</a>. For suites and rooms, see <a href=\"/nyc/office-signs/\">office signs</a>; for display values, see <a href=\"/nyc/mission-statement-signs/\">mission statement walls</a>.</p><p>Send your logo file, a photo of the wall, and a rough width. Fine lines and small details may need adjustment before they can be cut.</p>",
+      "doc_section": 3
+    },
+    {
+      "type": "features-grid",
+      "h2": "Dimensional Letters by Material",
+      "intro_html": "<p>The material decides the finish, weight, and feel of 3D signs. Start from the look you want, then check it against the wall, the lighting, and your budget.</p>",
+      "items": [
+        {
+          "title": "Metal Letters",
+          "html": "<p>Brushed aluminum letters and other metal finishes give a solid, architectural look. Glossy surfaces reflect light, so consider nearby windows and lamps. Ask which metals and finishes we offer. For panels and plaques, see <a href=\"/nyc/metal-signs/\">metal signs</a>.</p>"
+        },
+        {
+          "title": "Acrylic Letters",
+          "html": "<p>Acrylic letters offer clean edges and color, including painted acrylic faces. They suit crisp brand shapes, and the edge color is worth deciding on along with the face. For flat panels and standoff plates, see <a href=\"/nyc/acrylic-signs/\">acrylic signs</a>.</p>"
+        },
+        {
+          "title": "PVC Letters",
+          "html": "<p>PVC letters are lightweight, with a smooth surface that takes paint. They're a practical choice for large interior names on a modest budget. Ask to compare the edge finish if people will stand close.</p>"
+        },
+        {
+          "title": "Foam Letters",
+          "html": "<p>Foam letters give depth with little weight, often for displays and temporary settings. Ask <a href=\"#inquiry\">our team</a> if foam is available for your project and where it may be used.</p>"
+        }
+      ],
+      "doc_section": 4
+    },
+    {
+      "type": "rich-text",
+      "h2": "Dimensional Letter Materials Compared",
+      "html": "<p>Choose metal for an architectural finish, acrylic for color, PVC for value, and foam for light depth.</p><table><thead><tr><th>Material</th><th>Look</th><th>Indoor or outdoor</th><th>Relative cost</th><th>Good fit for</th></tr></thead><tbody><tr><td>Metal</td><td>Brushed, polished, or painted</td><td>Indoor; outdoor with a suitable finish</td><td>Higher</td><td>Reception walls and entries</td></tr><tr><td>Acrylic</td><td>Glossy or painted color</td><td>Indoor; outdoor depends on the product</td><td>Low to medium</td><td>Brand colors and fine shapes</td></tr><tr><td>PVC</td><td>Smooth painted surface</td><td>Mainly indoor; confirm for outdoor use</td><td>Low</td><td>Large names on interior walls</td></tr><tr><td>Foam</td><td>Painted or faced depth</td><td>Mainly indoor</td><td>Low to medium</td><td>Light, short-term displays</td></tr></tbody></table><p>The cost column compares these four with each other and quotes no figure. Size, thickness, finish, letter count, and mounting all move the total.</p>",
+      "doc_section": 5
+    },
+    {
+      "type": "cta-band",
+      "h2": "Send Your Logo and a Photo of the Wall",
+      "html": "<p>A rough width and the wall type help too. We will come back with what we still need to draw your letters.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "features-grid",
+      "h2": "Mounting and Depth",
+      "intro_html": "<p>How letters attach decides how much shadow they cast and what the wall needs.</p>",
+      "items": [
+        {
+          "title": "Flush Mount",
+          "html": "<p>Letters sit against the surface for a tight, quiet look. Pads, pins, or adhesive may be used, depending on weight and wall.</p>"
+        },
+        {
+          "title": "Pin or Standoff Mount",
+          "html": "<p>Standoff letters sit slightly off the wall on pins or spacers. The gap deepens the shadow. It usually means drilling, so check your lease. Side lighting in the room will change how that shadow falls through the day.</p>"
+        },
+        {
+          "title": "On a Backer Panel",
+          "html": "<p>Letters are fixed to a panel first, and the panel mounts to the wall. This can limit holes in a finished surface and frame the name against a different color. It also helps where the existing wall is busy or uneven in tone.</p>"
+        },
+        {
+          "title": "Glass and Brick Walls",
+          "html": "<p>Glass and masonry each limit the options. Share the wall type early. Our team will say what can be considered after seeing photos.</p>"
+        }
+      ],
+      "images": [
+        "nyc-dimensional-letter-signs-mounting-01",
+        "nyc-dimensional-letter-signs-mounting-02",
+        "nyc-dimensional-letter-signs-mounting-03"
+      ],
+      "doc_section": 6
+    },
+    {
+      "type": "rich-text",
+      "h2": "Dimensional Letters vs Channel Letters vs Flat Signs",
+      "html": "<p>Choose dimensional letters for depth without built-in light, channel letters for lit exteriors, and flat signs for simple information.</p><table><thead><tr><th>Point</th><th>Dimensional letters</th><th>Channel letters</th><th>Flat sign</th></tr></thead><tbody><tr><td>Depth</td><td>Raised, solid or built-up pieces</td><td>Deeper hollow letters</td><td>A single panel or film</td></tr><tr><td>Lighting</td><td>Usually unlit; separate lamps can wash them</td><td>Usually lit from inside</td><td>Usually unlit</td></tr><tr><td>Typical setting</td><td>Lobbies, offices, some storefronts</td><td>Storefronts and buildings</td><td>Directories, notices, simple fascias</td></tr><tr><td>Choose it when</td><td>You want shadow and a finished brand wall</td><td>The name must read after dark</td><td>Content is detailed or changes</td></tr></tbody></table><p>For lit names, see <a href=\"/nyc/channel-letter-signs/\">channel letters</a>. For a flat film logo wall, see <a href=\"/nyc/wall-graphics/\">wall graphics</a>.</p>",
+      "doc_section": 7
+    },
+    {
+      "type": "features-grid",
+      "h2": "Building Approval and Installation",
+      "intro_html": "<p>Settle permissions and wall details before letters are cut. Photos of the whole wall, plus a close view of its surface, give everyone the same starting point.</p>",
+      "items": [
+        {
+          "title": "Landlord Approval",
+          "html": "<p>Managing agents may want a drawing showing size, position and fixings. Find out early if they want flammability information for the letter material.</p>"
+        },
+        {
+          "title": "Storefront Rules",
+          "html": "<p>Outside letters may require a sign permit from the city, especially if they're over six square feet or include lighting. Zoning and landmark review may also apply. City licensing rules for sign hangers may apply too. Ask who would file for your address.</p>"
+        },
+        {
+          "title": "Installation",
+          "html": "<p>Licensed installation partners mount the letters after we check the wall. This covers jobs across the city, including dimensional letters in <a href=\"/nyc/manhattan/\">Manhattan</a>. See <a href=\"/nyc/sign-installation/\">sign installation</a>.</p>"
+        },
+        {
+          "title": "Lead Time",
+          "html": "<p>Plan on about two to three weeks from your approved proof, then add shipping from Salt Lake City. Large sets and special finishes can take longer. This is a scheduling guide and carries no price.</p>"
+        }
+      ],
+      "doc_section": 8
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-dimensional-letter-signs-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-dimensional-letter-signs-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-dimensional-letter-signs-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-dimensional-letter-signs-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Letter and logo sign work from Vision Graphics locations outside New York. See <a href=\"/nyc/projects/\">more sign projects</a>.</p>",
+      "doc_section": 9
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "Seeing two materials drawn on our own wall made the choice straightforward.",
+          "name": "Anouk Ferreira-Baptiste",
+          "role": "Principal",
+          "company": "Baptiste Design Office"
+        },
+        {
+          "quote": "The questions about what sat behind the wall came before anything was cut.",
+          "name": "Lionel Okwuosa",
+          "role": "Managing Partner",
+          "company": "Okwuosa Capital Advisors"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 10
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "How much do dimensional letters cost?",
+          "a_html": "<p>Cost depends on material, letter height, thickness, the number of pieces, finish, mounting method, and site access. Two logos of the same width can be priced differently because one has far more detail. Send your artwork and wall photo for a quote based on your design.</p>"
+        },
+        {
+          "q": "Can dimensional letters go outdoors?",
+          "a_html": "<p>Some can. It depends on the material, finish, adhesive, or hardware, and how exposed the spot is. Certain letter products are made for interior use only. Storefront work may also need a permit or landmark review, so ask our team before choosing.</p>"
+        },
+        {
+          "q": "Can you mount them on glass?",
+          "a_html": "<p>Possibly, depending on letter weight, material, glass type, and which side people view. Drilling glass is a different matter from applying light letters with adhesive. Send photos and sizes so our team can say what may be considered for your door or partition.</p>"
+        },
+        {
+          "q": "Do you provide a mounting template?",
+          "a_html": "<p>Ask our team what installation materials come with your order. A full-size pattern is a common way to place each letter accurately, but we confirm it for your job. Licensed partners handle installation, so tell us if someone else will mount the letters.</p>"
+        },
+        {
+          "q": "How long does it take?",
+          "a_html": "<p>Planning takes two to three weeks from proof approval, plus shipping from Salt Lake City. Special finishes, large sets, permits, or building approvals can extend that. Share your opening or move date early, so our team can say if it is realistic.</p>"
+        },
+        {
+          "q": "Can they be installed without drilling?",
+          "a_html": "<p>Sometimes. Light letters on a smooth, sound interior wall may be fixed with tape and adhesive. Heavier pieces, textured surfaces, and outdoor locations usually call for pins or other hardware. Removing adhesive-mounted letters can still mark paint, so raise any lease limits early.</p>"
+        },
+        {
+          "q": "Can you match our logo font and color?",
+          "a_html": "<p>Send vector artwork and your color codes. We review how the shapes will cut and which finishes come closest, since a color can look different on metal, acrylic, and paint. Sign off on the layout and color on a proof, and request samples if you need them.</p>"
+        },
+        {
+          "q": "Who makes 3D metal letters for office lobbies in NYC?",
+          "a_html": "<p>Vision Graphics makes 3D metal letters and logos for NYC office lobbies. Production is in Salt Lake City, installation is through licensed partners, and one project lead handles artwork, wall details, and timing. Send your logo and a wall photo to start.</p><p>Not sure which material fits? Put the question to <a href=\"#inquiry\">our team</a>.</p>"
+        }
+      ],
+      "doc_section": 11
+    },
+    {
+      "type": "inquiry",
+      "h2": "Send Your Logo and a Photo of the Wall",
+      "intro_html": "<p>A rough width and the wall type help too. We will come back with what we still need to draw your letters.</p>",
+      "doc_section": 12
+    }
+  ]
+}

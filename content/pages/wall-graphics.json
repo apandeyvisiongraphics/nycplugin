@@ -1,0 +1,264 @@
+{
+  "route": "/nyc/wall-graphics/",
+  "source": "NYCLandingPages812.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Custom Wall Graphics and Murals in NYC",
+      "lead_html": "<p>Wall graphics turn a plain interior wall into branding, artwork, or information using printed or cut film.</p><p>Vision Graphics makes wall graphics in Salt Lake City and installs them through licensed partners.</p><p>One project lead manages your measurements, artwork proof, and schedule.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
+      "image": "nyc-wall-graphics-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Wraps to Logo Walls",
+          "text": "Four wall options",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        },
+        {
+          "title": "5 Boroughs",
+          "text": "Citywide service",
+          "icon": "map-pin"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "rich-text",
+      "h2": "Wall Graphics and Wall Signage for NYC Spaces",
+      "html": "<p>Custom wall graphics are printed or cut pieces made to your wall's measurements.</p><p>They range from a small set of wall signs to artwork covering a whole room. Offices use them for identity, schools for encouragement and information, and shops for displays. One room can mix a large image with smaller labels.</p><p>Send photos of the wall, its width and height, and your artwork or idea. We come back with questions, then a layout and quote.</p>",
+      "doc_section": 3
+    },
+    {
+      "type": "features-grid",
+      "h2": "Types of Wall Graphics",
+      "intro_html": "<p>Start with how much of the wall you want to cover. That choice shapes the artwork you need, the preparation involved, and how the piece comes down later.</p>",
+      "items": [
+        {
+          "title": "Full Wall Wraps",
+          "html": "<p>Printed film that covers a wall from edge to edge. Wall wraps are usually produced in panels, so seam positions belong in the layout. They suit a lounge, a corridor end or the wall behind a team area. Printed wallcovering is a different material, so ask which we can supply.</p>"
+        },
+        {
+          "title": "Wall Murals",
+          "html": "<p>A single large image or illustration, planned around the room. Custom murals suit photography, maps and artwork that need scale. Think about where people stand, since a detailed picture read from across the room loses fine lines. Ours are printed, and hand painting is outside this page.</p>"
+        },
+        {
+          "title": "Cut Wall Decals",
+          "html": "<p>Letters and shapes that leave the paint visible around them. For custom wall decals in detail, see <a href=\"/nyc/wall-decals/\">wall decals</a>. For names and short lines, see <a href=\"/nyc/vinyl-signs/\">vinyl lettering</a>.</p>"
+        },
+        {
+          "title": "Logo and Culture Walls",
+          "html": "<p>A feature wall that shows who you are, near reception or a shared space. Use film for a flat logo wall, or consider <a href=\"/nyc/dimensional-letter-signs/\">dimensional logo walls</a>. For values and purpose, see <a href=\"/nyc/mission-statement-signs/\">mission statement walls</a>.</p>"
+        }
+      ],
+      "image": "nyc-wall-graphics-types-01",
+      "doc_section": 4
+    },
+    {
+      "type": "rich-text",
+      "h2": "Wall Wraps vs Decals vs Dimensional Logos vs Paint",
+      "html": "<p>Pick a wrap for full imagery, decals for a few elements, dimensional letters for depth, and paint for plain color.</p><table><thead><tr><th>Option</th><th>Look</th><th>Relative cost</th><th>What affects how long it lasts</th><th>Removal</th></tr></thead><tbody><tr><td>Wall wrap</td><td>Edge-to-edge printed image</td><td>Medium to high</td><td>Film, paint, sunlight, touching and cleaning</td><td>Peels in sections; paint may need repair</td></tr><tr><td>Cut decals</td><td>Letters and shapes on bare paint</td><td>Lower</td><td>Film, paint and contact</td><td>Usually simpler; check the paint after</td></tr><tr><td>Dimensional logo</td><td>Raised letters with shadow</td><td>Higher</td><td>Material, mounting and knocks</td><td>Holes or adhesive marks to patch</td></tr><tr><td>Paint</td><td>Flat color or hand-applied art</td><td>Varies with the design</td><td>Paint quality, wear and cleaning</td><td>Painted over</td></tr></tbody></table><p>Cost levels are relative guides, with no price implied. Paint appears for comparison only. Many rooms combine two options, such as raised letters over a printed background, so price them together.</p>",
+      "doc_section": 5
+    },
+    {
+      "type": "image-text",
+      "h2": "Which Walls Can Take Graphics?",
+      "html": "<p>Smooth, clean, dry walls with sound paint are the usual starting point. Check these before you order.</p><table><thead><tr><th>Check</th><th>Why it matters</th></tr></thead><tbody><tr><td>Paint type</td><td>Zero-VOC, washable, scrubbable, and stain-blocking paints can cause film to lift</td></tr><tr><td>Paint age</td><td>New paint needs to cure; confirm the time with the paint maker and our team</td></tr><tr><td>Texture</td><td>Rough or heavily textured walls may not hold standard film</td></tr><tr><td>Patches and damage</td><td>Unprimed repairs and loose paint can fail under film</td></tr><tr><td>Interruptions</td><td>Outlets, switches, vents and door frames shape the layout</td></tr></tbody></table><p>Tell us the paint product if you know it. A surface check or test patch may be needed, so ask <a href=\"#inquiry\">our team</a>. Some buildings and schools also ask for fire rating data on wall materials.</p>",
+      "image": "nyc-wall-graphics-walls-01",
+      "doc_section": 6
+    },
+    {
+      "type": "cta-band",
+      "h2": "Send a Photo of the Wall",
+      "html": "<p>Include rough width and height, plus your artwork or a description of the idea. We will say what else we need.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "features-grid",
+      "h2": "Design, Mockups and Color Matching",
+      "intro_html": "<p>Good wall design is judged at full size, from where people will stand.</p>",
+      "items": [
+        {
+          "title": "Measurements",
+          "html": "<p>Provide the width and height for each wall, with photos taken straight on; mark doors, corners, shelving, and anything that cannot move. Note the ceiling height too, and any slope along stairs.</p>"
+        },
+        {
+          "title": "Artwork and Image Rights",
+          "html": "<p>Large images need enough resolution for their final size. Confirm you have the right to reproduce each photo or illustration before production.</p>"
+        },
+        {
+          "title": "Layout Around Doors and Seams",
+          "html": "<p>Keep faces, wording, and logos clear of openings and panel joins. Ask for a mockup on a photo of your wall, and our team will confirm what we can prepare.</p>"
+        },
+        {
+          "title": "Color Proof",
+          "html": "<p>Share brand color codes with your logo files. Screens and printed film differ, so approve the closest match on a proof and ask about samples.</p>"
+        }
+      ],
+      "image": "nyc-wall-graphics-design-01",
+      "doc_section": 7
+    },
+    {
+      "type": "features-grid",
+      "h2": "Installing and Removing Wall Graphics, Including After Hours",
+      "intro_html": "<p>Plan access and timing while the design is still open.</p>",
+      "items": [
+        {
+          "title": "Installation",
+          "html": "<p>Licensed installation partners hang the graphics on the agreed date. Clear furniture from the wall beforehand, and tell us about any painting or building work scheduled around the same week. See <a href=\"/nyc/sign-installation/\">sign installation</a>.</p>"
+        },
+        {
+          "title": "Building Access",
+          "html": "<p>Offices may prefer evenings or weekends, and managers may set elevator times or insurance requirements. Out-of-hours labor can cost extra, as shown in your quote. We can send a certificate of insurance if asked.</p>"
+        },
+        {
+          "title": "Removal",
+          "html": "<p>Say how long you expect the wall to stay up. Removable wall vinyl exists, yet clean removal still depends on the paint and the film's age. Ask how removal and touch-up would be handled.</p>"
+        },
+        {
+          "title": "Lead Time",
+          "html": "<p>Simple wall graphics often take about one to two weeks after proof approval, plus transit from Salt Lake City. Large murals and multi-wall jobs can take longer. Treat both as estimates for scheduling, since neither includes a price.</p>"
+        }
+      ],
+      "image": "nyc-wall-graphics-installation-01",
+      "doc_section": 8
+    },
+    {
+      "type": "features-grid",
+      "h2": "Where Wall Graphics Work",
+      "intro_html": "<p>The setting changes what a wall needs to do. Think about who passes it, how close they get, and how often the message will change.</p>",
+      "items": [
+        {
+          "title": "Offices",
+          "html": "<p>Office wall graphics can mark arrival, name meeting areas, and give a culture wall a home. Pair them with <a href=\"/nyc/office-signs/\">office signs</a> and <a href=\"/nyc/lobby-signs/\">lobby signs</a>.</p>"
+        },
+        {
+          "title": "Schools",
+          "html": "<p>Hallways and common rooms can carry mascots, values, and activity themes that you have rights to use. Explore <a href=\"/nyc/school-signs/\">school wall graphics</a> for the wider campus set.</p>"
+        },
+        {
+          "title": "Retail",
+          "html": "<p>A feature wall can frame a product area or a seasonal story. For the glass out front, see <a href=\"/nyc/window-graphics/\">window graphics</a>.</p>"
+        },
+        {
+          "title": "Gyms and Studios",
+          "html": "<p>Large imagery gives training zones their own identity. Ask about films for walls that get touched often. For the floor, see <a href=\"/nyc/floor-graphics/\">floor graphics</a>.</p>"
+        }
+      ],
+      "doc_section": 9
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-wall-graphics-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-wall-graphics-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-wall-graphics-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-wall-graphics-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Vision Graphics has produced graphics for a gym brand, shown in the <a href=\"/nyc/projects/eos-fitness/\">EōS Fitness project</a>. Browse <a href=\"/nyc/projects/\">more sign projects</a>.</p>",
+      "doc_section": 10
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "The layout showed where each seam and light switch would fall before we signed off.",
+          "name": "Perpetua Lindgren",
+          "role": "Founder",
+          "company": "Lindgren Movement Studio"
+        },
+        {
+          "quote": "We were asked about our paint early, which saved us from guessing later.",
+          "name": "Rafael Mwangi-Stroud",
+          "role": "Director",
+          "company": "Stroud Learning Center"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 11
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "How much do wall graphics cost?",
+          "a_html": "<p>The price depends on wall size, coverage, film, artwork preparation, wall condition, and installation access. No flat rate applies, since walls differ widely. Send photos, width and height, and your artwork or idea, and the quote will reflect your actual wall.</p>"
+        },
+        {
+          "q": "Will wall graphics damage the paint?",
+          "a_html": "<p>They can, so plan for that possibility. The risk depends on the paint, how well it is bonded to the wall, the film, its age, and how it is removed. Loose or poorly primed paint is the main concern. Mention any recent repairs before ordering.</p>"
+        },
+        {
+          "q": "How long does a wall wrap last?",
+          "a_html": "<p>No single figure applies. Film type, paint, sunlight, touching, cleaning, and room humidity all play a part. A wrap in a quiet office usually sees less wear than one in a gym corridor. Tell us how long you need it, so the film matches.</p>"
+        },
+        {
+          "q": "Can you install after hours?",
+          "a_html": "<p>You can request evening and weekend installation, subject to scheduling and your building's access rules. Extra labor charges may apply, and your quote shows them. Send the building's elevator, loading, and insurance instructions early, since these often determine which dates work.</p>"
+        },
+        {
+          "q": "Can wall graphics be removed later?",
+          "a_html": "<p>Usually, they can be taken down, though the wall's condition afterward is uncertain. Film age, adhesive, paint, and heat or sun exposure affect the result. Some walls need patching or repainting. Ask our team how removal would be scoped for yours.</p>"
+        },
+        {
+          "q": "What is the difference between a wall wrap, decals, and paint?",
+          "a_html": "<p>A wall wrap is printed film covering a large area. Decals are separate letters or shapes that leave bare paint around them. Paint becomes part of the wall surface and is covered over when you want a change. Choose by coverage, detail and time on the wall.</p>"
+        },
+        {
+          "q": "Which walls can take a wall wrap?",
+          "a_html": "<p>Smooth, clean, dry walls with fully cured, well-bonded paint are the usual candidates. Rough block, brick, heavy texture, and some low-VOC or washable paints may cause problems. A test patch or surface check can help. Share close photos and the paint name if known.</p>"
+        },
+        {
+          "q": "Who installs custom wall graphics and murals for offices in NYC?",
+          "a_html": "<p>Vision Graphics provides custom wall graphics and murals for NYC offices, with installation through licensed partners. The graphics are made in Salt Lake City, and a project lead handles measurements, artwork proof, and scheduling. Send a photo of the wall to begin.</p><p>Is your wall a special case? Talk to <a href=\"#inquiry\">our team</a>.</p>"
+        }
+      ],
+      "doc_section": 12
+    },
+    {
+      "type": "inquiry",
+      "h2": "Send a Photo of the Wall",
+      "intro_html": "<p>Include rough width and height, plus your artwork or a description of the idea. We will say what else we need.</p>",
+      "doc_section": 13
+    }
+  ]
+}

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.9.0 — 14 December 2026 (6 landing pages)
+
+- **Replaced pages (landing design):** `/nyc/door-signs/`, `/nyc/vinyl-signs/`, `/nyc/wall-graphics/`, `/nyc/dimensional-letter-signs/`, `/nyc/mission-statement-signs/`, `/nyc/retractable-banners/`. Copy, testimonials and facts verbatim from `NYCLandingPages812.html`; titles and descriptions as written in the doc. Old content moved to `legacy/superseded-1.9.0/`.
+- **features-grid:** three images beside the intro show as one wide image over a pair (`.vg-media--trio`, Dimensional Letter Signs "Mounting and Depth"). Before, the middle image was dropped.
+- **Images:** 48 new slots, 101 WebP files (5.1 MB). The Vinyl Signs hero is a 960×640 stand-in until a 16:9 file arrives (flagged on the Image Brief).
+- **Pipeline:** `parse_doc.py` joins an "Image" paragraph with the "AI Image: …" paragraph after it; `build_pages.py` reads H3 FAQ questions and "CTA buttons:" labels bolded into the link; `qa.mjs` fails a page that still shows writer labels ("CTA buttons:", "Eyebrow:"…).
+- Other routes are unchanged (0 px visual difference). Their HTML differs from the baseline only where local WordPress went from 7.1.5 to 7.2 (core head CSS, emoji script, generator tag, image attribute order).
+
 ## 1.8.0 — 9 December 2026 (SEO queue fixes)
 
 - **Redirect:** `/nyc/directional-signs/` 301 to `/nyc/wayfinding-signs/`; out of the manifest and sitemap; 9 internal links repointed. Old content in `legacy/superseded-queue-2026-12-09/`.

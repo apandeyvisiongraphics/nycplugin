@@ -156,22 +156,22 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "image": "/nyc/assets/mcs-new-service-custom-signs-960.webp"
   },
   "/nyc/dimensional-letter-signs/": {
-    "title": "Dimensional Letters & Logo Signs NYC | Vision Graphics",
-    "description": "Explore dimensional letters and logo signs for New York lobbies and businesses. Compare materials, depth, mounting and quote requirements with Vision Graphics.",
+    "title": "Dimensional Letters & 3D Signs NYC | Vision Graphics",
+    "description": "Custom 3D dimensional letters for NYC lobbies, offices, and storefronts in metal, acrylic, or PVC. Compare materials and mounting, with partner installation.",
     "file": "dimensional-letter-signs.php",
-    "template": "service",
-    "content": "content/services/dimensional-letter-signs.json",
+    "template": "landing",
+    "content": "content/pages/dimensional-letter-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-dimensional-lobby-letters-960.webp"
+    "image": "nyc-dimensional-letter-signs-hero-01"
   },
   "/nyc/door-signs/": {
-    "title": "Door signs that identify the destination | Vision Graphics New York",
-    "description": "A door sign is the final confirmation that someone has reached the right place.",
+    "title": "Custom Door Signs & Nameplates NYC | Vision Graphics",
+    "description": "Custom door signs and nameplates for NYC offices and buildings: suite numbers, room IDs, changeable inserts and door numbers, with installation options.",
     "file": "door-signs.php",
-    "template": "service",
-    "content": "content/services/door-signs.json",
+    "template": "landing",
+    "content": "content/pages/door-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-service-custom-signs-960.webp"
+    "image": "nyc-door-signs-hero-01"
   },
   "/nyc/environmental-graphics/": {
     "title": "Environmental graphics for a connected place | Vision Graphics New York",
@@ -354,13 +354,13 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "image": "/nyc/assets/mcs-metal-signs-960.webp"
   },
   "/nyc/mission-statement-signs/": {
-    "title": "Mission and values signs people can read | Vision Graphics New York",
-    "description": "A mission statement deserves more thought than placing a paragraph on the largest available wall.",
+    "title": "Mission Statement Signs & Values Walls | Vision Graphics",
+    "description": "Mission statement signs and core values walls for NYC offices, schools, and clinics in dimensional letters, acrylic panels, wall graphics, or vinyl lettering.",
     "file": "mission-statement-signs.php",
-    "template": "service",
-    "content": "content/services/mission-statement-signs.json",
+    "template": "landing",
+    "content": "content/pages/mission-statement-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-hero-image-960.webp"
+    "image": "nyc-mission-statement-signs-hero-01"
   },
   "/nyc/monument-signs/": {
     "title": "Monument sign concepts for a property entrance | Vision Graphics New York",
@@ -552,13 +552,13 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "image": "/nyc/assets/mcs-new-building-signage-storefronts-960.webp"
   },
   "/nyc/retractable-banners/": {
-    "title": "Retractable banners for a portable introduction | Vision Graphics New York",
-    "description": "A retractable banner creates a vertical brand presence in a compact footprint, making it useful for presentations, receptions and business events.",
+    "title": "Retractable Banners & Pull-Up Stands NYC | Vision Graphics",
+    "description": "Retractable banner stands for NYC trade shows, lobbies, and events. Compare stand types and sizes, ask about replacement graphics, and plan your event date.",
     "file": "retractable-banners.php",
-    "template": "service",
-    "content": "content/services/retractable-banners.json",
+    "template": "landing",
+    "content": "content/pages/retractable-banners.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-service-retractable-banners-960.webp"
+    "image": "nyc-retractable-banners-hero-01"
   },
   "/nyc/school-signs/": {
     "title": "School Signs NYC | Signage for Schools | Vision Graphics",
@@ -651,13 +651,13 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "image": "/nyc/assets/mcs-new-service-vehicle-wraps-960.webp"
   },
   "/nyc/vinyl-signs/": {
-    "title": "Vinyl graphics for everyday business messages | Vision Graphics New York",
-    "description": "Vinyl graphics cover a broad range of jobs: names on a door, promotional artwork on a window, a logo on a vehicle or an identity on an interior wall.",
+    "title": "Vinyl Signs & Vinyl Lettering NYC | Vision Graphics",
+    "description": "Custom vinyl signs and lettering for NYC doors, glass, walls, and suites. Compare cut and printed vinyl, then plan installation through licensed partners.",
     "file": "vinyl-signs.php",
-    "template": "service",
-    "content": "content/services/vinyl-signs.json",
+    "template": "landing",
+    "content": "content/pages/vinyl-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-service-custom-signs-960.webp"
+    "image": "nyc-vinyl-signs-hero-01"
   },
   "/nyc/wall-decals/": {
     "title": "Wall decals for focused messages | Vision Graphics New York",
@@ -669,13 +669,13 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "image": "/nyc/assets/mcs-interior-signs-960.webp"
   },
   "/nyc/wall-graphics/": {
-    "title": "Custom Wall Graphics for New York Spaces | Vision Graphics",
-    "description": "Explore wall graphics, printed wraps and vinyl lettering for New York offices and shops. Review artwork, wall condition, coverage and installation.",
+    "title": "Custom Wall Graphics & Murals NYC | Vision Graphics",
+    "description": "Custom wall graphics and murals for NYC offices, schools, retail and gyms: wall wraps, cut decals and logo walls, with installation through licensed partners.",
     "file": "wall-graphics.php",
-    "template": "service",
-    "content": "content/services/wall-graphics.json",
+    "template": "landing",
+    "content": "content/pages/wall-graphics.json",
     "service": true,
-    "image": "/nyc/assets/mcs-interior-signs-960.webp"
+    "image": "nyc-wall-graphics-hero-01"
   },
   "/nyc/wall-murals/": {
     "title": "Custom wall murals for immersive interiors | Vision Graphics New York",

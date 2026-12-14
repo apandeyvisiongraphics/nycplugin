@@ -1,0 +1,45 @@
+{
+  "link_additions": {},
+  "slot_keys": {
+    "door-signs": { "3": "types", "5": "nameplates", "6": "building", "9": "process" },
+    "vinyl-signs": { "4": "lettering", "5": "cut-printed", "7": "installation" },
+    "wall-graphics": { "4": "types", "6": "walls", "7": "design", "8": "installation" },
+    "dimensional-letter-signs": { "6": "mounting" },
+    "mission-statement-signs": { "7": "process", "8": "places" },
+    "retractable-banners": { "7": "replacement", "8": "events" }
+  },
+  "alts": {
+    "nyc-door-signs-hero-01": "View from inside a small office of a visitor knocking on an open oak door, with a matte sign plate mounted on the wall beside the frame",
+    "nyc-door-signs-types-01": "Green painted wooden office door with a brushed metal number plate beside it as a courier arrives with two parcels",
+    "nyc-door-signs-nameplates-01": "New employee carrying a box with a plant toward an office door with a slim nameplate holder beside it",
+    "nyc-door-signs-building-01": "Property manager and tenant in an office corridor holding a sample plate next to an existing door plate to compare size and finish",
+    "nyc-door-signs-process-01": "Hands peeling protective film from a brushed metal door plate on a workshop bench beside finished plates",
+    "nyc-vinyl-signs-hero-01": "Designer and office manager holding a paper layout against a glass office door to judge the lettering height and position",
+    "nyc-vinyl-signs-lettering-01": "Production worker lifting waste film from freshly cut vinyl shapes with a weeding hook on a workbench",
+    "nyc-vinyl-signs-cut-printed-01": "Office manager by a window comparing a single-color cut vinyl sample with a multicolor printed vinyl sample",
+    "nyc-vinyl-signs-installation-01": "Installer removing old vinyl film from a glass office door with a plastic scraper after business hours",
+    "nyc-wall-graphics-hero-01": "Large abstract mural in ochre, clay and sage along a tall office stairwell as two colleagues climb the oak stairs",
+    "nyc-wall-graphics-types-01": "Clothing shop with one feature wall wrapped in an oversized terracotta and cream botanical print beside a clothing rail",
+    "nyc-wall-graphics-walls-01": "Hand pressing a small test patch of film onto a painted wall next to a pencil mark and a tape measure",
+    "nyc-wall-graphics-design-01": "Designer and studio owner watching abstract shapes projected onto a blank wall to judge the scale of a mural",
+    "nyc-wall-graphics-installation-01": "Two installers aligning a tall printed wall graphic panel on a shop wall, one on a stepladder",
+    "nyc-dimensional-letter-signs-hero-01": "Office entry with large raised terracotta and brushed metal shapes on a limewash wall casting crisp shadows in afternoon sun",
+    "nyc-dimensional-letter-signs-mounting-01": "Side view of a painted dimensional shape mounted flush against a plaster wall, a fingertip showing there is no gap",
+    "nyc-dimensional-letter-signs-mounting-02": "Brushed aluminum shape held off a clay-colored wall on short metal standoff pins, showing the gap and shadow",
+    "nyc-dimensional-letter-signs-mounting-03": "Fabricator positioning raised metal shapes onto an oak backer panel resting on padded trestles",
+    "nyc-mission-statement-signs-hero-01": "Small team with coffee cups in an office nook beside a wall of four sand, clay and cream panels as one colleague points to the largest",
+    "nyc-mission-statement-signs-process-01": "Top-down view of two pairs of hands arranging paper strips of different widths into a layout on a wooden table",
+    "nyc-mission-statement-signs-places-01": "Older visitor in a bright clinic waiting area looking up at three frosted panels mounted on standoffs on the wall",
+    "nyc-retractable-banners-hero-01": "Two tall retractable banner stands flanking a welcome table in a bright event foyer as a host greets a guest",
+    "nyc-retractable-banners-replacement-01": "Hands sliding a printed banner graphic out of a slim aluminum top rail next to an empty banner stand base",
+    "nyc-retractable-banners-events-01": "Exhibitor carrying a long banner stand case and a rolling suitcase toward the glass doors of a large exhibition hall"
+  },
+  "meta_overrides": {},
+  "hero_cta": "Get a Quote",
+  "mid_ctas": true,
+  "after_cards": {
+    "vinyl-signs": ["8"],
+    "mission-statement-signs": ["4"]
+  },
+  "drop_sections": {}
+}

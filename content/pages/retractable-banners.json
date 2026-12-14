@@ -1,0 +1,240 @@
+{
+  "route": "/nyc/retractable-banners/",
+  "source": "NYCLandingPages812.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Retractable Banner Stands in NYC",
+      "lead_html": "<p>Retractable banners pull up from a compact base to give your message a tall display that travels.</p><p>Vision Graphics prints banner graphics in Salt Lake City and ships them to New York.</p><p>One project lead manages your artwork proof and event date.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
+      "image": "nyc-retractable-banners-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Stand and Graphic",
+          "text": "Chosen together",
+          "icon": "check"
+        },
+        {
+          "title": "Event Date First",
+          "text": "Schedule planned backward",
+          "icon": "check"
+        },
+        {
+          "title": "5 Boroughs",
+          "text": "Citywide service",
+          "icon": "map-pin"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "rich-text",
+      "h2": "Retractable Banners for NYC Events and Lobbies",
+      "html": "<p>A retractable banner stand holds a printed graphic that rolls into its base between uses. A pole behind the print holds it upright once pulled out.</p><p>You may know it as a pull-up banner or roll-up banner. It suits a booth, a reception desk, a seminar room, or a shop floor where you need a tall message without wall fixings.</p><p>For hanging vinyl and mesh, see <a href=\"/nyc/banners/\">custom banners</a>. For other printed pieces, see <a href=\"/nyc/large-format-printing-services/\">large format printing</a>.</p>",
+      "doc_section": 3
+    },
+    {
+      "type": "features-grid",
+      "h2": "Choose Your Banner Stand",
+      "intro_html": "<p>These are common types of banner stand. Ask <a href=\"#inquiry\">our team</a> which we can supply.</p>",
+      "items": [
+        {
+          "title": "Economy Stand",
+          "html": "<p>A light, simple base for occasional use. Often single-sided and easy to carry for a short event.</p>"
+        },
+        {
+          "title": "Heavy-Base Stand",
+          "html": "<p>A heavier, more finished base for repeat use. Worth considering when the same stand will travel to several events.</p>"
+        },
+        {
+          "title": "Wide Stand",
+          "html": "<p>A broader graphic for more visual space. Check your booth or lobby width, since a wide base needs more floor space.</p>"
+        },
+        {
+          "title": "Double-Sided Stand",
+          "html": "<p>A graphic on each face. Useful where people approach from two directions, such as an aisle or open lobby.</p>"
+        }
+      ],
+      "doc_section": 4
+    },
+    {
+      "type": "rich-text",
+      "h2": "Retractable Banner Stands Compared",
+      "html": "<p>Match the stand to how often you will use it and where people will see it from.</p><table><thead><tr><th>Type</th><th>Suits</th><th>Printed faces</th><th>Carrying and setup</th></tr></thead><tbody><tr><td>Economy</td><td>Occasional meetings and short events</td><td>Usually one</td><td>Lightest to carry</td></tr><tr><td>Heavy base</td><td>Frequent shows and permanent lobby use</td><td>One or two, by model</td><td>Heavier and steadier</td></tr><tr><td>Wide</td><td>Larger booths and open areas</td><td>Usually one</td><td>Bulkier case and base</td></tr><tr><td>Double sided</td><td>Aisles and walk-around spaces</td><td>Two</td><td>More weight than a single face</td></tr></tbody></table><p>Features vary by model, so confirm them for the stand you are quoted.</p>",
+      "doc_section": 5
+    },
+    {
+      "type": "rich-text",
+      "h2": "Banner Stand Sizes and Specs",
+      "html": "<p>A common size in the market is about 33 inches wide by 80 to 81 inches tall. Confirm the size we quote before designing.</p><table><thead><tr><th>Item</th><th>What to know</th></tr></thead><tbody><tr><td>Standard width</td><td>About 33 inches is common</td></tr><tr><td>Wider formats</td><td>Around 47 or 48 inches appear in the market</td></tr><tr><td>Visible height</td><td>Part of the print may sit inside the base, so use the supplier's template</td></tr><tr><td>Standard material</td><td>Suits a single face in typical indoor light</td></tr><tr><td>Blockout material</td><td>A backing layer that stops light from showing through</td></tr><tr><td>Carry case</td><td>Ask if one is included with your stand</td></tr></tbody></table>",
+      "doc_section": 6
+    },
+    {
+      "type": "cta-band",
+      "h2": "Send Your Artwork or Event Date",
+      "html": "<p>Either one gets us started. Add the quantity and the address where the banners should arrive.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "image-text",
+      "h2": "Replacement Graphics for a Stand You Own",
+      "html": "<p>Keep the hardware if it still works, especially when only your offer, dates, or branding have changed. A new graphic may be possible once the stand is checked.</p><p>Banner stands differ in width, height, and the way the print attaches, so send these first:</p><ul><li>Photos of the base, top rail, and pole</li><li>Width of the base and height of the current graphic</li><li>Any brand or model name on the hardware</li></ul><p>We confirm fit before quoting a graphic. Some stands may need to be sent for checking or replaced.</p>",
+      "image": "nyc-retractable-banners-replacement-01",
+      "doc_section": 7
+    },
+    {
+      "type": "features-grid",
+      "h2": "For Trade Shows, Lobbies and Events",
+      "intro_html": "<p>The place you will use the banner shapes the plan. A busy aisle asks for a short headline that reads in passing, while a reception stand can carry a little more.</p>",
+      "items": [
+        {
+          "title": "Javits Center Shows",
+          "html": "<p>Read your show manual before choosing how the stand will arrive. Javits hand-carry rules limit who can move materials and how much one person can carry. Shipping instructions and any flame certificate requirement come from your show.</p>"
+        },
+        {
+          "title": "Plan Backward From Your Date",
+          "html": "<p>Start with the day the stand must be in hand. Then allow for transit, production, proof approval, and artwork, in that order.</p>"
+        },
+        {
+          "title": "Lobbies and Events",
+          "html": "<p>Place a stand where it greets people without blocking a path. Keep it indoors and away from drafts that could tip it.</p>"
+        },
+        {
+          "title": "Plan the Booth Together",
+          "html": "<p>Banner stands often sit beside a back wall and a covered table. See <a href=\"/nyc/trade-show-displays/\">trade show displays</a>, and ask about table covers.</p>"
+        }
+      ],
+      "image": "nyc-retractable-banners-events-01",
+      "doc_section": 8
+    },
+    {
+      "type": "features-grid",
+      "h2": "Ordering, File Setup and Timing",
+      "intro_html": "<p>Tell us your date first, then send the artwork. One clear message, a logo, and a single next step usually serve a banner better than a long list.</p>",
+      "items": [
+        {
+          "title": "Four Steps",
+          "html": "<ul><li>Share quantity, stand type, delivery address, and event date.</li><li>Send artwork, or say that design help is needed.</li><li>Review the proof and approve it.</li><li>We produce the order and ship it from Salt Lake City.</li></ul>"
+        },
+        {
+          "title": "File Checklist",
+          "html": "<ul><li>Vector art or high-resolution images at final size</li><li>Logos and key text well clear of the bottom and top edges</li><li>Fonts outlined or supplied, with color codes</li><li>The template for your stand size, if one is provided</li></ul>"
+        },
+        {
+          "title": "Care",
+          "html": "<p>Guide the graphic back into the base slowly, holding the top rail. Store it dry in its case, and gently wipe away marks.</p>"
+        },
+        {
+          "title": "Timing",
+          "html": "<p>A graphic alone usually needs one to two weeks after proof approval, and a stand with a graphic two to three. Transit to New York is additional. These are planning ranges, with no price attached.</p>"
+        }
+      ],
+      "doc_section": 9
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-retractable-banners-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-retractable-banners-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-retractable-banners-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-retractable-banners-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Banner and event graphics produced by Vision Graphics for clients outside New York. Browse <a href=\"/nyc/projects/\">more projects</a>.</p>",
+      "doc_section": 10
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "We started from our show date and knew exactly when the artwork was due.",
+          "name": "Maren Odukoya",
+          "role": "Event Lead",
+          "company": "Odukoya Events Co"
+        },
+        {
+          "quote": "Sending photos of our old stand first saved us from ordering the wrong print.",
+          "name": "Felix Strandberg",
+          "role": "Director",
+          "company": "Strandberg Language School"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 11
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "What size is a standard retractable banner?",
+          "a_html": "<p>A common market size is about 33 inches wide by 80 to 81 inches tall, though stands differ. Some of the print may be hidden in the base. Confirm the width, visible height, and file template for your stand before you design the artwork.</p>"
+        },
+        {
+          "q": "Can I order just the graphic?",
+          "a_html": "<p>Possibly. A replacement print must match your stand's width, height, and attachment method, so we check those first. Send photos of the base, top rail, and pole, with measurements and any model name. Our team then says if a new graphic will work.</p>"
+        },
+        {
+          "q": "What is the difference between standard and blockout material?",
+          "a_html": "<p>Blockout material has a layer that blocks light, so bright backgrounds or a second face are less likely to show. Standard material is often used for single-sided banners in typical indoor lighting. Ask which materials are offered for the stand you choose.</p>"
+        },
+        {
+          "q": "How fast can I get one?",
+          "a_html": "<p>The planning range is one to two weeks for a graphic alone and two to three weeks for a stand with a graphic, counted from proof approval, plus transit. For a tight date, send it early and ask our team what can be done.</p>"
+        },
+        {
+          "q": "Do you deliver in NYC?",
+          "a_html": "<p>Orders ship from Salt Lake City to the New York City address you provide. Hotels, venues and show warehouses have their own receiving rules, so check them before naming the destination. Ask our team about any other delivery arrangement you may need.</p>"
+        },
+        {
+          "q": "Can a banner stand be double-sided?",
+          "a_html": "<p>Double-sided stands carry a graphic on each face, and suit spots approached from two directions. Both sides can show the same message or two related ones. Ask our team which double-sided models we can supply and how the artwork should be set up.</p>"
+        },
+        {
+          "q": "How do I care for a retractable banner?",
+          "a_html": "<p>Gently pull the graphic up, then guide it back slowly by the top rail. Keep it dry, indoors, and in its case between events. Wipe marks with a soft, damp cloth after testing a corner, and avoid folding or rolling the print by hand.</p><p>Have an unusual space or a tight date? Check with <a href=\"#inquiry\">our team</a>.</p>"
+        }
+      ],
+      "doc_section": 12
+    },
+    {
+      "type": "inquiry",
+      "h2": "Send Your Artwork or Event Date",
+      "intro_html": "<p>Either one gets us started. Add the quantity and the address where the banners should arrive.</p>",
+      "doc_section": 13
+    }
+  ]
+}

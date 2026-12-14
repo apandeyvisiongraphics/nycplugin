@@ -51,8 +51,12 @@ def text_of(h):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', h))).strip()
 
 
+# A label whose bold run carries on into a link: "<strong>CTA buttons: <a …>Get a Quote</a></strong>" (batch 2026-12-11).
+LABEL_INTO_LINK = re.compile(r'^\s*<strong>\s*([A-Za-z][A-Za-z0-9 ]{0,40}?):\s*(?=<a\b)', re.S)
+
+
 def label_of(b):
-    m = LABEL.match(b['html'])
+    m = LABEL.match(b['html']) or LABEL_INTO_LINK.match(b['html'])
     return m.group(1).strip().lower() if m else None
 
 
@@ -212,9 +216,10 @@ def build_faq(sec, ctx):
     for b in sec['blocks']:
         if is_note(b):
             continue
+        # A question is a fully bold paragraph or an H3/H4 heading (door-signs, batch 2026-12-11).
         whole_bold = re.fullmatch(r'<strong>(.*?)</strong>', b['html'], re.S)
-        if whole_bold:
-            cur = {'q': text_of(whole_bold.group(1)), 'a_html': ''}
+        if whole_bold or b['tag'] in ('h3', 'h4'):
+            cur = {'q': text_of(whole_bold.group(1) if whole_bold else b['html']), 'a_html': ''}
             items.append(cur)
         elif cur is not None:
             cur['a_html'] += '<p>%s</p>' % ctx.links(b['html'])
@@ -386,6 +391,10 @@ def build_content(sec, ctx):
     if items and not all(it['image'] for it in items) and len([it for it in items if it['image']]) >= 2:
         # Two or more images between some of the items (not one per item): shown together beside the intro.
         section_imgs = [it['image'] for it in items if it['image']]
+        if section_img is not None:
+            # A second image under the same item (dimensional-letter-signs §6) joins the set, in doc order.
+            section_imgs = sorted(section_imgs + [section_img])
+            section_img = None
         for it in items:
             it['image'] = None
     elif items and not all(it['image'] for it in items):
