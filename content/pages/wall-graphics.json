@@ -6,7 +6,14 @@
       "type": "hero",
       "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
       "h1": "Custom Wall Graphics and Murals in NYC",
-      "lead_html": "<p>Wall graphics turn a plain interior wall into branding, artwork, or information using printed or cut film.</p><p>Vision Graphics makes wall graphics in Salt Lake City and installs them through licensed partners.</p><p>One project lead manages your measurements, artwork proof, and schedule.</p><p><strong>CTA buttons: <a href=\"#inquiry\">Get a Quote</a></strong> | <a href=\"#inquiry\">Send a Photo</a></p>",
+      "lead_html": "<p>Wall graphics turn a plain interior wall into branding, artwork, or information using printed or cut film.</p><p>Vision Graphics makes wall graphics in Salt Lake City and installs them through licensed partners.</p><p>One project lead manages your measurements, artwork proof, and schedule.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
       "image": "nyc-wall-graphics-hero-01",
       "doc_section": 1
     },

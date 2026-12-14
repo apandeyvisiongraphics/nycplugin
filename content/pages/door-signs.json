@@ -6,7 +6,14 @@
       "type": "hero",
       "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
       "h1": "Custom Door Signs and Nameplates in NYC",
-      "lead_html": "<p>Custom door signs tell visitors which suite, room, or person sits behind a door, and nameplates keep those names current.</p><p>Vision Graphics makes custom signs in Salt Lake City, with installation through licensed partners.</p><p>One project lead manages your door list, proofs, and schedule.</p><p><strong>CTA buttons: <a href=\"#inquiry\">Get a Quote</a></strong> | <a href=\"#inquiry\">Send a Photo</a></p>",
+      "lead_html": "<p>Custom door signs tell visitors which suite, room, or person sits behind a door, and nameplates keep those names current.</p><p>Vision Graphics makes custom signs in Salt Lake City, with installation through licensed partners.</p><p>One project lead manages your door list, proofs, and schedule.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
       "image": "nyc-door-signs-hero-01",
       "doc_section": 1
     },

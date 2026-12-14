@@ -6,7 +6,14 @@
       "type": "hero",
       "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
       "h1": "Dimensional Letter Signs in NYC",
-      "lead_html": "<p>Dimensional letters are separate raised pieces that spell your name or shape your logo on a wall.</p><p>Vision Graphics makes dimensional letters in Salt Lake City and installs them through licensed partners.</p><p>One project lead manages your artwork, wall details, and schedule.</p><p><strong>CTA buttons: <a href=\"#inquiry\">Get a Quote</a></strong> | <a href=\"#inquiry\">Send a Photo</a></p>",
+      "lead_html": "<p>Dimensional letters are separate raised pieces that spell your name or shape your logo on a wall.</p><p>Vision Graphics makes dimensional letters in Salt Lake City and installs them through licensed partners.</p><p>One project lead manages your artwork, wall details, and schedule.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
       "image": "nyc-dimensional-letter-signs-hero-01",
       "doc_section": 1
     },

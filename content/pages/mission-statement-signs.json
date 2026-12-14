@@ -6,7 +6,14 @@
       "type": "hero",
       "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
       "h1": "Mission Statement and Core Values Wall Signs",
-      "lead_html": "<p>Mission statement signs put your purpose where staff and visitors in your NYC space can read it.</p><p>Vision Graphics makes mission statement signs in Salt Lake City and installs them through licensed partners.</p><p>One project lead manages your approved wording, proof, and installation date.</p><p><strong>CTA buttons: <a href=\"#inquiry\">Get a Quote</a></strong> | <a href=\"#inquiry\">Send a Photo</a></p>",
+      "lead_html": "<p>Mission statement signs put your purpose where staff and visitors in your NYC space can read it.</p><p>Vision Graphics makes mission statement signs in Salt Lake City and installs them through licensed partners.</p><p>One project lead manages your approved wording, proof, and installation date.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
       "image": "nyc-mission-statement-signs-hero-01",
       "doc_section": 1
     },

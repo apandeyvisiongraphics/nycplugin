@@ -6,7 +6,14 @@
       "type": "hero",
       "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
       "h1": "Vinyl Signs and Lettering in NYC",
-      "lead_html": "<p>Vinyl lettering puts your name, hours, and suite number straight onto your doors, glass, and walls.</p><p>Vision Graphics makes vinyl signs in Salt Lake City and installs them through licensed partners.</p><p>One project lead manages your measurements, proof, and installation date.</p><p><strong>CTA buttons: <a href=\"#inquiry\">Get a Quote</a></strong> | <a href=\"#inquiry\">Send a Photo</a></p>",
+      "lead_html": "<p>Vinyl lettering puts your name, hours, and suite number straight onto your doors, glass, and walls.</p><p>Vision Graphics makes vinyl signs in Salt Lake City and installs them through licensed partners.</p><p>One project lead manages your measurements, proof, and installation date.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
       "image": "nyc-vinyl-signs-hero-01",
       "doc_section": 1
     },
