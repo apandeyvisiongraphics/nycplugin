@@ -1,0 +1,213 @@
+{
+  "route": "/nyc/pylon-signs/",
+  "source": "VGNYCLandingPages151612.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Pylon Signs for NYC Shopping Centers and Commercial Sites",
+      "lead_html": "<p>Pylon signs are tall, freestanding signs on one or two poles, designed for open roadside sites such as shopping strips, plazas, and gas stations.</p><p>Vision Graphics makes these signs in Salt Lake City and installs them through licensed partners.</p><p>One project lead manages your drawings, panels, and install dates.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
+      "image": "nyc-pylon-signs-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Pole to Panel",
+          "text": "Structure to tenant panels",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        },
+        {
+          "title": "5 Boroughs",
+          "text": "Citywide service",
+          "icon": "map-pin"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "image-text",
+      "h2": "Pylon Signs for NYC Shopping Centers and Roadside Sites",
+      "html": "<p>A pylon sign lifts a property's name and tenants above cars and trees, so drivers see it from the road.</p><p>That height suits open roadside sites more than dense blocks, where zoning may limit tall signs. Pylons are more common at shopping strips, gas stations, dealerships and plazas, especially in Queens, Staten Island and the Bronx. Before you plan one, check your zoning district. It sets how tall the sign may be, and some blocks may not allow a pylon at all.</p>",
+      "image": "nyc-pylon-signs-sites-01",
+      "doc_section": 3
+    },
+    {
+      "type": "rich-text",
+      "h2": "Pylon vs Monument vs Post and Panel Signs",
+      "html": "<p>Choose the sign based on how far away people will see it from.</p><table><thead><tr><th>Sign</th><th>Height</th><th>Structure</th><th>Suits</th><th>Cost level</th></tr></thead><tbody><tr><td>Pylon</td><td>Tall</td><td>One or two poles</td><td>Roadside sites and plazas</td><td>$$$</td></tr><tr><td>Monument</td><td>Low and wide</td><td>Solid base</td><td>Entrances, campuses and office parks</td><td>$$</td></tr><tr><td>Post and panel</td><td>Short</td><td>Posts with a panel</td><td>Small properties and information signs</td><td>$</td></tr></tbody></table><p>Many sites fit more than one. A plaza may use a pylon at the road and a monument at the entrance drive.</p><p>Cost levels are relative, with no prices attached. For a low entrance sign, see <a href=\"/nyc/monument-signs/\">monument signs</a>. For small property signs, see <a href=\"/nyc/post-and-panel-signs/\">post and panel signs</a>.</p>",
+      "doc_section": 4
+    },
+    {
+      "type": "features-grid",
+      "h2": "Multi-Tenant Pylons and Panel Changes",
+      "intro_html": "<p>A multi-tenant pylon carries the property name on top and a stack of tenant panels below.</p><p>A good layout keeps each tenant's name readable at driving speed. Send the tenant list and any panel sizes already in use, and we plan the layout around them.</p>",
+      "items": [
+        {
+          "title": "Tenant Panels",
+          "html": "<p>Each tenant gets a panel of the same size. A matching set keeps the pylon tidy as tenants come and go.</p>"
+        },
+        {
+          "title": "Plan for Swaps",
+          "html": "<p>Design the cabinet so one panel can change without rebuilding the rest. Ask our team which panel systems we supply.</p>"
+        },
+        {
+          "title": "Property Identity",
+          "html": "<p>Keep the center's name fixed at the top. It gives drivers a point to look for, even when the panels below change.</p>"
+        }
+      ],
+      "image": "nyc-pylon-signs-tenants-01",
+      "doc_section": 5
+    },
+    {
+      "type": "cta-band",
+      "h2": "Send a Photo of the Site",
+      "html": "<p>Add a photo of the road frontage and the tenant list, and tell us the date the sign must be up.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "rich-text",
+      "h2": "NYC Zoning Limits on Height and Size",
+      "html": "<p>Zoning sets how tall a sign may be, and the limit depends on your district. Check your lot before choosing a height. Heights are measured from curb level, so a site above or below the road may change the plan.</p><table><thead><tr><th>District</th><th>Height above curb level</th></tr></thead><tbody><tr><td>C1, C2, C3 and some C5</td><td>25 feet</td></tr><tr><td>C4, C5-4, most C6 and C7</td><td>40 feet</td></tr><tr><td>C6-5 and C6-7</td><td>No height limit</td></tr></tbody></table><p>For C8 and manufacturing districts, DOB's guide lists limits that depend on lighting. Size limits also depend on the district, so check DOB's guide for your lot. See our <strong>sign rules guide</strong>.</p><p>Sources: <a href=\"https://zoningresolution.planning.nyc.gov/print/pdf/node/17876\">Zoning Resolution 32-655</a>, <a href=\"https://www.nyc.gov/site/buildings/safety/installing-a-business-sign.page\">DOB: Installing a Business Sign</a>.</p>",
+      "doc_section": 6
+    },
+    {
+      "type": "features-grid",
+      "h2": "Lighting, Structure and Foundations",
+      "intro_html": "<p>A pylon is a structure. Lighting, wind load, and the foundation all shape the design.</p>",
+      "items": [
+        {
+          "title": "Lit or Non-Lit",
+          "html": "<p>Internal lighting makes panels readable after dark. Ask our team about LED lighting and which options may suit your district. Changing-message displays are a question for our team.</p>"
+        },
+        {
+          "title": "Structure and Foundations",
+          "html": "<p>Tall signs need engineered poles and footings. Wind load and soil conditions affect the pole and footing, so the design accounts for them. Ask <a href=\"#inquiry\">our team</a> who would handle engineering for your site.</p>"
+        },
+        {
+          "title": "Permits",
+          "html": "<p>A pylon may need a DOB permit. For a large or heavy sign, a licensed engineer or architect may need to apply.</p>"
+        },
+        {
+          "title": "Lit Letters on a Cabinet",
+          "html": "<p>Letters can sit on a cabinet face for a sharper look. See <a href=\"/nyc/channel-letter-signs/\">channel letter signs</a>.</p>"
+        },
+        {
+          "title": "Install Windows",
+          "html": "<p>We schedule installs around your site's rules, including evenings and weekends. After-hours work can add labor charges, and we confirm them in your quote. We can provide a certificate of insurance upon request.</p>"
+        }
+      ],
+      "image": "nyc-pylon-signs-structure-01",
+      "doc_section": 7
+    },
+    {
+      "type": "rich-text",
+      "h2": "Pylon Sign Cost Factors",
+      "html": "<p>Cost depends on the design and the site, so no single price fits each pylon.</p><ul><li>Height and size of the sign</li><li>Number of tenant panels</li><li>Lighting type</li><li>Foundation and engineering</li><li>Site access for the install</li><li>Install timing</li></ul><p>A lit pylon costs more to build and to run than a non-lit one, and a taller sign needs a heavier foundation.</p><p>Send a photo of your site, and we'll quote the full set.</p>",
+      "doc_section": 8
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-pylon-signs-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-pylon-signs-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-pylon-signs-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-pylon-signs-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Pylon and site identification projects Vision Graphics produced for clients outside New York. Browse <a href=\"/nyc/projects/\">more projects</a>.</p>",
+      "doc_section": 9
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "We sent the site photo and the tenant list, and the panel layout came back organized.",
+          "name": "Cornelius Abernathy-Pike",
+          "role": "Property Manager",
+          "company": "Pike Plaza Management"
+        },
+        {
+          "quote": "Planning for panel swaps at the start saved us a rebuild when a tenant moved.",
+          "name": "Yetunde Marchetti",
+          "role": "Asset Manager",
+          "company": "Marchetti Retail Plaza"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 10
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "What is a pylon sign?",
+          "a_html": "<p>A pylon sign is a tall freestanding sign on one or two poles, with a cabinet or panels at the top. It lifts a property name and tenants above traffic, so drivers see it from the road. It suits open roadside sites such as plazas, gas stations, and dealerships.</p>"
+        },
+        {
+          "q": "Pylon sign vs monument sign: what's the difference?",
+          "a_html": "<p>A pylon is tall and stands on one or two poles. A monument sign is low and wide, on a solid base. Pylons suit roadside visibility, and monuments suit entrances and campuses. Zoning may limit height, so check your district before choosing.</p>"
+        },
+        {
+          "q": "How much does a pylon sign cost?",
+          "a_html": "<p>Cost depends on height, size, the number of tenant panels, lighting, foundation and engineering, site access and install timing. A short pylon with few panels usually costs less than a tall lit one. Send a photo of your site, and our team will quote the full set.</p>"
+        },
+        {
+          "q": "How tall can a pylon sign be in NYC?",
+          "a_html": "<p>It depends on the zoning district. The Zoning Resolution sets 25 feet in some districts, 40 feet in others, and no limit in C6-5 and C6-7, measured above curb level. C8 and manufacturing districts follow other limits. Confirm the rules for your lot before you design.</p>"
+        },
+        {
+          "q": "Does a pylon sign need a permit or engineering?",
+          "a_html": "<p>A pylon may need a DOB permit. DOB's guide says a licensed engineer or architect may need to apply for a sign over 150 square feet or 300 pounds. Foundations are an engineering question. Ask our team who would handle engineering for your site.</p>"
+        },
+        {
+          "q": "How are tenant panels changed?",
+          "a_html": "<p>Plan the swap when you design the cabinet, so you can change one panel without rebuilding the rest. Each tenant panel is the same size so that you can schedule a swap around your site's rules. Ask our team which panel systems we supply.</p><p>Not sure what your district allows? Check with <a href=\"#inquiry\">our team</a>.</p>"
+        }
+      ],
+      "doc_section": 11
+    },
+    {
+      "type": "inquiry",
+      "h2": "Send a Photo of the Site",
+      "intro_html": "<p>Add a photo of the road frontage and the tenant list, and tell us the date the sign must be up.</p>",
+      "doc_section": 12
+    }
+  ]
+}

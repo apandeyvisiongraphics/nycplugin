@@ -81,7 +81,12 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "service",
     "content": "content/services/building-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-home-feature-960.webp"
+    "image": "/nyc/assets/mcs-home-feature-960.webp",
+    "draft_template": "landing",
+    "draft_content": "content/pages/building-signs.json",
+    "draft_title": "Building Signs NYC: ID and Address Numbers | Vision Graphics",
+    "draft_description": "Building identification and address signs for NYC offices, campuses, and mixed-use buildings: letters, plaques, and address numbers, made in Salt Lake City.",
+    "draft_image": "nyc-building-signs-hero-01"
   },
   "/nyc/business-signs/": {
     "title": "Business signs for the complete customer journey | Vision Graphics New York",
@@ -216,7 +221,12 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "service": true,
     "image": "/nyc/assets/mcs-interior-signs-960.webp",
     "title": "Floor graphics with a defined purpose | Vision Graphics New York",
-    "description": "Floor graphics put a message into the path people use, which makes placement and material suitability essential."
+    "description": "Floor graphics put a message into the path people use, which makes placement and material suitability essential.",
+    "draft_template": "landing",
+    "draft_content": "content/pages/floor-graphics.json",
+    "draft_title": "Floor Graphics NYC: Logo Floors and Decals | Vision Graphics",
+    "draft_description": "Custom floor graphics and decals for NYC lobbies, stores and events: logo floors, wayfinding arrows and promos, with slip resistance and floor types explained.",
+    "draft_image": "nyc-floor-graphics-hero-01"
   },
   "/nyc/gallery/custom-signs/": {
     "title": "Custom sign design inspiration | Vision Graphics New York",
@@ -369,7 +379,12 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "service",
     "content": "content/services/monument-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-monument-signs-960.webp"
+    "image": "/nyc/assets/mcs-monument-signs-960.webp",
+    "draft_template": "landing",
+    "draft_content": "content/pages/monument-signs.json",
+    "draft_title": "Monument Signs NYC: Campus Entrance Signs | Vision Graphics",
+    "draft_description": "Custom monument signs for NYC campuses, schools, hospitals, houses of worship, and co-ops: stone, aluminu,m and lit designs, with zoning limits explained.",
+    "draft_image": "nyc-monument-signs-hero-01"
   },
   "/nyc/office-signs/": {
     "file": "office-signs.php",
@@ -468,7 +483,12 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "service",
     "content": "content/services/pylon-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-exterior-signs-960.webp"
+    "image": "/nyc/assets/mcs-exterior-signs-960.webp",
+    "draft_template": "landing",
+    "draft_content": "content/pages/pylon-signs.json",
+    "draft_title": "Pylon Signs NYC: Multi-Tenant and Lit | Vision Graphics",
+    "draft_description": "Custom pylon signs for NYC shopping centers, gas stations, dealerships and plazas: multi-tenant panels, lit cabinets, zoning limits and install planning.",
+    "draft_image": "nyc-pylon-signs-hero-01"
   },
   "/nyc/real-estate-signs/": {
     "title": "Real estate signs with accurate property information | Vision Graphics New York",
@@ -477,7 +497,12 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "service",
     "content": "content/services/real-estate-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-service-custom-signs-960.webp"
+    "image": "/nyc/assets/mcs-new-service-custom-signs-960.webp",
+    "draft_template": "landing",
+    "draft_content": "content/pages/real-estate-signs.json",
+    "draft_title": "Real Estate Signs NYC: Leasing and Broker | Vision Graphics",
+    "draft_description": "Real estate signs for NYC brokers, landlords and developers: leasing banners, window graphics, broker panels and open house signs, made in Salt Lake City.",
+    "draft_image": "nyc-real-estate-signs-hero-01"
   },
   "/nyc/resources/": {
     "title": "Resources for a better sign project brief | Vision Graphics New York",
@@ -549,7 +574,12 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "service",
     "content": "content/services/retail.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-building-signage-storefronts-960.webp"
+    "image": "/nyc/assets/mcs-new-building-signage-storefronts-960.webp",
+    "draft_template": "landing",
+    "draft_content": "content/pages/retail.json",
+    "draft_title": "Retail Signage NYC: In-Store and POP | Vision Graphics",
+    "draft_description": "Retail signage for NYC stores: in-store graphics, POP displays, window promos, and seasonal changeovers, made in Salt Lake City and installed by partners.",
+    "draft_image": "nyc-retail-hero-01"
   },
   "/nyc/retractable-banners/": {
     "title": "Retractable Banners & Pull-Up Stands NYC | Vision Graphics",

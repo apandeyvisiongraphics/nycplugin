@@ -1,0 +1,235 @@
+{
+  "route": "/nyc/retail/",
+  "source": "VGNYCLandingPages151612.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Retail Store Signage in NYC",
+      "lead_html": "<p>Retail signage covers the storefront, windows, shelves, floor, and checkout, plus in-store and POP signs.</p><p>Vision Graphics makes these signs in Salt Lake City and installs them through licensed partners.</p><p>One project lead manages your schedule, including seasonal changeover dates and install times.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
+      "image": "nyc-retail-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Inside and Out",
+          "text": "Window to checkout",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        },
+        {
+          "title": "5 Boroughs",
+          "text": "Citywide service",
+          "icon": "map-pin"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "features-grid",
+      "h2": "Signs for Each Part of a Store",
+      "intro_html": "<p>A store has four sign zones. Plan them together, so the message carries from the sidewalk to the register. Each zone has a different reader. A passer-by gives the window a few seconds, while a shopper at a shelf has time for a line or two. Matching the message to that moment keeps each sign short and clear.</p>",
+      "items": [
+        {
+          "title": "Storefront",
+          "html": "<p>The sign people see first. Name signs, lit letters, and projecting signs set the first impression. See our <a href=\"/nyc/storefront-signs/\">storefront signs</a>.</p>"
+        },
+        {
+          "title": "Window",
+          "html": "<p>The message people read from the sidewalk. Promotions, hours, and seasonal graphics sit here and change often. See <a href=\"/nyc/window-graphics/\">window graphics</a>.</p>"
+        },
+        {
+          "title": "Inside the Store",
+          "html": "<p>Walls and floors guide people through the space. <a href=\"/nyc/wall-graphics/\">Wall graphics</a> frame a product area, and <a href=\"/nyc/floor-graphics/\">floor graphics</a> point the way. Ask our team about shelf and aisle signs for your fixtures.</p>"
+        },
+        {
+          "title": "Checkout and POP",
+          "html": "<p>The last message before a purchase. Point-of-purchase (POP) signs sit by the register or beside a product. <a href=\"/nyc/retractable-banners/\">Retractable banners</a> suit a launch or a sale, and counter or shelf pieces are a question for our team.</p>"
+        }
+      ],
+      "image": "nyc-retail-areas-01",
+      "doc_section": 3
+    },
+    {
+      "type": "rich-text",
+      "h2": "Permanent vs Promotional Signs",
+      "html": "<p>Permanent signs carry your name and stay up for years. Promotional signs carry an offer and change with the calendar. POP signs sit where people choose or pay.</p><table><thead><tr><th>Sign</th><th>Role</th><th>How often it changes</th><th>Cost level</th></tr></thead><tbody><tr><td>Storefront sign</td><td>Permanent</td><td>Rarely</td><td>$$$</td></tr><tr><td>Hours and entry vinyl</td><td>Permanent</td><td>Rarely</td><td>$</td></tr><tr><td>Window graphics</td><td>Promotional</td><td>By season or campaign</td><td>$$</td></tr><tr><td>Wall graphics</td><td>Either</td><td>Seasonally or yearly</td><td>$$</td></tr><tr><td>Floor graphics</td><td>Promotional</td><td>By campaign</td><td>$</td></tr><tr><td>Retractable banner</td><td>Promotional</td><td>By campaign</td><td>$$</td></tr></tbody></table><p>Cost levels are relative, with no prices attached. For hours and entry lettering, see <a href=\"/nyc/vinyl-signs/\">vinyl signs</a>. For sale windows, see <a href=\"/nyc/window-graphics/\">window graphics</a>.</p><p>Start with the permanent signs, since they set the look. Build the promotional pieces around the same colors and type, so a new campaign still looks like your store.</p><p>Plan the swap when you plan the sign. A graphic that is easy to remove makes the next campaign easier.</p>",
+      "doc_section": 4
+    },
+    {
+      "type": "features-grid",
+      "h2": "Seasonal Changeovers and Rollouts",
+      "intro_html": "<p>Plan each changeover backward from the day it must be live. A sale, a holiday, or a new product line has a fixed date, so the print schedule starts there.</p>",
+      "items": [
+        {
+          "title": "Four Steps",
+          "html": "<ul><li>Lock the artwork and the date the signs must be live.</li><li>Review and approve the proof.</li><li>We produce the order and ship it from Salt Lake City.</li><li>Swap the graphics and remove the old ones.</li></ul>"
+        },
+        {
+          "title": "Before You Order",
+          "html": "<p>Measure each glass panel and wall area, and take a photo of each. Send them with your date, and we can confirm sizes before we quote. We handle retail graphics printing in Salt Lake City, and our team can help with design.</p>"
+        },
+        {
+          "title": "Timing",
+          "html": "<p>Simple graphics usually take one to two weeks, and panels two to three weeks, from proof approval. Freight from Salt Lake City adds time. These are planning ranges, with no price attached.</p>"
+        },
+        {
+          "title": "Several Stores",
+          "html": "<p>Ask our team how a changeover across several locations could be scheduled. Send the store list and the date each one must change, and we'll tell you what we can do.</p>"
+        }
+      ],
+      "image": "nyc-retail-seasonal-01",
+      "doc_section": 5
+    },
+    {
+      "type": "cta-band",
+      "h2": "Send a Photo of Your Store",
+      "html": "<p>Add a photo of your window, shelves, or checkout, and tell us the date the new signs must be live.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "features-grid",
+      "h2": "Installing Around Store Hours",
+      "intro_html": "<p>We schedule installs around your building's rules, including evenings, weekends, and freight elevator windows.</p>",
+      "items": [
+        {
+          "title": "After Hours",
+          "html": "<p>After-hours work can add labor charges, and we confirm them in your quote. Tell <a href=\"#inquiry\">our team</a> your opening time, the work hours your building allows, and if a freight elevator needs booking.</p>"
+        },
+        {
+          "title": "Building Rules",
+          "html": "<p>Malls and managed buildings may have their own rules for loading and work times. We can provide a certificate of insurance on request.</p>"
+        },
+        {
+          "title": "Removing the Old",
+          "html": "<p>Old graphics come down as part of the plan, so the glass and walls are ready for the next set. Tell us what is on the glass now, and we plan the removal with the install.</p>"
+        }
+      ],
+      "image": "nyc-retail-installation-01",
+      "doc_section": 6
+    },
+    {
+      "type": "features-grid",
+      "h2": "NYC Rules for Retail Signs",
+      "intro_html": "<p>A few city rules touch retail signs. Each one may apply to your store, so confirm the details.</p>",
+      "items": [
+        {
+          "title": "Permits",
+          "html": "<p>A business sign may need a DOB permit. DOB says a permit is required unless the sign is painted directly onto a building or is unlit and smaller than six square feet in total area. See our <strong>sign rules guide</strong>.</p>"
+        },
+        {
+          "title": "Price Signs",
+          "html": "<p>NYC pricing rules may require each item to show a price on a tag, label, or sign that is plainly visible where it is displayed. Stores with higher revenue and chain stores may face stricter item pricing for some product types, so check the city's current checklist.</p>"
+        },
+        {
+          "title": "Sale Signs",
+          "html": "<p>A sale sign that states a range, such as 20% to 50% off, may need to show the lowest and highest percentages in equal size. Earlier prices may need to be posted too. Confirm your wording with the city's guidance before the sign is printed.</p>"
+        }
+      ],
+      "doc_section": 7
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-retail-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-retail-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-retail-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-retail-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Vision Graphics produces retail and storefront graphics for clients outside New York. Browse <a href=\"/nyc/projects/\">more projects</a>.</p>",
+      "doc_section": 8
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "Planning the window, floor, and counter pieces together made our seasonal change easier.",
+          "name": "Cosima Dellacroix",
+          "role": "Owner",
+          "company": "Dellacroix Provisions"
+        },
+        {
+          "quote": "We gave our opening time first, and the install was planned around it.",
+          "name": "Bashir Oyelaran",
+          "role": "Manager",
+          "company": "Oyelaran Home and Garden"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 9
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "What signs does a retail store need?",
+          "a_html": "<p>A store usually needs a storefront sign, window graphics, in-store signs, and a checkout piece, with hours lettering at the door. Start with the sign people see first, then work inward. Ask our team to help you choose the order for your store.</p>"
+        },
+        {
+          "q": "What is POP signage?",
+          "a_html": "<p>POP means point of purchase. These signs sit by the register or next to a product, where people decide to buy. Typical formats include counter cards, shelf pieces, floor graphics, and banners. Our team can say which POP items we supply for your store.</p>"
+        },
+        {
+          "q": "How much do retail store signs cost in NYC?",
+          "a_html": "<p>Cost depends on size, material, lighting, number of pieces, and installation timing. A window graphic usually costs less than a lit storefront sign, and after-hours work can add labor. Send a photo and your date, and our team will quote the full set.</p>"
+        },
+        {
+          "q": "How often should in-store signs be changed?",
+          "a_html": "<p>Promotional signs usually change with each season or campaign, which may mean several times a year. Permanent signs such as your name sign and hours lettering stay up for years. Plan each change backward from the date it must be live.</p>"
+        },
+        {
+          "q": "Do I need a permit for a store sign in NYC?",
+          "a_html": "<p>A business sign may need a DOB permit. DOB says one is required unless the sign is painted directly onto a building or is unlit and smaller than six square feet in total area. Ask our team who would file for your address.</p>"
+        },
+        {
+          "q": "Can you install after store hours?",
+          "a_html": "<p>Yes, we can schedule installs around your opening time, including evenings, weekends, and freight elevator windows. After-hours work can add labor charges, and we confirm them in your quote. We can provide a certificate of insurance upon request.</p><p>Have a tight date or several stores? Check with <a href=\"#inquiry\">our team</a>.</p>"
+        }
+      ],
+      "doc_section": 10
+    },
+    {
+      "type": "inquiry",
+      "h2": "Send a Photo of Your Store",
+      "intro_html": "<p>Add a photo of your window, shelves, or checkout, and tell us the date the new signs must be live.</p>",
+      "doc_section": 11
+    }
+  ]
+}

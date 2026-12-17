@@ -1,0 +1,42 @@
+{
+  "link_additions": {},
+  "slot_keys": {
+    "retail": { "3": "areas", "5": "seasonal", "6": "installation" },
+    "real-estate-signs": { "4": "leasing", "7": "changeover", "8": "owners" },
+    "building-signs": { "3": "buildings", "4": "types", "7": "installation" },
+    "pylon-signs": { "3": "sites", "5": "tenants", "7": "structure" },
+    "monument-signs": { "3": "entrances", "4": "places", "7": "specs" },
+    "floor-graphics": { "3": "spaces", "6": "safety", "7": "installation" }
+  },
+  "alts": {
+    "nyc-retail-hero-01": "Neighborhood home-goods shop seen from the entrance, a shopper at a table display, an assistant restocking a shelf and a round floor decal leading to the register",
+    "nyc-retail-areas-01": "Shop assistant sliding a small card into a clear acrylic stand beside the register while a customer waits with a wrapped item",
+    "nyc-retail-seasonal-01": "Shop owner and assistant carrying a long rolled printed graphic from the stockroom toward the bright shop floor",
+    "nyc-retail-installation-01": "Installer kneeling to press a round floor decal into place near a shop checkout before opening as the owner watches with two coffees",
+    "nyc-real-estate-signs-hero-01": "Leasing agent and prospective tenant walking through a vacant ground-floor space toward front glass carrying a clay and cream graphic panel",
+    "nyc-real-estate-signs-leasing-01": "Slim aluminum post sign with a small hanging panel beside the front steps of a two-story corner building on a tree-lined Queens street",
+    "nyc-real-estate-signs-changeover-01": "Suite entrance with half the front window graphic removed as a property manager and new tenant review a floor plan inside",
+    "nyc-real-estate-signs-owners-01": "Developer and broker at a scale model of a tall building in a bright leasing gallery with large photographic wall panels behind",
+    "nyc-building-signs-hero-01": "Recessed entrance of a limestone office building with large metal numerals on the stone pier as two workers arrive with coffee",
+    "nyc-building-signs-buildings-01": "Corner mixed-use building with a metal name panel over the ground-floor entrance, seen across the street past pedestrians at a crosswalk",
+    "nyc-building-signs-types-01": "Cast bronze plaque on a limestone wall beside paneled doors with ivy shadows in late-afternoon light",
+    "nyc-building-signs-installation-01": "Fitter kneeling at a stone plinth setting a metal numeral against a template while a doorman watches with a coffee",
+    "nyc-pylon-signs-hero-01": "Tall two-pole pylon sign with cream, clay and sage tenant panels beside the entrance drive of a Queens shopping strip",
+    "nyc-pylon-signs-sites-01": "Slim pylon sign beside a gas station canopy seen from the road as a car pulls in under the canopy",
+    "nyc-pylon-signs-tenants-01": "Fabricator fitting a translucent panel into a tall sign cabinet laid on trestles in a workshop, finished panels against the wall",
+    "nyc-pylon-signs-structure-01": "Steel base plate with four anchor bolts set in a fresh concrete footing at the edge of a parking lot, a level beside it",
+    "nyc-monument-signs-hero-01": "Low stone-clad monument sign with a bronze-toned panel at an office campus entrance drive, ornamental grasses around its base",
+    "nyc-monument-signs-entrances-01": "School entrance drive with a low masonry sign base as a crossing guard and two parents walk toward the doors",
+    "nyc-monument-signs-places-01": "Softly lit monument sign on a pale stone base beside a hospital approach road as a nurse and a visitor with a bouquet walk past",
+    "nyc-monument-signs-specs-01": "Worker in a hard hat measuring a pale limestone slab against a cut line in a stone yard, a forklift behind",
+    "nyc-floor-graphics-hero-01": "Office lobby with a large circular graphite and cream floor graphic on pale stone as a visitor walks toward the oak reception desk",
+    "nyc-floor-graphics-spaces-01": "Fitness studio entry with a sage and clay arrow graphic on a sealed concrete floor leading a person with a gym bag to the glass door",
+    "nyc-floor-graphics-safety-01": "Cleaner pushing a flat microfiber mop across a stone lobby floor beside a large oat and charcoal floor graphic",
+    "nyc-floor-graphics-installation-01": "Two installers in socks unrolling a long sheet of printed floor film across a tile corridor, a squeegee beside them"
+  },
+  "meta_overrides": {},
+  "hero_cta": "Get a Quote",
+  "mid_ctas": true,
+  "after_cards": {},
+  "drop_sections": {}
+}

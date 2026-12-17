@@ -1,0 +1,221 @@
+{
+  "route": "/nyc/building-signs/",
+  "source": "VGNYCLandingPages151612.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Building Identification and Address Signs in NYC",
+      "lead_html": "<p>Building identification and address signs for NYC offices and mixed-use buildings include entrance signs, address numbers, letters, and plaques.</p><p>Vision Graphics makes these signs in Salt Lake City and installs them through licensed partners.</p><p>One project lead manages your drawings and installation dates.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
+      "image": "nyc-building-signs-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Entrance to Address",
+          "text": "Door to street number",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        },
+        {
+          "title": "5 Boroughs",
+          "text": "Citywide service",
+          "icon": "map-pin"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "image-text",
+      "h2": "Building Signs for NYC Offices and Mixed-Use Buildings",
+      "html": "<p>A building identification sign tells visitors, deliveries, and tenants which building they have reached.</p><p>It carries a name, an address, or both, at the entrance or on the facade. People arrive with an address in hand, so the number and the name should be easy to find from the curb. Inside, <a href=\"/nyc/interior-signs/\">interior signs</a> continue the work.</p>",
+      "image": "nyc-building-signs-buildings-01",
+      "doc_section": 3
+    },
+    {
+      "type": "features-grid",
+      "h2": "Types of Building Signs",
+      "intro_html": "<p>Choose the type by what the sign has to do: name the building, show the number, or mark an entrance. Pick one place for the name and one for the number, and keep both visible from the door.</p>",
+      "items": [
+        {
+          "title": "Entrance Identification",
+          "html": "<p>The sign that names the building at the door. Wall-mounted or free-standing at the approach. For a campus entrance, see <a href=\"/nyc/monument-signs/\">monument signs</a>.</p>"
+        },
+        {
+          "title": "Address Numbers",
+          "html": "<p>The sign that helps deliveries and visitors find the door; metal or acrylic numerals sized for the viewing distance. Rules on size are in the section below.</p>"
+        },
+        {
+          "title": "Building Letters",
+          "html": "<p>The sign that carries the name on the facade. Cut letters on a wall or panel. See <a href=\"/nyc/dimensional-letter-signs/\">dimensional letter signs</a>.</p>"
+        },
+        {
+          "title": "Plaques",
+          "html": "<p>The sign for a name, a dedication, or a tenant list beside the door. A flat panel with a measured, quiet look.</p><p>Inside the building, see <a href=\"/nyc/lobby-signs/\">lobby signs</a>, <a href=\"/nyc/wayfinding-signs/\">wayfinding signs</a>, and <a href=\"/nyc/ada-signs/\">ADA signs</a>.</p>"
+        }
+      ],
+      "image": "nyc-building-signs-types-01",
+      "doc_section": 4
+    },
+    {
+      "type": "rich-text",
+      "h2": "Building Sign Materials Compared",
+      "html": "<p>Match the material to the weather, the wall, and the look.</p><table><thead><tr><th>Material</th><th>Suits</th><th>Outdoor performance</th><th>Upkeep</th><th>Cost level</th></tr></thead><tbody><tr><td>Metal (brass, bronze, stainless)</td><td>Entrances and facades</td><td>Good with the right finish</td><td>Periodic cleaning</td><td>$$$</td></tr><tr><td>Aluminum</td><td>Larger panels and letters</td><td>Good when coated</td><td>Light</td><td>$$</td></tr><tr><td>Acrylic</td><td>Plaques and sheltered entrances</td><td>Best away from direct sun</td><td>Wipe clean</td><td>$$</td></tr><tr><td>Stone or masonry</td><td>Permanent entrances</td><td>Long, by the stone</td><td>Light</td><td>$$$</td></tr><tr><td>Paint or vinyl</td><td>Simple numbers and quick updates</td><td>Shorter, by the surface</td><td>Refresh as needed</td><td>$</td></tr></tbody></table><p>Cost levels are relative, with no prices attached. Ask our team which materials we supply and which finish suits a wall that gets sun, rain, or road salt.</p>",
+      "doc_section": 5
+    },
+    {
+      "type": "cta-band",
+      "h2": "Send a Photo of the Building",
+      "html": "<p>Add a photo of the entrance or facade, and tell us the address and when the sign must be up.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "features-grid",
+      "h2": "NYC Address Number Rules",
+      "intro_html": "<p>City rules about street numbers may apply to your building. Confirm the details for your address before you order.</p>",
+      "items": [
+        {
+          "title": "Numbers May Be Required",
+          "html": "<p>Under the Administrative Code, an owner or person in charge of a building may have to display street numbers that are plainly legible from the sidewalk in front.</p>"
+        },
+        {
+          "title": "Fire Code Minimum",
+          "html": "<p>The Fire Code may require address numbers at least 4 inches high, with a stroke width of at least 1/2 inch. They should contrast with their background and be plainly discernible from the street.</p>"
+        },
+        {
+          "title": "A Proposed City Planning Rule",
+          "html": "<p>The Department of City Planning has proposed new street number rules. If adopted, they would replace borough president rules on January 1, 2027. The proposal lists a 5-inch minimum height, so check the status before you order.</p>"
+        },
+        {
+          "title": "Who Sets What",
+          "html": "<p>Borough President rules, the Fire Code, and other codes may apply together. See our <strong>sign rules guide</strong>. Final size is best confirmed with the city before you order, so send your address and our team will help you gather what to check.</p><p>Sources: <a href=\"https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-1194\">Administrative Code 3-505</a>, <a href=\"https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-142786\">Fire Code 505.1</a>, <a href=\"https://rules.cityofnewyork.us/?p=38046\">DCP proposed street number rule</a>.</p>"
+        }
+      ],
+      "doc_section": 6
+    },
+    {
+      "type": "features-grid",
+      "h2": "Permits and Installation",
+      "intro_html": "<p>A building sign may need a DOB permit, and the building owner may need to approve it.</p><p>Under DOB's business sign rules, you need a permit unless the sign is painted directly on the wall, is under six square feet total, and has no lighting. Ask <a href=\"#inquiry\">our team</a> who would file for your address.</p>",
+      "items": [
+        {
+          "title": "Mounting Surfaces",
+          "html": "<p>Stone, concrete, metal panel, and glass each need a different fixing. Tell us which surface you have, and we confirm the mounting method before production.</p>"
+        },
+        {
+          "title": "Install Windows",
+          "html": "<p>We schedule installs around your building's rules, including evenings, weekends, and freight elevator windows. After-hours work can add labor charges, and we confirm them in your quote.</p>"
+        },
+        {
+          "title": "Insurance",
+          "html": "<p>A certificate of insurance is available on request.</p>"
+        }
+      ],
+      "image": "nyc-building-signs-installation-01",
+      "doc_section": 7
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-building-signs-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-building-signs-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-building-signs-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-building-signs-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Building identification and address sign projects produced by Vision Graphics for clients outside New York. Browse <a href=\"/nyc/projects/\">more projects</a>.</p>",
+      "doc_section": 8
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "We sent a photo of the entrance, and the numbers were sized for the wall.",
+          "name": "Thaddeus Okonkwo-Reyes",
+          "role": "Facilities Director",
+          "company": "Reyes Court Offices"
+        },
+        {
+          "quote": "One project lead kept the drawings and the install date in one place.",
+          "name": "Lucinda Aberfeldt",
+          "role": "Operations Manager",
+          "company": "Aberfeldt Mixed-Use"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 9
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "What are building identification signs?",
+          "a_html": "<p>Building identification signs show a building's name, address or both at the entrance or on the facade. They help visitors, deliveries and tenants find the right door. Common types are entrance signs, address numbers, building letters and plaques. Ask our team which type suits your wall.</p>"
+        },
+        {
+          "q": "Are address numbers required on NYC buildings?",
+          "a_html": "<p>They may be. The Administrative Code may require owners to display street numbers that are plainly legible from the sidewalk, and the Fire Code may require address numbers on or near a building. Borough president rules may also apply, so confirm the details for your address.</p>"
+        },
+        {
+          "q": "How big should building address numbers be?",
+          "a_html": "<p>The Fire Code may require numbers at least 4 inches high with a stroke width of at least 1/2 inch. A proposed City Planning rule lists 5 inches, but it is not adopted. Larger numbers read from farther away, so send a photo and the viewing distance.</p>"
+        },
+        {
+          "q": "Do building signs need a permit in NYC?",
+          "a_html": "<p>Possibly. DOB generally requires a permit for a business sign, except for painted signs and small, unlit ones. Address numbers may follow other rules, and the owner may need to approve the sign. Ask our team who would file for your address.</p>"
+        },
+        {
+          "q": "What material lasts longest outdoors?",
+          "a_html": "<p>No single material wins everywhere. Metals and coated aluminum are common outdoors, and results depend on sun, salt, rain, the finish, and how the sign is mounted; acrylic suits sheltered entrances. Ask our team which materials we supply for your wall.</p>"
+        },
+        {
+          "q": "How much do building letters cost?",
+          "a_html": "<p>Cost depends on size, depth, material, lighting, mounting, and the number of characters. A few small numbers usually cost less than a full set of facade letters, and after-hours installs may add labor. Send a photo and the wall size, and our team will quote.</p><p>Not sure which rule applies? Check with <a href=\"#inquiry\">our team</a>.</p>"
+        }
+      ],
+      "doc_section": 10
+    },
+    {
+      "type": "inquiry",
+      "h2": "Send a Photo of the Building",
+      "intro_html": "<p>Add a photo of the entrance or facade, and tell us the address and when the sign must be up.</p>",
+      "doc_section": 11
+    }
+  ]
+}
