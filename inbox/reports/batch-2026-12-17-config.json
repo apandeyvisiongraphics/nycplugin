@@ -1,12 +1,36 @@
 {
   "link_additions": {},
   "slot_keys": {
-    "retail": { "3": "areas", "5": "seasonal", "6": "installation" },
-    "real-estate-signs": { "4": "leasing", "7": "changeover", "8": "owners" },
-    "building-signs": { "3": "buildings", "4": "types", "7": "installation" },
-    "pylon-signs": { "3": "sites", "5": "tenants", "7": "structure" },
-    "monument-signs": { "3": "entrances", "4": "places", "7": "specs" },
-    "floor-graphics": { "3": "spaces", "6": "safety", "7": "installation" }
+    "retail": {
+      "3": "areas",
+      "5": "seasonal",
+      "6": "installation"
+    },
+    "real-estate-signs": {
+      "4": "leasing",
+      "7": "changeover",
+      "8": "owners"
+    },
+    "building-signs": {
+      "3": "buildings",
+      "4": "types",
+      "7": "installation"
+    },
+    "pylon-signs": {
+      "3": "sites",
+      "5": "tenants",
+      "7": "structure"
+    },
+    "monument-signs": {
+      "3": "entrances",
+      "4": "places",
+      "7": "specs"
+    },
+    "floor-graphics": {
+      "3": "spaces",
+      "6": "safety",
+      "7": "installation"
+    }
   },
   "alts": {
     "nyc-retail-hero-01": "Neighborhood home-goods shop seen from the entrance, a shopper at a table display, an assistant restocking a shelf and a round floor decal leading to the register",
@@ -34,7 +58,11 @@
     "nyc-floor-graphics-safety-01": "Cleaner pushing a flat microfiber mop across a stone lobby floor beside a large oat and charcoal floor graphic",
     "nyc-floor-graphics-installation-01": "Two installers in socks unrolling a long sheet of printed floor film across a tile corridor, a squeegee beside them"
   },
-  "meta_overrides": {},
+  "meta_overrides": {
+    "monument-signs": {
+      "meta_description": "Custom monument signs for NYC campuses, schools, hospitals, houses of worship, and co-ops: stone, aluminum, and lit designs, with zoning limits explained."
+    }
+  },
   "hero_cta": "Get a Quote",
   "mid_ctas": true,
   "after_cards": {},

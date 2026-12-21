@@ -383,7 +383,7 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "draft_template": "landing",
     "draft_content": "content/pages/monument-signs.json",
     "draft_title": "Monument Signs NYC: Campus Entrance Signs | Vision Graphics",
-    "draft_description": "Custom monument signs for NYC campuses, schools, hospitals, houses of worship, and co-ops: stone, aluminu,m and lit designs, with zoning limits explained.",
+    "draft_description": "Custom monument signs for NYC campuses, schools, hospitals, houses of worship, and co-ops: stone, aluminum, and lit designs, with zoning limits explained.",
     "draft_image": "nyc-monument-signs-hero-01"
   },
   "/nyc/office-signs/": {

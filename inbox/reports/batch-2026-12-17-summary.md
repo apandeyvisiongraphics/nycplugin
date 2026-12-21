@@ -19,8 +19,8 @@ Existing library only (hero, trust-bar, rich-text, image-text, features-grid, ct
 
 ## Open questions
 
-1. **Monument Signs meta description typo** (in the doc): "stone, aluminu,m and lit designs". Kept as written. Approve "stone, aluminum, and lit designs" to fix it through `meta_overrides`.
-2. **"sign rules guide"** (Retail, Real Estate, Building, Pylon, Monument) and **"construction signs"** (Real Estate §8) are bold with no link, and there's no NYC page for either, so they stay bold. Give a URL if you want them linked.
+1. **Monument Signs meta description typo**: fixed on 2026-12-21 (user approved) through `meta_overrides`: "stone, aluminum, and lit designs" (154 characters).
+2. **"sign rules guide"** (Retail, Real Estate, Building, Pylon, Monument) and **"construction signs"** (Real Estate §8): checked on 2026-12-21. Neither page exists in the plugin or on www.visiondoesit.com (live sitemaps and likely URLs return 404), so both stay bold without a link. Link them once such pages are published.
 3. **External links that automated checks can't reach:** codelibrary.amlegal.com (Building Signs, 2 links) answers 403 to bots, and rules.cityofnewyork.us/?p=38046 (Building Signs) times out from here. Please open them in a browser once.
 4. **Projects (real photos):** 4 placeholder slots on each page, kept as in earlier batches. Tell me which to drop if there are no photos.
 
