@@ -1,0 +1,249 @@
+{
+  "route": "/nyc/real-estate-signs/",
+  "source": "VGNYCLandingPages151612.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Commercial Real Estate and Leasing Signs in NYC",
+      "lead_html": "<p>Leasing and for-rent signs for NYC buildings are mostly window graphics, building banners, broker panels, and lobby signs.</p><p>Vision Graphics makes these signs in Salt Lake City and installs them through licensed partners.</p><p>One project lead manages your lease dates and installation windows.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
+      "image": "nyc-real-estate-signs-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Leasing Signs",
+          "text": "Window, building, lobby",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        },
+        {
+          "title": "5 Boroughs",
+          "text": "Citywide service",
+          "icon": "map-pin"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "rich-text",
+      "h2": "Commercial Real Estate Signs in NYC",
+      "html": "<p>Most NYC leasing signs go on glass, on a facade, or in a lobby. A front-yard post sign is the exception.</p><p>That is because most space is rented inside buildings, on avenues and side streets where there is no yard. Brokers, landlords and developers use window graphics, building banners and panels, and they swap them as spaces lease.</p><p>A good set works in three places. The window tells people a space is open, the entrance names the building manager, and the lobby directs visitors to the viewing.</p><p>For the glass, see <a href=\"/nyc/window-graphics/\">window graphics</a>.</p>",
+      "doc_section": 3
+    },
+    {
+      "type": "features-grid",
+      "h2": "Signs for Leasing and Sales",
+      "intro_html": "<p>Each sign has one job. Pick the ones that match where people will see your space.</p>",
+      "items": [
+        {
+          "title": "Available Window Graphics",
+          "html": "<p>The sign people see from the sidewalk. A large graphic on the glass of a vacant space, easy to remove when it leases. See <a href=\"/nyc/window-graphics/\">window graphics</a>.</p>"
+        },
+        {
+          "title": "Leasing Banners",
+          "html": "<p>The sign that reaches a whole street. A banner on a building or a lower facade for larger spaces. See <a href=\"/nyc/banners/\">banners</a> and our <a href=\"/nyc/building-signs/\">building signs</a> page for permanent ones.</p>"
+        },
+        {
+          "title": "Broker Panels",
+          "html": "<p>The sign that carries a brokerage identity. A panel with room to change the space and contact details as listings move. Ask our team about formats.</p>"
+        },
+        {
+          "title": "Property Managed By Signs",
+          "html": "<p>The sign that tells people who to call. Place at an entrance, in a lobby, or on a ground-floor window. Ask our team about sizes and materials.</p>"
+        },
+        {
+          "title": "Lobby Open House Signs",
+          "html": "<p>The sign that points visitors upstairs. Free-standing or wall-mounted, used for viewings and tenant events. See <a href=\"/nyc/lobby-signs/\">lobby signs</a>.</p>"
+        },
+        {
+          "title": "Post and Rider Signs",
+          "html": "<p>The sign for houses and small buildings in the outer boroughs. A post holds the main sign, and a small rider panel below it adds details such as \"leased.\" Ask our team what we can supply.</p>"
+        }
+      ],
+      "image": "nyc-real-estate-signs-leasing-01",
+      "doc_section": 4
+    },
+    {
+      "type": "rich-text",
+      "h2": "Real Estate Sign Types Compared",
+      "html": "<p>Match the sign to where it will hang and how soon it will change.</p><table><thead><tr><th>Sign</th><th>Where it goes</th><th>How often it changes</th><th>Cost level</th></tr></thead><tbody><tr><td>Window graphics</td><td>Glass of a vacant space</td><td>Each new lease</td><td>$</td></tr><tr><td>Leasing banner</td><td>Building or lower facade</td><td>Each campaign</td><td>$$</td></tr><tr><td>Broker panel</td><td>Entrance, lobby or fence</td><td>As listings change</td><td>$$</td></tr><tr><td>Property managed by sign</td><td>Entrance or ground-floor window</td><td>Rarely</td><td>$</td></tr><tr><td>Lobby open house sign</td><td>Lobby or elevator bank</td><td>Each event</td><td>$</td></tr><tr><td>Post and rider</td><td>Front of a small building</td><td>Each listing</td><td>$$</td></tr></tbody></table><p>Cost levels are relative, with no prices attached. For lobby pieces, see <a href=\"/nyc/lobby-signs/\">lobby signs</a>.</p>",
+      "doc_section": 5
+    },
+    {
+      "type": "cta-band",
+      "h2": "Send a Photo of the Space",
+      "html": "<p>Add a photo of the window, facade, or lobby, and tell us the date the sign must be up.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "features-grid",
+      "h2": "NYC Rules for Real Estate Signs",
+      "intro_html": "<p>A few city rules touch leasing signs. Each may apply to your building, so confirm the details for your address.</p>",
+      "items": [
+        {
+          "title": "Zoning Sets the Limits",
+          "html": "<p>Each property sits in a zoning district, and the district may set a sign's size, height, and lighting. Check your lot's zoning before choosing a size. Special districts and historic districts may add their own rules.</p>"
+        },
+        {
+          "title": "Residential Districts",
+          "html": "<p>A for-sale or for-rent sign up to 12 square feet may be permitted in a residential district. Commercial districts follow different limits.</p>"
+        },
+        {
+          "title": "Permits",
+          "html": "<p>DOB may require a permit for a business sign. It lists two exceptions: a sign painted straight onto the building, and a sign under six square feet in total area with no lighting. See our <strong>sign rules guide</strong>.</p>"
+        },
+        {
+          "title": "Buildings and Landlords",
+          "html": "<p>A banner on a building may also need the owner's or the building's approval. Ask our team who would file for your address, and what an upper-floor install involves.</p>"
+        }
+      ],
+      "doc_section": 6
+    },
+    {
+      "type": "features-grid",
+      "h2": "Fast Changeovers When a Space Leases",
+      "intro_html": "<p>Prepare the next sign before the lease date, so the swap takes one visit. A vacant space earns nothing, so the replacement should be ready before the keys change hands. Ask the new tenant for artwork early, since their sign sets the timeline.</p>",
+      "items": [
+        {
+          "title": "Four Steps",
+          "html": "<ul><li>Confirm the lease date and the new tenant's sign.</li><li>Approve the proof for the replacement sign.</li><li>We produce it and ship it from Salt Lake City.</li><li>Swap in one visit, and remove the old graphic.</li></ul>"
+        },
+        {
+          "title": "Timing",
+          "html": "<p>Simple graphics usually take one to two weeks, and panels two to three weeks, from proof approval. Freight from Salt Lake City adds time. These are planning ranges, with no price attached.</p>"
+        },
+        {
+          "title": "Install Windows",
+          "html": "<p>We schedule installs around your building's rules, including evenings, weekends, and freight elevator windows. After-hours work can add labor charges, and we confirm them in your quote. We can provide a certificate of insurance upon request. Tell <a href=\"#inquiry\">our team</a> your lease date.</p>"
+        }
+      ],
+      "image": "nyc-real-estate-signs-changeover-01",
+      "doc_section": 7
+    },
+    {
+      "type": "features-grid",
+      "h2": "For Brokers, Landlords and Developers",
+      "intro_html": "<p>Each group needs the signs to change at a different pace.</p>",
+      "items": [
+        {
+          "title": "Brokers",
+          "html": "<p>Keep one brokerage look and change the property details. Panels with changeable details save a full reprint at each listing.</p>"
+        },
+        {
+          "title": "Landlords and Property Managers",
+          "html": "<p>Give a building one consistent set. Match the entrance, lobby and window signs, so tenants and visitors know where to go.</p>"
+        },
+        {
+          "title": "Developers",
+          "html": "<p>Plan signs for each phase, from coming soon to lease-up. Ask our team about construction-site pieces, and see <strong>construction signs</strong> when that page is live.</p>"
+        }
+      ],
+      "image": "nyc-real-estate-signs-owners-01",
+      "doc_section": 8
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-real-estate-signs-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-real-estate-signs-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-real-estate-signs-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-real-estate-signs-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Real estate and building graphics produced by Vision Graphics for clients outside New York. Browse <a href=\"/nyc/projects/\">more projects</a>.</p>",
+      "doc_section": 9
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "We sent the lease date first, and the new window graphic was ready.",
+          "name": "Odalys Merrow",
+          "role": "Leasing Director",
+          "company": "Merrow Commercial Partners"
+        },
+        {
+          "quote": "One matching set for the entrance and the lobby made the building easier to find.",
+          "name": "Anselm Rutherford-Kwan",
+          "role": "Property Manager",
+          "company": "Kwan Street Properties"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 10
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "Do I need a permit for a leasing sign in NYC?",
+          "a_html": "<p>DOB may require a permit for a business sign unless it is painted directly on the building or covers under six square feet total with no lighting. Zoning limits may apply too. Ask our team who would file for your address.</p>"
+        },
+        {
+          "q": "Can landlords hang leasing banners on NYC buildings?",
+          "a_html": "<p>Often yes, but it may depend on your zoning district, a DOB permit, and the building owner's approval. Ask our team who would file for your address and what the install involves. Send a photo of the facade and the date the banner must go up.</p>"
+        },
+        {
+          "q": "What size should a commercial for-lease sign be?",
+          "a_html": "<p>No single size fits each building. The zoning district and the building set the limit, and the 12-square-foot figure applies only to residential districts. Send a photo of the space and its frontage, and our team will suggest a size.</p>"
+        },
+        {
+          "q": "How fast can a sign be changed once a space leases?",
+          "a_html": "<p>Plan one to two weeks for a simple graphic and two to three weeks for a panel, counted from proof approval, plus freight from Salt Lake City. Preparing the replacement ahead lets the swap happen in one visit. For a tight date, ask our team.</p>"
+        },
+        {
+          "q": "What are sign riders?",
+          "a_html": "<p>A rider is a small panel that hangs below the main sign on a post. It adds details such as leased, new price, or open house. Ask our team which rider formats we can supply with a post or panel sign.</p>"
+        },
+        {
+          "q": "Who installs signs on upper floors?",
+          "a_html": "<p>Installation is through licensed partners. Upper floors may need more planning, including building approval, access, and a freight elevator window. Ask our team who would file for your address and what the install involves, and share your building's rules.</p><p>Have several spaces or a tight lease date? Check with <a href=\"#inquiry\">our team</a>.</p>"
+        }
+      ],
+      "doc_section": 11
+    },
+    {
+      "type": "inquiry",
+      "h2": "Send a Photo of the Space",
+      "intro_html": "<p>Add a photo of the window, facade, or lobby, and tell us the date the sign must be up.</p>",
+      "doc_section": 12
+    }
+  ]
+}

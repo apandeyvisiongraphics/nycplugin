@@ -1,0 +1,223 @@
+{
+  "route": "/nyc/floor-graphics/",
+  "source": "VGNYCLandingPages151612.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Custom Floor Graphics and Floor Decals in NYC",
+      "lead_html": "<p>Custom floor graphics are printed decals applied to the floor, and a logo floor in an office lobby is the most common use.</p><p>Vision Graphics makes these graphics in Salt Lake City and installs them through licensed partners.</p><p>One project lead manages your artwork and installation dates.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
+      "image": "nyc-floor-graphics-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Logo to Floor",
+          "text": "Artwork sized to the space",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        },
+        {
+          "title": "5 Boroughs",
+          "text": "Citywide service",
+          "icon": "map-pin"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "image-text",
+      "h2": "Custom Floor Graphics for NYC Lobbies, Stores and Events",
+      "html": "<p>A floor graphic is printed film with a protective top layer, applied to the floor to display a logo, promotion, or direction.</p><p>Logo floors suit lobbies and offices, where people look down while they wait. The same product works for store promos, arrows, and events. It is an interior product by default. Size the graphic to the room: a large logo needs space around it, and a small arrow needs a clear line of sight.</p>",
+      "image": "nyc-floor-graphics-spaces-01",
+      "doc_section": 3
+    },
+    {
+      "type": "features-grid",
+      "h2": "Types of Floor Graphics",
+      "intro_html": "<p>Pick the type that matches what the floor has to say.</p>",
+      "items": [
+        {
+          "title": "Logo Floors",
+          "html": "<p>The graphic that greets people in a lobby. A large brand shape or mark near reception. See <a href=\"/nyc/lobby-signs/\">lobby signs</a> for wall and desk pieces to match.</p>"
+        },
+        {
+          "title": "Retail Promos",
+          "html": "<p>The graphic that points to an offer. Shapes and messages that change with the campaign. See <a href=\"/nyc/retail/\">retail signage</a>.</p>"
+        },
+        {
+          "title": "Wayfinding Arrows",
+          "html": "<p>The graphic that points the way. Arrows, steps and spacing marks for corridors and queues. See <a href=\"/nyc/wayfinding-signs/\">wayfinding signs</a>.</p>"
+        },
+        {
+          "title": "Event Graphics",
+          "html": "<p>The graphic for a booth, a launch or a short-term event. Short-term pieces that come up when the event ends.</p><p>Mix types when it helps. A logo floor in the lobby can pair with arrows to the elevators.</p>"
+        }
+      ],
+      "doc_section": 4
+    },
+    {
+      "type": "rich-text",
+      "h2": "Floor Types and Finishes Compared",
+      "html": "<p>The floor decides how a graphic is applied, so check it first.</p><table><thead><tr><th>Floor</th><th>What to check</th><th>Usual approach</th></tr></thead><tbody><tr><td>Sealed tile, stone or vinyl</td><td>Clean, smooth, sealed surface</td><td>Standard film with a top layer</td></tr><tr><td>Sealed concrete</td><td>Dust, sealer and flatness</td><td>Test patch first</td></tr><tr><td>Carpet</td><td>Pile height and backing</td><td>Ask our team, since carpet needs a different film</td></tr><tr><td>Rough or porous concrete</td><td>Texture and moisture</td><td>Ask our team, since it may not suit</td></tr><tr><td>Outdoor or wet floors</td><td>Weather and drainage</td><td>Ask our team, since interior is the default</td></tr></tbody></table><p>Confirm the floor type before you choose a size. Tell us how the floor is cleaned too, since machines and harsh chemicals wear a graphic faster. For hours and entry lettering on glass, see <a href=\"/nyc/vinyl-signs/\">vinyl signs</a>.</p>",
+      "doc_section": 5
+    },
+    {
+      "type": "cta-band",
+      "h2": "Send a Photo of Your Floor",
+      "html": "<p>Add a photo of the floor and the space around it, and tell us the date the graphic must be down.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "features-grid",
+      "h2": "Safety and Slip Resistance",
+      "intro_html": "<p>A floor graphic isn't automatically slip-resistant. The top layer and the floor both matter.</p>",
+      "items": [
+        {
+          "title": "What the Ratings Mean",
+          "html": "<p>Slip ratings come from tests. One measures static friction, and the newer ANSI A326.3 test measures dynamic friction. Trade sources cite 0.42 as the minimum for the ANSI test.</p>"
+        },
+        {
+          "title": "Ask for the Data Sheet",
+          "html": "<p>The filmmaker holds the rating, not us. Ask for the data sheet of the film in your quote.</p>"
+        },
+        {
+          "title": "Wear and Wet Floors",
+          "html": "<p>A graphic that is wet, worn, or lifting is a slip risk. Plan cleaning and replacement before it reaches that point. Edges and corners wear first so rounded shapes may hold better than sharp corners.</p>"
+        }
+      ],
+      "image": "nyc-floor-graphics-safety-01",
+      "doc_section": 6
+    },
+    {
+      "type": "features-grid",
+      "h2": "Installation, Cure Time and Removal",
+      "intro_html": "<p>Install the floor graphic after cleaning and testing the floor.</p>",
+      "items": [
+        {
+          "title": "Four Steps",
+          "html": "<ul><li>Check the floor and the cleaning method.</li><li>Test a small patch.</li><li>We produce the graphic and ship it from Salt Lake City.</li><li>Apply it, then let it cure before heavy use. Ask our team how long the film we quote needs before wet cleaning.</li></ul>"
+        },
+        {
+          "title": "Timing",
+          "html": "<p>We schedule installs around your building's rules, including evenings, weekends, and freight elevator windows. After-hours work can add labor charges, and we confirm them in your quote. We can provide a certificate of insurance upon request.</p>"
+        },
+        {
+          "title": "Removal",
+          "html": "<p>Removal depends on the floor and the graphic's age. Plan it with the install, and tell <a href=\"#inquiry\">our team</a> what is on the floor now. For matching walls, see <a href=\"/nyc/wall-graphics/\">wall graphics</a>.</p>"
+        }
+      ],
+      "image": "nyc-floor-graphics-installation-01",
+      "doc_section": 7
+    },
+    {
+      "type": "rich-text",
+      "h2": "Floor Graphic Cost Factors",
+      "html": "<p>Cost follows the design and the floor, so no single price covers all jobs.</p><ul><li>Size and number of pieces</li><li>Film and top layer</li><li>Floor type and preparation</li><li>Shapes and cutting</li><li>Install timing</li><li>Removal of an old graphic</li></ul><p>A large logo floor in several pieces costs more than a few small arrows, and carpet or rough floors may require preparation.</p><p>Send a photo of your floor, and we'll quote the full set.</p>",
+      "doc_section": 8
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-floor-graphics-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-floor-graphics-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-floor-graphics-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-floor-graphics-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Vision Graphics produces floor and interior graphics for clients outside New York. Browse <a href=\"/nyc/projects/\">more projects</a>.</p>",
+      "doc_section": 9
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "Our lobby floor photo went in first, and the logo came back sized to the space.",
+          "name": "Eleanora Vasquez-Whitfield",
+          "role": "Office Manager",
+          "company": "Whitfield Tax Advisors"
+        },
+        {
+          "quote": "Asking about the data sheet first made the safety decision easy.",
+          "name": "Idris Calloway-Mbeki",
+          "role": "Studio Owner",
+          "company": "Mbeki Movement Studio"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 10
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "Are floor graphics slippery?",
+          "a_html": "<p>Not automatically. Slip resistance depends on the film, the top layer, and the floor, and the filmmaker provides the rating. Ask for the data sheet of the film in your quote. A graphic that is wet, worn, or lifting can be a slip risk, so plan cleaning and replacement.</p>"
+        },
+        {
+          "q": "How long do floor decals last?",
+          "a_html": "<p>Floor graphics are a short-term to medium-term product. Foot traffic, cleaning, the film, and the floor determine how long they last, and carpet usually shortens that lifespan. We give no fixed time. Ask our team about the film in your quote and how often to replace it.</p>"
+        },
+        {
+          "q": "Will they damage my floor?",
+          "a_html": "<p>It depends on the floor and the graphic's age. Sealed, smooth floors are the usual choice, and we suggest a test patch first. We do not promise damage-free removal. Tell our team the floor type and finish, and what is on it now.</p>"
+        },
+        {
+          "q": "Can they go on carpet or concrete?",
+          "a_html": "<p>Often, with care. Carpet needs a different film and may shorten the graphic's life. Sealed concrete usually requires a test patch first, and rough or porous concrete may not be suitable. Send a photo and the floor type, and our team will say what to expect.</p>"
+        },
+        {
+          "q": "Can they be used outdoors?",
+          "a_html": "<p>Floor graphics are an interior product by default. Outdoor, sidewalk, and wet floors need a different film, and city rules may apply to sidewalks. Ask our team before planning one outside, and send a photo of the surface and its weather exposure.</p>"
+        },
+        {
+          "q": "How are they removed?",
+          "a_html": "<p>Removal depends on the floor and how long the graphic has been down. We can plan it with the install, and old graphics usually come up with care. Tell our team what is on the floor now. We do not promise damage-free removal on all surfaces.</p><p>Not sure about your floor? Check with <a href=\"#inquiry\">our team</a>.</p>"
+        }
+      ],
+      "doc_section": 11
+    },
+    {
+      "type": "inquiry",
+      "h2": "Send a Photo of Your Floor",
+      "intro_html": "<p>Add a photo of the floor and the space around it, and tell us the date the graphic must be down.</p>",
+      "doc_section": 12
+    }
+  ]
+}

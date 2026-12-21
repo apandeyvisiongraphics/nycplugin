@@ -1,0 +1,59 @@
+{
+  "retail": [
+    "**Bold but not linked:** \"sign rules guide\" (section 7). There's no NYC page for it, so it stays bold.",
+    "**Table** in section 4: shown as a styled table.",
+    "**Replacement** of the current service-template page. The current version stays live until you approve. Preview it at `/nyc/retail/?vgnyc_preview=1`.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide (decided 2026-11-19).",
+    "**Testimonials, prices, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page."
+  ],
+  "real-estate-signs": [
+    "**Bold but not linked:** \"sign rules guide\" (section 6). There's no NYC page for it, so it stays bold.",
+    "**Bold but not linked:** \"construction signs\" (section 8). There's no NYC page for it, so it stays bold.",
+    "**Table** in section 5: shown as a styled table.",
+    "**Replacement** of the current service-template page. The current version stays live until you approve. Preview it at `/nyc/real-estate-signs/?vgnyc_preview=1`.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide (decided 2026-11-19).",
+    "**Testimonials, prices, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page."
+  ],
+  "building-signs": [
+    "**Bold but not linked:** \"sign rules guide\" (section 6). There's no NYC page for it, so it stays bold.",
+    "**Table** in section 5: shown as a styled table.",
+    "**External links** to codelibrary.amlegal.com (Administrative Code 3-505, Fire Code 505.1) return 403 to automated checks; the site blocks bots. They open normally in a browser.",
+    "**External link** \"DCP proposed street number rule\" (https://rules.cityofnewyork.us/?p=38046, section 6) is slow or times out (504) from here, while the site's home page answers. Please open it in a browser to confirm it still works; the link stays as written.",
+    "**Replacement** of the current service-template page. The current version stays live until you approve. Preview it at `/nyc/building-signs/?vgnyc_preview=1`.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide (decided 2026-11-19).",
+    "**Testimonials, prices, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page."
+  ],
+  "pylon-signs": [
+    "**Bold but not linked:** \"sign rules guide\" (section 6). There's no NYC page for it, so it stays bold.",
+    "**Tables** in sections 4 and 6: shown as styled tables.",
+    "**Replacement** of the current service-template page. The current version stays live until you approve. Preview it at `/nyc/pylon-signs/?vgnyc_preview=1`.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide (decided 2026-11-19).",
+    "**Testimonials, prices, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page."
+  ],
+  "monument-signs": [
+    "**Typo in the meta description** (as written in the doc): \"stone, aluminu,m and lit designs\". Kept as written; approve \"stone, aluminum, and lit designs\" and it goes in `meta_overrides` (155 chars).",
+    "**Bold but not linked:** \"sign rules guide\" (section 8). There's no NYC page for it, so it stays bold.",
+    "**Tables** in sections 5 and 7: shown as styled tables.",
+    "**Replacement** of the current service-template page. The current version stays live until you approve. Preview it at `/nyc/monument-signs/?vgnyc_preview=1`.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide (decided 2026-11-19).",
+    "**Testimonials, prices, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page."
+  ],
+  "floor-graphics": [
+    "**Table** in section 5: shown as a styled table.",
+    "**Replacement** of the current service-template page. The current version stays live until you approve. Preview it at `/nyc/floor-graphics/?vgnyc_preview=1`.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide (decided 2026-11-19).",
+    "**Testimonials, prices, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page."
+  ]
+}

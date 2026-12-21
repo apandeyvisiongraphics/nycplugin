@@ -1,38 +1,38 @@
-# Vision Graphics NYC Website v1.9.0: 6 landing pages
+# Vision Graphics NYC Website v1.10.0: 6 landing pages + image refresh
 
-**Date:** 14 December 2026
-**Branch:** content/batch-2026-12-11
+**Date:** 21 December 2026
+**Branch:** content/batch-2026-12-17
 **Built by:** apandeyvisiongraphics
 **Requires:** WordPress 6.4+, PHP 7.4+ (tested on WordPress 7.2)
 
-Six existing pages rebuilt in the landing design from `NYCLandingPages812.html`. Copy, testimonials and facts are exactly as written in the doc.
+Six existing pages rebuilt in the landing design from `VGNYCLandingPages151612.html`, plus improved images on the six pages released in v1.9.0. Copy, testimonials and facts are exactly as written in the doc.
 
 ## Pages
 | Page | Meta title |
 |---|---|
-| /nyc/door-signs/ | Custom Door Signs & Nameplates NYC \| Vision Graphics (52) |
-| /nyc/vinyl-signs/ | Vinyl Signs & Vinyl Lettering NYC \| Vision Graphics (51) |
-| /nyc/wall-graphics/ | Custom Wall Graphics & Murals NYC \| Vision Graphics (51) |
-| /nyc/dimensional-letter-signs/ | Dimensional Letters & 3D Signs NYC \| Vision Graphics (52) |
-| /nyc/mission-statement-signs/ | Mission Statement Signs & Values Walls \| Vision Graphics (56) |
-| /nyc/retractable-banners/ | Retractable Banners & Pull-Up Stands NYC \| Vision Graphics (58) |
+| /nyc/retail/ | Retail Signage NYC: In-Store and POP \| Vision Graphics (54) |
+| /nyc/real-estate-signs/ | Real Estate Signs NYC: Leasing and Broker \| Vision Graphics (59) |
+| /nyc/building-signs/ | Building Signs NYC: ID and Address Numbers \| Vision Graphics (60) |
+| /nyc/pylon-signs/ | Pylon Signs NYC: Multi-Tenant and Lit \| Vision Graphics (55) |
+| /nyc/monument-signs/ | Monument Signs NYC: Campus Entrance Signs \| Vision Graphics (59) |
+| /nyc/floor-graphics/ | Floor Graphics NYC: Logo Floors and Decals \| Vision Graphics (60) |
 
-Each page has one "Get a Quote" hero button, a mid-page quote band, an FAQ with `FAQPage` JSON-LD, and the MicroSiteForm_nyc form on the page and in the quote popup. The old content files are kept in `legacy/superseded-1.9.0/`.
+Each page has one "Get a Quote" hero button, a mid-page quote band, an FAQ with `FAQPage` JSON-LD, and the MicroSiteForm_nyc form on the page and in the quote popup. The old content files are kept in `legacy/superseded-1.10.0/`.
+
+Approved edit: Monument Signs meta description "aluminu,m" → "aluminum,". "sign rules guide" and "construction signs" stay bold without a link (no such page exists yet).
 
 ## Images
-- 48 new slots (24 AI images, 24 real project photos), 101 WebP files (5.1 MB).
-- The Vinyl Signs hero is a 960×640 stand-in until a 16:9 file (1600px or wider) arrives.
-
-## Design
-- A features grid with three images beside the intro shows one wide image over a pair (Dimensional Letter Signs, "Mounting and Depth").
+- New pages: 48 slots (24 AI images, 24 project photos), 102 WebP files (9.8 MB).
+- v1.9.0 pages (Door Signs, Vinyl Signs, Wall Graphics, Dimensional Letter Signs, Mission Statement Signs, Retractable Banners): the designer's improved exports, 102 files. Vinyl Signs hero is now 1600×900; new Wall Graphics hero.
 
 ## QA
-- 17/17 checks on all six pages (copy verbatim, links, form, meta, headings, JSON-LD, no overflow at 1440/1024/768/390, no broken images).
-- Other routes: 0 px visual difference from the baseline.
+- 17/17 checks on five pages; Building Signs 16/17 because codelibrary.amlegal.com and rules.cityofnewyork.us block automated link checks (open them once in a browser).
+- Vinyl Signs and Wall Graphics: 17/17.
+- All 82 routes: SEO, headers, assets and visual checks pass against the updated baseline.
 
 ## Deploy
 1. Merge the PR into `main`.
-2. Publish a GitHub Release tagged `v1.9.0` with the plugin zip.
+2. Push tag `v1.10.0`; the Release workflow builds `vg-nyc-website.zip` and attaches it to the GitHub Release.
 3. On visiondoesit.com: WP Admin → Plugins → "Update now" for Vision Graphics NYC Website.
 
 `images-inbox/`, `inbox/`, `scripts/`, `tests/` and `legacy/` are not deployed. The live site uses its own MicroSiteForm_nyc form.

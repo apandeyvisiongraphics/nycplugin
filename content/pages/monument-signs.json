@@ -1,0 +1,225 @@
+{
+  "route": "/nyc/monument-signs/",
+  "source": "VGNYCLandingPages151612.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Monument Signs in NYC",
+      "lead_html": "<p>A monument sign is a low, wide sign on a solid base at a property entrance, used by campuses, schools, hospitals, houses of worship, and co-ops.</p><p>Vision Graphics makes these signs in Salt Lake City and installs them through licensed partners.</p><p>One project lead manages your drawings and installation dates.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
+      "image": "nyc-monument-signs-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Entrance to Campus",
+          "text": "Identification at the approach",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        },
+        {
+          "title": "5 Boroughs",
+          "text": "Citywide service",
+          "icon": "map-pin"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "image-text",
+      "h2": "Monument Signs for NYC Campuses and Entrances",
+      "html": "<p>A monument sign gives a property a fixed point of identification near the ground, where drivers and visitors turn in.</p><p>Good placement matters as much as the sign. Set it where drivers can read it before the turn, and clear of planting that may grow over it.</p><p>It needs ground space, so it fits campuses, entrance drives, and outer-borough sites better than dense blocks. For a Manhattan facade, start with <a href=\"/nyc/building-signs/\">building signs</a>.</p>",
+      "image": "nyc-monument-signs-entrances-01",
+      "doc_section": 3
+    },
+    {
+      "type": "features-grid",
+      "h2": "Where Monument Signs Work in NYC",
+      "intro_html": "<p>Six kinds of properties use them most.</p>",
+      "items": [
+        {
+          "title": "Corporate Campuses and Office Parks",
+          "html": "<p>The sign that names the campus at the drive. One panel for the property, with room for tenants if needed.</p>"
+        },
+        {
+          "title": "Hospitals",
+          "html": "<p>The sign that guides drivers to the right entrance. Clear contrast and calm lighting suit a medical campus.</p>"
+        },
+        {
+          "title": "Schools",
+          "html": "<p>The sign that marks the grounds from the street. See <a href=\"/nyc/school-signs/\">school signs</a> for the building and classrooms.</p>"
+        },
+        {
+          "title": "Houses of Worship",
+          "html": "<p>The sign that welcomes visitors at the front lawn or steps. A low, dignified base that suits the building.</p>"
+        },
+        {
+          "title": "Co-ops and Condos",
+          "html": "<p>The sign that gives the address and name at the drive. Zoning may limit its size, so check your district first.</p>"
+        },
+        {
+          "title": "Shopping and Mixed-Use Sites",
+          "html": "<p>The sign that names the center at the road. Add tenant panels if the site has more than one business.</p>"
+        }
+      ],
+      "image": "nyc-monument-signs-places-01",
+      "doc_section": 4
+    },
+    {
+      "type": "rich-text",
+      "h2": "Monument Sign Materials Compared",
+      "html": "<p>Match the material to the site, the building, and the look.</p><table><thead><tr><th>Material</th><th>Suits</th><th>Outdoor performance</th><th>Upkeep</th><th>Cost level</th></tr></thead><tbody><tr><td>Stone or masonry</td><td>Campuses, schools and houses of worship</td><td>Long, due to the stone and the joints</td><td>Light</td><td>$$$</td></tr><tr><td>Aluminum</td><td>Offices and shopping sites</td><td>Good when coated</td><td>Light</td><td>$$</td></tr><tr><td>Lit (internal or halo)</td><td>Sites seen after dark</td><td>Good with sealed fixtures</td><td>Lamp and lens checks</td><td>$$$</td></tr></tbody></table><p>Cost levels are relative, with no prices attached. Ask our team which materials we supply. Ask about the finish for a sign facing rain, salt spray and sun.</p>",
+      "doc_section": 5
+    },
+    {
+      "type": "cta-band",
+      "h2": "Send a Photo of the Entrance",
+      "html": "<p>Add a photo of the entrance drive and tell us the address and when the sign must be up.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "rich-text",
+      "h2": "Multi-Tenant Monuments",
+      "html": "<p>A multi-tenant monument carries the property name and a few tenant panels, at a lower height than a pylon.</p><p>It suits plazas and office parks. Plan how a panel changes before the base is built. A tenant leaving should mean one panel changes, not a new base. For tall roadside signs, see <a href=\"/nyc/pylon-signs/\">pylon signs</a>. For a smaller sign on posts, see <a href=\"/nyc/post-and-panel-signs/\">post and panel signs</a>.</p>",
+      "doc_section": 6
+    },
+    {
+      "type": "image-text",
+      "h2": "Typical Monument Sign Specifications",
+      "html": "<p>Zoning caps the size of a monument sign, so settle the district first. Then these details complete the specification.</p><table><thead><tr><th>Item</th><th>What we need</th></tr></thead><tbody><tr><td>Face size</td><td>Width and height of the sign face</td></tr><tr><td>Base</td><td>Height, width, and material of the base</td></tr><tr><td>Material</td><td>Stone, aluminum, or another finish</td></tr><tr><td>Lighting</td><td>Lit, non-lit, or halo lighting</td></tr><tr><td>Mounting</td><td>Footing or existing base</td></tr><tr><td>Location</td><td>Setback from the street and distance from the entrance</td></tr><tr><td>Viewing distance</td><td>How far away drivers will read it</td></tr></tbody></table><p>For lettering on the face, see <a href=\"/nyc/dimensional-letter-signs/\">dimensional letter signs</a>.</p>",
+      "image": "nyc-monument-signs-specs-01",
+      "doc_section": 7
+    },
+    {
+      "type": "features-grid",
+      "h2": "Zoning and Permits for Monument Signs",
+      "intro_html": "<p>City rules about monument signs may apply to your property. Confirm the details for your address.</p>",
+      "items": [
+        {
+          "title": "District First",
+          "html": "<p>Sign limits depend on your zoning district. Residential, commercial, and manufacturing districts follow different rules, so look up your lot.</p>"
+        },
+        {
+          "title": "Residence Districts",
+          "html": "<p>A multiple dwelling or a permitted non-residential building, other than a hospital, may be allowed one identification sign up to 12 square feet. It may show only the use's name, the building's name or address, or the management's name. This may limit co-ops, condos, schools, and houses of worship.</p>"
+        },
+        {
+          "title": "Hospitals",
+          "html": "<p>Hospitals follow separate limits. Non-flashing lit signs may be allowed when DOB finds that they limit light on nearby homes.</p>"
+        },
+        {
+          "title": "Commercial Districts",
+          "html": "<p>Commercial districts set size and height by district. DOB's guide lists them. Foundations, wiring, and the structure behind the face are engineering work, and they come before fabrication.</p>"
+        },
+        {
+          "title": "Permits and Foundations",
+          "html": "<p>A monument sign may need a DOB permit, and the foundation is engineering work. Ask <a href=\"#inquiry\">our team</a> who would handle engineering and who would file for your address. See our <strong>sign rules guide</strong>.</p><p>Sources: <a href=\"https://zoningresolution.planning.nyc.gov/print/pdf/node/18156\">Zoning Resolution 22-20</a>, <a href=\"https://www.nyc.gov/site/buildings/property-or-business-owner/business-signs.page\">DOB business signs</a>.</p>"
+        }
+      ],
+      "doc_section": 8
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-monument-signs-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-monument-signs-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-monument-signs-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-monument-signs-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Monument and entrance sign projects produced by Vision Graphics for clients outside New York. Browse <a href=\"/nyc/projects/\">more projects</a>.</p>",
+      "doc_section": 9
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "We sent a photo of the drive and the district, and we settled the sign size first.",
+          "name": "Philippa Ndlovu-Hargrove",
+          "role": "Facilities Director",
+          "company": "Hargrove Medical Campus"
+        },
+        {
+          "quote": "The board reviewed the materials and layout before approving anything.",
+          "name": "Ottoline Brakspear",
+          "role": "Board President",
+          "company": "Brakspear Gardens Co-op"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 10
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "What is a monument sign?",
+          "a_html": "<p>A monument sign is a low, wide sign on a solid base at a property entrance. It identifies a campus, school, hospital, house of worship, co-op, or business park from the street. It needs ground space, so it fits entrance drives better than dense blocks. Ask our team what suits your site.</p>"
+        },
+        {
+          "q": "How much does a monument sign cost?",
+          "a_html": "<p>The price depends on size, material, lighting, the foundation and engineering, site access, and install timing. Stone or masonry usually costs more than a coated aluminum sign, and a lit face adds electrical work. Send a photo of the entrance, and our team will quote the full set.</p>"
+        },
+        {
+          "q": "Monument vs pylon sign?",
+          "a_html": "<p>A monument sign is low and wide on a solid base, while a pylon is tall on one or two poles. Monuments suit entrances and campuses, and pylons suit roadside visibility. Zoning may limit either one, so check your district before you choose.</p>"
+        },
+        {
+          "q": "What material is best for a monument sign?",
+          "a_html": "<p>No single material is best everywhere. Stone suits campuses and houses of worship, coated aluminum suits offices and shopping sites, and a lit face helps after dark. The site, the building and upkeep decide. Ask our team which materials we supply.</p>"
+        },
+        {
+          "q": "Do monument signs need a permit in NYC?",
+          "a_html": "<p>It may. DOB requires a permit for most business signs, except those painted onto a building or under six square feet and unlit, and zoning limits size by district. Foundations may need an engineer. Ask our team who would file for your address.</p>"
+        },
+        {
+          "q": "How long do they last?",
+          "a_html": "<p>It depends on the material, finish, weather exposure, and upkeep. Stone and masonry are known for long life, and coated aluminum and sealed lit faces hold up well with care. We give no fixed year figures. Ask our team about the finish for your site.</p><p>Not sure what your district allows? Check with <a href=\"#inquiry\">our team</a>.</p>"
+        }
+      ],
+      "doc_section": 11
+    },
+    {
+      "type": "inquiry",
+      "h2": "Send a Photo of the Entrance",
+      "intro_html": "<p>Add a photo of the entrance drive and tell us the address and when the sign must be up.</p>",
+      "doc_section": 12
+    }
+  ]
+}

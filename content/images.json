@@ -564,6 +564,119 @@
     "notes": "",
     "caption": ""
   },
+  "nyc-building-signs-buildings-01": {
+    "page": "/nyc/building-signs/",
+    "section": "buildings",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Corner mixed-use building with a metal name panel over the ground-floor entrance, seen across the street past pedestrians at a crosswalk",
+    "prompt": "Photorealistic photograph, 3:2, of a corner mixed-use building seen from the opposite sidewalk at midday, a ground-floor entrance beneath an abstract metal name panel, pedestrians waiting at a crosswalk in the foreground. Pale stone facade and bronze window frames, soft overcast daylight, wide lens at street level. Natural color on a pedestrian's rust coat. Subject central; No readable text, markings, or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-building-signs-hero-01": {
+    "page": "/nyc/building-signs/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Recessed entrance of a limestone office building with large metal numerals on the stone pier as two workers arrive with coffee",
+    "prompt": "Photorealistic wide photograph, 16:9, of the recessed entrance of a mid-rise limestone office building on a side street in morning light, with large abstract metal numerals mounted on the stone pier beside a pair of glass doors. Two office workers arrive carrying takeout coffee, a cyclist passing on the street behind. Warm cream and bronze tones, natural color on one worker's coral jacket. Calm space at upper left; No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-building-signs-installation-01": {
+    "page": "/nyc/building-signs/",
+    "section": "installation",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Fitter kneeling at a stone plinth setting a metal numeral against a template while a doorman watches with a coffee",
+    "prompt": "Photorealistic photograph, 3:2, of a fitter in a waxed-cotton apron kneeling at a stone plinth beside a building entrance early in the morning, setting a metal numeral against a template, a doorman watching with a coffee cup nearby. Low raking light, pale stone and bronze doors, a drop cloth spread across the pavement. Natural color on the doorman's olive scarf. Subject central; No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-building-signs-projects-01": {
+    "page": "/nyc/building-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use building sign, entrance, or address number projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use building sign, entrance, or address number projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-building-signs-projects-02": {
+    "page": "/nyc/building-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use building sign, entrance, or address number projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use building sign, entrance, or address number projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-building-signs-projects-03": {
+    "page": "/nyc/building-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use building sign, entrance, or address number projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use building sign, entrance, or address number projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-building-signs-projects-04": {
+    "page": "/nyc/building-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use building sign, entrance, or address number projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use building sign, entrance, or address number projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-building-signs-types-01": {
+    "page": "/nyc/building-signs/",
+    "section": "types",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Cast bronze plaque on a limestone wall beside paneled doors with ivy shadows in late-afternoon light",
+    "prompt": "Photorealistic photograph, 3:2, of a cast bronze plaque with abstract engraved lines fixed on a limestone wall beside a pair of paneled doors, ivy leaf shadows falling across the stone in warm late-afternoon light. Close side-angle view, shallow depth of field, cream and bronze tones, natural color on a small potted plant by the door. Subject central, no people; No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
   "nyc-channel-letter-signs-construction-01": {
     "page": "/nyc/channel-letter-signs/",
     "section": "construction",
@@ -1069,6 +1182,119 @@
     ],
     "alt": "Powder-coated aluminum channel letter with rain beading on the finish and stainless fixings",
     "prompt": "Photorealistic close-up photograph, 3:2, of a powder-coated aluminum channel letter on a facade after rain, with water beading on the finish and stainless fixings visible, a wet sidewalk reflecting the glow below. Soft overcast light, neutral palette with natural color on the fixings. No readable text or logos. Macro camera, shallow depth of field, subject in the central 60% with calm space at upper left. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-floor-graphics-hero-01": {
+    "page": "/nyc/floor-graphics/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Office lobby with a large circular graphite and cream floor graphic on pale stone as a visitor walks toward the oak reception desk",
+    "prompt": "Photorealistic wide photograph, 16:9, of an office lobby seen at a slight angle from above eye level, a large abstract circular graphic in warm graphite and cream laid across a pale stone floor, a visitor walking across it toward a curved oak reception desk. Soft late-morning light from tall windows, long gentle shadows, natural color on the visitor's teal scarf. Calm space at upper left; No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-floor-graphics-installation-01": {
+    "page": "/nyc/floor-graphics/",
+    "section": "installation",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Two installers in socks unrolling a long sheet of printed floor film across a tile corridor, a squeegee beside them",
+    "prompt": "Photorealistic photograph, 3:2, of two installers in socks unrolling a long sheet of printed film with soft abstract shapes across a light tile corridor floor, a squeegee and a roll of tape on the floor beside them. Early daylight from a far window, pale walls, oat and charcoal tones, natural color on one installer's coral socks. Seen from a slight height, subjects central; No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-floor-graphics-projects-01": {
+    "page": "/nyc/floor-graphics/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use floor graphic, logo floor, or wayfinding projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use floor graphic, logo floor, or wayfinding projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-floor-graphics-projects-02": {
+    "page": "/nyc/floor-graphics/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use floor graphic, logo floor, or wayfinding projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use floor graphic, logo floor, or wayfinding projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-floor-graphics-projects-03": {
+    "page": "/nyc/floor-graphics/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use floor graphic, logo floor, or wayfinding projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use floor graphic, logo floor, or wayfinding projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-floor-graphics-projects-04": {
+    "page": "/nyc/floor-graphics/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use floor graphic, logo floor, or wayfinding projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use floor graphic, logo floor, or wayfinding projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-floor-graphics-safety-01": {
+    "page": "/nyc/floor-graphics/",
+    "section": "safety",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Cleaner pushing a flat microfiber mop across a stone lobby floor beside a large oat and charcoal floor graphic",
+    "prompt": "Photorealistic photograph, 3:2, of a cleaner in a gray uniform pushing a flat microfiber mop over a pale stone lobby floor beside a large abstract shape in oat and charcoal, the damp sweep line catching the light. Soft side light from a tall window, quiet lobby with a bench, natural color on the cleaner's yellow gloves. Subject central; no readable text, signs, or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-floor-graphics-spaces-01": {
+    "page": "/nyc/floor-graphics/",
+    "section": "spaces",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Fitness studio entry with a sage and clay arrow graphic on a sealed concrete floor leading a person with a gym bag to the glass door",
+    "prompt": "Photorealistic photograph, 3:2, of a boutique fitness studio entry with a smooth sealed concrete floor carrying a bold abstract arrow shape in sage and clay, a person with a gym bag walking along it toward a glass door. Warm afternoon light through the front windows; a light wood bench; a natural-colored gym bag in mustard; slightly low angle, subjects central; no readable text, markings, or logos. Complete as generated.",
     "notes": "",
     "caption": ""
   },
@@ -2341,6 +2567,119 @@
     "notes": "Designer note: four image slots, real photos only, no AI images. Use mission or values wall projects. Remove the section if no project photos are available.",
     "caption": ""
   },
+  "nyc-monument-signs-entrances-01": {
+    "page": "/nyc/monument-signs/",
+    "section": "entrances",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "School entrance drive with a low masonry sign base as a crossing guard and two parents walk toward the doors",
+    "prompt": "Photorealistic photograph, 3:2, of a school entrance drive in late-morning overcast light, a low masonry sign base with an abstract panel beside the driveway, a crossing guard and two parents walking toward the doors in the distance. Wide lens, young trees, clean concrete paving, warm stone and cream tones, natural color on the crossing guard's orange sash. Subjects central; No readable text, markings, or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-monument-signs-hero-01": {
+    "page": "/nyc/monument-signs/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Low stone-clad monument sign with a bronze-toned panel at an office campus entrance drive, ornamental grasses around its base",
+    "prompt": "Photorealistic wide photograph, 16:9, of a low stone-clad monument sign with an abstract bronze-toned panel at the entrance drive of a quiet office campus, low landscaping and ornamental grasses around its base, a pedestrian waiting at the curb. Soft early morning light, wide lens at eye level, pale limestone and bronze tones, natural color on the pedestrian's coral scarf. Calm space at upper left; No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-monument-signs-places-01": {
+    "page": "/nyc/monument-signs/",
+    "section": "places",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Softly lit monument sign on a pale stone base beside a hospital approach road as a nurse and a visitor with a bouquet walk past",
+    "prompt": "Photorealistic photograph, 3:2, of a hospital approach road in warm afternoon light, a low softly lit sign with an abstract glowing panel on a pale stone base beside the entrance, a nurse in scrubs and a visitor with a bouquet walking past. Mature trees, clean sidewalk, creamy white and sage tones, natural color on the visitor's yellow bouquet. Subjects central; No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-monument-signs-projects-01": {
+    "page": "/nyc/monument-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use monument, campus, or entrance sign projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use monument, campus, or entrance sign projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-monument-signs-projects-02": {
+    "page": "/nyc/monument-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use monument, campus, or entrance sign projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use monument, campus, or entrance sign projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-monument-signs-projects-03": {
+    "page": "/nyc/monument-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use monument, campus, or entrance sign projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use monument, campus, or entrance sign projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-monument-signs-projects-04": {
+    "page": "/nyc/monument-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use monument, campus, or entrance sign projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use monument, campus, or entrance sign projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-monument-signs-specs-01": {
+    "page": "/nyc/monument-signs/",
+    "section": "specs",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Worker in a hard hat measuring a pale limestone slab against a cut line in a stone yard, a forklift behind",
+    "prompt": "Photorealistic photograph, 3:2, of a stone yard with pallets of pale limestone slabs, a worker in a hard hat and gloves measuring a slab with a tape against a marked cut line, a forklift parked behind. Soft, overcast daylight; gravel ground; cream, grey, and rust tones, with natural color on the worker's green vest. Subject central; No readable text, markings, or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
   "nyc-office-signs-hero-01": {
     "page": "/nyc/office-signs/",
     "section": "hero",
@@ -2581,6 +2920,232 @@
     "notes": "From the blog doc: images/image5.jpg",
     "caption": ""
   },
+  "nyc-pylon-signs-hero-01": {
+    "page": "/nyc/pylon-signs/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Tall two-pole pylon sign with cream, clay and sage tenant panels beside the entrance drive of a Queens shopping strip",
+    "prompt": "Photorealistic wide photograph, 16:9, of a tall two-pole pylon sign with abstract rectangular tenant panels in cream, clay, and sage beside the entrance drive of a low-rise stucco shopping strip in Queens, a few cars entering the lot. Soft overcast daylight, wide lens from the roadside, concrete curb and a young street tree. Natural color on one panel in ochre. Calm space at upper left; No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-pylon-signs-projects-01": {
+    "page": "/nyc/pylon-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use pylon, multi-tenant, or roadside sign projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use pylon, multi-tenant, or roadside sign projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-pylon-signs-projects-02": {
+    "page": "/nyc/pylon-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use pylon, multi-tenant, or roadside sign projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use pylon, multi-tenant, or roadside sign projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-pylon-signs-projects-03": {
+    "page": "/nyc/pylon-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use pylon, multi-tenant, or roadside sign projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use pylon, multi-tenant, or roadside sign projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-pylon-signs-projects-04": {
+    "page": "/nyc/pylon-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use pylon, multi-tenant, or roadside sign projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use pylon, multi-tenant, or roadside sign projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-pylon-signs-sites-01": {
+    "page": "/nyc/pylon-signs/",
+    "section": "sites",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Slim pylon sign beside a gas station canopy seen from the road as a car pulls in under the canopy",
+    "prompt": "Photorealistic photograph, 3:2, of a gas station canopy and a slim pylon sign seen from the road in the morning, a car pulling in under the canopy, abstract blank-faced panels on the pylon in warm cream tones. Soft low sun from the side, pale concrete forecourt, a few trees beyond, natural color on a small red cone near the pumps. Wide lens, subjects central; No readable text, brand marks, or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-pylon-signs-structure-01": {
+    "page": "/nyc/pylon-signs/",
+    "section": "structure",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Steel base plate with four anchor bolts set in a fresh concrete footing at the edge of a parking lot, a level beside it",
+    "prompt": "Photorealistic close photograph, 3:2, of a steel base plate with four anchor bolts set in a freshly poured concrete footing at the edge of a parking lot, a level and a tape measure resting beside it. Raking early light, gravel and dark soil around the footing, charcoal, stone and rust tones, natural color on a yellow level. Subject central, no people; No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-pylon-signs-tenants-01": {
+    "page": "/nyc/pylon-signs/",
+    "section": "tenants",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Fabricator fitting a translucent panel into a tall sign cabinet laid on trestles in a workshop, finished panels against the wall",
+    "prompt": "Photorealistic photograph, 3:2, of a fabricator in a workshop fitting a flat translucent panel into a tall sign cabinet laid horizontally on two trestles, abstract soft shapes on the panel, a row of finished panels leaning against the wall. Warm side light from a high window, concrete floor, aluminum and oat tones, natural color on the fabricator's mustard gloves. Subject central; No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-real-estate-signs-changeover-01": {
+    "page": "/nyc/real-estate-signs/",
+    "section": "changeover",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Suite entrance with half the front window graphic removed as a property manager and new tenant review a floor plan inside",
+    "prompt": "Photorealistic photograph, 3:2, of a ground-floor suite entrance where half of a large front window still carries an abstract cream-and-clay graphic, and the other half is clear glass, with a squeegee resting on the sill. A property manager and a new tenant stand inside by a bare wall, reviewing a floor plan. Soft late-morning light, honed stone threshold, natural color on the tenant's olive jacket. Subjects central; No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-real-estate-signs-hero-01": {
+    "page": "/nyc/real-estate-signs/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Leasing agent and prospective tenant walking through a vacant ground-floor space toward front glass carrying a clay and cream graphic panel",
+    "prompt": "Photorealistic wide photograph, 16:9, from inside a vacant ground-floor commercial space with pale concrete floors and plaster walls, a leasing agent and a prospective tenant walking toward the large front glass, which carries a soft abstract graphic panel in clay and cream. Warm midday light across the floor, tall ceilings, a tape measure in the tenant's hand. Natural color on the agent's teal scarf. Calm space at upper left; No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-real-estate-signs-leasing-01": {
+    "page": "/nyc/real-estate-signs/",
+    "section": "leasing",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Slim aluminum post sign with a small hanging panel beside the front steps of a two-story corner building on a tree-lined Queens street",
+    "prompt": "Photorealistic photograph, 3:2, of a slim aluminum post sign with a small abstract panel hanging below it on two short chains, set beside the front steps of a two-story corner building on a quiet tree-lined street in Queens. Soft overcast daylight, painted wood trim and pale siding, a low hedge in the foreground. Warm neutral tones with natural color on a terracotta flower pot. Subject central; No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-real-estate-signs-owners-01": {
+    "page": "/nyc/real-estate-signs/",
+    "section": "owners",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Developer and broker at a scale model of a tall building in a bright leasing gallery with large photographic wall panels behind",
+    "prompt": "Photorealistic photograph, 3:2, of a bright leasing gallery with a tabletop scale model of a tall building on a pale oak table, and two large abstract photographic wall panels behind it. A developer and a broker stand at the table, the broker pointing to a floor of the model. Soft daylight from a side window, pale stone floor, warm neutral tones with natural color on the developer's rust sweater. Subject central; No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-real-estate-signs-projects-01": {
+    "page": "/nyc/real-estate-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use leasing, window, or building sign projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use leasing, window, or building sign projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-real-estate-signs-projects-02": {
+    "page": "/nyc/real-estate-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use leasing, window, or building sign projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use leasing, window, or building sign projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-real-estate-signs-projects-03": {
+    "page": "/nyc/real-estate-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use leasing, window, or building sign projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use leasing, window, or building sign projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-real-estate-signs-projects-04": {
+    "page": "/nyc/real-estate-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use leasing, window, or building sign projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use leasing, window, or building sign projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
   "nyc-restaurants-areas-01": {
     "page": "/nyc/restaurants/",
     "section": "areas",
@@ -2706,6 +3271,119 @@
     "alt": "Restaurant sign installed in NYC, finished project",
     "prompt": "Four image slots, real photos only, no AI images. Choose any Restaurant Sign projects from other locations. Remove section if no project images are available.",
     "notes": "Four image slots, real photos only, no AI images. Choose any Restaurant Sign projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-retail-areas-01": {
+    "page": "/nyc/retail/",
+    "section": "areas",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Shop assistant sliding a small card into a clear acrylic stand beside the register while a customer waits with a wrapped item",
+    "prompt": "Photorealistic photograph, 3:2, of a checkout counter in a small shop, a shop assistant sliding a small abstract card into a clear acrylic stand beside the register while a customer waits holding a wrapped item. Soft late-morning window light, oak counter, paper bags and a plant in warm neutral tones, natural color on the customer's rust scarf; slight low side angle, shallow depth of field, subject central; No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-retail-hero-01": {
+    "page": "/nyc/retail/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Neighborhood home-goods shop seen from the entrance, a shopper at a table display, an assistant restocking a shelf and a round floor decal leading to the register",
+    "prompt": "Photorealistic wide photograph, 16:9, of a tidy neighborhood home-goods shop at midday, seen from the entrance toward the checkout. A shopper studies a table display beside a small abstract counter card while a shop assistant restocks a shelf with abstract shelf-edge strips, and a round abstract floor decal leads toward the register. Soft daylight from the front window, pale oak fixtures and plaster walls in oat, terracotta and sage, natural color on the shopper's mustard scarf. Calm space at upper left, subjects central; no readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-retail-installation-01": {
+    "page": "/nyc/retail/",
+    "section": "installation",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Installer kneeling to press a round floor decal into place near a shop checkout before opening as the owner watches with two coffees",
+    "prompt": "Photorealistic photograph, 3:2, of an installer in a linen work apron kneeling to press a round abstract floor decal into place near a shop checkout before opening, while the owner stands with two coffee cups and watches. Pale early light through the front glass, dim shop interior, light timber floor, plaster walls in cream and sage, natural color on the owner's saffron cardigan. Subjects central; No readable text or logos. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-retail-projects-01": {
+    "page": "/nyc/retail/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use retail, window, or in-store projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use retail, window, or in-store projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-retail-projects-02": {
+    "page": "/nyc/retail/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use retail, window, or in-store projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use retail, window, or in-store projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-retail-projects-03": {
+    "page": "/nyc/retail/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use retail, window, or in-store projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use retail, window, or in-store projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-retail-projects-04": {
+    "page": "/nyc/retail/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "",
+    "prompt": "Designer note: four image slots, real photos only, no AI images. Use retail, window, or in-store projects. Remove the section if no project photos are available.",
+    "notes": "Designer note: four image slots, real photos only, no AI images. Use retail, window, or in-store projects. Remove the section if no project photos are available.",
+    "caption": ""
+  },
+  "nyc-retail-seasonal-01": {
+    "page": "/nyc/retail/",
+    "section": "seasonal",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Shop owner and assistant carrying a long rolled printed graphic from the stockroom toward the bright shop floor",
+    "prompt": "Photorealistic photograph, 3:2, of a shop owner and an assistant carrying a long rolled printed graphic through a stockroom doorway toward the bright shop floor, shelves of cardboard boxes behind them. Warm morning light spills in from the shop side; concrete floor; oat and clay tones with natural color on the assistant's olive apron. Seen from behind at a slight angle, with the subjects centered; No readable text, markings, or logos. Complete as generated.",
+    "notes": "",
     "caption": ""
   },
   "nyc-retractable-banners-events-01": {
