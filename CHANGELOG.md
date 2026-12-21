@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.10.0 — 21 December 2026 (6 landing pages + image refresh)
+
+- **Replaced pages (landing design):** `/nyc/retail/`, `/nyc/real-estate-signs/`, `/nyc/building-signs/`, `/nyc/pylon-signs/`, `/nyc/monument-signs/`, `/nyc/floor-graphics/`. Copy, testimonials and facts verbatim from `VGNYCLandingPages151612.html`. One approved meta edit: Monument Signs description typo "aluminu,m" → "aluminum," (`meta_overrides`). Old content moved to `legacy/superseded-1.10.0/`.
+- **Images (new pages):** 48 slots, 102 WebP files (9.8 MB).
+- **Images (1.9.0 pages):** the designer's improved exports for door-signs, vinyl-signs, wall-graphics, dimensional-letter-signs, mission-statement-signs and retractable-banners (102 files). The Vinyl Signs hero is now 1600×900 (was a 960×640 stand-in); new Wall Graphics hero.
+- Other routes: 0 px visual difference. HTML differs from the baseline only by WordPress core `<head>` changes, as in 1.9.0.
+
 ## 1.9.0 — 14 December 2026 (6 landing pages)
 
 - **Replaced pages (landing design):** `/nyc/door-signs/`, `/nyc/vinyl-signs/`, `/nyc/wall-graphics/`, `/nyc/dimensional-letter-signs/`, `/nyc/mission-statement-signs/`, `/nyc/retractable-banners/`. Copy, testimonials and facts verbatim from `NYCLandingPages812.html`; titles and descriptions as written in the doc. Old content moved to `legacy/superseded-1.9.0/`.
