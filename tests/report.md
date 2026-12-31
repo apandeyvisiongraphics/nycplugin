@@ -1,15 +1,15 @@
 # Compare report
 
-Generated 2026-12-21T13:18:16.491Z against `tests/baseline` (http://pandeystore.local).
+Generated 2026-12-31T14:44:19.577Z against `tests/baseline` (http://pandeystore.local).
 
-**15/82 existing targets pass** (checks: a html, b seo, c headers, d visual @ 1440 & 390px with 0 px tolerance, e assets, f sitemap).
+**21/83 existing targets pass** (checks: a html, b seo, c headers, d visual @ 1440 & 390px with 0 px tolerance, e assets, f sitemap).
 
-Templates: landing 35, service 31, raw 11, blog 2, sitemap 1, - 2
+Templates: landing 41, service 26, raw 11, blog 2, sitemap 1, - 2
 
 | route | template | html | seo | headers | visual | assets | result |
 |---|---|---|---|---|---|---|---|
 | /nyc/about/ | landing | FAIL | ok | ok | ok | ok | FAIL |
-| /nyc/acrylic-signs/ | service | FAIL | ok | ok | ok | ok | FAIL |
+| /nyc/acrylic-signs/ | landing | ok | ok | ok | ok | ok | PASS |
 | /nyc/acrylic-sneeze-guards/ | service | FAIL | ok | ok | ok | ok | FAIL |
 | /nyc/ada-signs/ | landing | FAIL | ok | ok | ok | ok | FAIL |
 | /nyc/apparel/ | service | FAIL | ok | ok | ok | ok | FAIL |
@@ -18,8 +18,9 @@ Templates: landing 35, service 31, raw 11, blog 2, sitemap 1, - 2
 | /nyc/brooklyn/ | landing | FAIL | ok | ok | ok | ok | FAIL |
 | /nyc/building-signs/ | landing | ok | ok | ok | ok | ok | PASS |
 | /nyc/business-signs/ | service | FAIL | ok | ok | ok | ok | FAIL |
-| /nyc/cabinet-signs/ | service | FAIL | ok | ok | ok | ok | FAIL |
+| /nyc/cabinet-signs/ | landing | ok | ok | ok | ok | ok | PASS |
 | /nyc/channel-letter-signs/ | landing | FAIL | ok | ok | ok | ok | FAIL |
+| /nyc/construction-signs/ | landing | ok | ok | ok | ok | ok | PASS |
 | /nyc/contact/ | landing | FAIL | ok | ok | ok | ok | FAIL |
 | /nyc/corrugated-signage/ | service | FAIL | ok | ok | ok | ok | FAIL |
 | /nyc/custom-decals/ | service | FAIL | ok | ok | ok | ok | FAIL |
@@ -46,14 +47,14 @@ Templates: landing 35, service 31, raw 11, blog 2, sitemap 1, - 2
 | /nyc/lobby-signs/ | landing | FAIL | ok | ok | ok | ok | FAIL |
 | /nyc/magnetic-signs/ | service | FAIL | ok | ok | ok | ok | FAIL |
 | /nyc/manhattan/ | landing | FAIL | ok | ok | ok | ok | FAIL |
-| /nyc/metal-signs/ | service | FAIL | ok | ok | ok | ok | FAIL |
+| /nyc/metal-signs/ | landing | ok | ok | ok | ok | ok | PASS |
 | /nyc/mission-statement-signs/ | landing | ok | ok | ok | ok | ok | PASS |
 | /nyc/monument-signs/ | landing | ok | ok | ok | ok | ok | PASS |
 | /nyc/office-signs/ | landing | FAIL | ok | ok | ok | ok | FAIL |
 | /nyc/offices-properties/ | service | FAIL | ok | ok | ok | ok | FAIL |
 | /nyc/parking-signs/ | service | FAIL | ok | ok | ok | ok | FAIL |
 | /nyc/political-signs/ | service | FAIL | ok | ok | ok | ok | FAIL |
-| /nyc/post-and-panel-signs/ | service | FAIL | ok | ok | ok | ok | FAIL |
+| /nyc/post-and-panel-signs/ | landing | ok | ok | ok | ok | ok | PASS |
 | /nyc/products/ | service | FAIL | ok | ok | ok | ok | FAIL |
 | /nyc/projects/big-d-construction/ | raw | FAIL | ok | ok | ok | ok | FAIL |
 | /nyc/projects/cafe-rio/ | raw | FAIL | ok | ok | ok | ok | FAIL |
@@ -79,7 +80,7 @@ Templates: landing 35, service 31, raw 11, blog 2, sitemap 1, - 2
 | /nyc/truck-wraps/ | service | FAIL | ok | ok | ok | ok | FAIL |
 | /nyc/van-wraps/ | service | FAIL | ok | ok | ok | ok | FAIL |
 | /nyc/vehicle-graphics/ | service | FAIL | ok | ok | ok | ok | FAIL |
-| /nyc/vehicle-wraps/ | service | FAIL | ok | ok | ok | ok | FAIL |
+| /nyc/vehicle-wraps/ | landing | ok | ok | ok | ok | ok | PASS |
 | /nyc/vinyl-signs/ | landing | ok | ok | ok | ok | ok | PASS |
 | /nyc/wall-decals/ | service | FAIL | ok | ok | ok | ok | FAIL |
 | /nyc/wall-graphics/ | landing | ok | ok | ok | ok | ok | PASS |
@@ -102,20 +103,6 @@ One root-cause fix was needed during extraction: `wp_kses_post` drops `srcset`/`
 ## Failures
 
 ### /nyc/about/
-
-```
-[html] first difference at html:nth-of-type(1) > head:nth-of-type(1) > style#wp-block-library-inline-css:nth-of-type(3)
-  old:
-    <style id="wp-block-library-inline-css">
-    TEXT " :root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-c
-    </style>
-  new:
-    <style id="wp-block-library-inline-css">
-    TEXT " :root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-c
-    </style>
-```
-
-### /nyc/acrylic-signs/
 
 ```
 [html] first difference at html:nth-of-type(1) > head:nth-of-type(1) > style#wp-block-library-inline-css:nth-of-type(3)
@@ -214,20 +201,6 @@ One root-cause fix was needed during extraction: `wp_kses_post` drops `srcset`/`
 ```
 
 ### /nyc/business-signs/
-
-```
-[html] first difference at html:nth-of-type(1) > head:nth-of-type(1) > style#wp-block-library-inline-css:nth-of-type(3)
-  old:
-    <style id="wp-block-library-inline-css">
-    TEXT " :root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-c
-    </style>
-  new:
-    <style id="wp-block-library-inline-css">
-    TEXT " :root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-c
-    </style>
-```
-
-### /nyc/cabinet-signs/
 
 ```
 [html] first difference at html:nth-of-type(1) > head:nth-of-type(1) > style#wp-block-library-inline-css:nth-of-type(3)
@@ -577,20 +550,6 @@ One root-cause fix was needed during extraction: `wp_kses_post` drops `srcset`/`
     </style>
 ```
 
-### /nyc/metal-signs/
-
-```
-[html] first difference at html:nth-of-type(1) > head:nth-of-type(1) > style#wp-block-library-inline-css:nth-of-type(3)
-  old:
-    <style id="wp-block-library-inline-css">
-    TEXT " :root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-c
-    </style>
-  new:
-    <style id="wp-block-library-inline-css">
-    TEXT " :root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-c
-    </style>
-```
-
 ### /nyc/office-signs/
 
 ```
@@ -634,20 +593,6 @@ One root-cause fix was needed during extraction: `wp_kses_post` drops `srcset`/`
 ```
 
 ### /nyc/political-signs/
-
-```
-[html] first difference at html:nth-of-type(1) > head:nth-of-type(1) > style#wp-block-library-inline-css:nth-of-type(3)
-  old:
-    <style id="wp-block-library-inline-css">
-    TEXT " :root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-c
-    </style>
-  new:
-    <style id="wp-block-library-inline-css">
-    TEXT " :root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-c
-    </style>
-```
-
-### /nyc/post-and-panel-signs/
 
 ```
 [html] first difference at html:nth-of-type(1) > head:nth-of-type(1) > style#wp-block-library-inline-css:nth-of-type(3)
@@ -942,20 +887,6 @@ One root-cause fix was needed during extraction: `wp_kses_post` drops `srcset`/`
 ```
 
 ### /nyc/vehicle-graphics/
-
-```
-[html] first difference at html:nth-of-type(1) > head:nth-of-type(1) > style#wp-block-library-inline-css:nth-of-type(3)
-  old:
-    <style id="wp-block-library-inline-css">
-    TEXT " :root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-c
-    </style>
-  new:
-    <style id="wp-block-library-inline-css">
-    TEXT " :root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-c
-    </style>
-```
-
-### /nyc/vehicle-wraps/
 
 ```
 [html] first difference at html:nth-of-type(1) > head:nth-of-type(1) > style#wp-block-library-inline-css:nth-of-type(3)

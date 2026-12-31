@@ -3,7 +3,7 @@ Contributors: visiongraphics
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.10.0
+Stable tag: 1.11.0
 License: Proprietary
 
 Customer-facing New York signs and graphics website at /nyc/, using your existing Contact Form 7 inquiry form.
@@ -15,6 +15,10 @@ Renders the Vision Graphics New York site under /nyc/: home, about, contact, pro
 Updates are delivered from GitHub Releases and appear as "Update now" on the Plugins screen.
 
 == Changelog ==
+
+= 1.11.0 — 31 December 2026 =
+* New page: /nyc/construction-signs/.
+* Five pages rebuilt in the landing design: /nyc/vehicle-wraps/, /nyc/post-and-panel-signs/, /nyc/cabinet-signs/, /nyc/acrylic-signs/, /nyc/metal-signs/ (new copy, 50 new images across the six pages, quote popup form).
 
 = 1.10.0 — 21 December 2026 =
 * Six pages rebuilt in the landing design: /nyc/retail/, /nyc/real-estate-signs/, /nyc/building-signs/, /nyc/pylon-signs/, /nyc/monument-signs/, /nyc/floor-graphics/ (new copy, 48 new images, quote popup form).

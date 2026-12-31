@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.11.0 — 31 December 2026 (6 landing pages)
+
+- **New page:** `/nyc/construction-signs/`.
+- **Replaced pages (landing design):** `/nyc/vehicle-wraps/`, `/nyc/post-and-panel-signs/`, `/nyc/cabinet-signs/`, `/nyc/acrylic-signs/`, `/nyc/metal-signs/`. Copy, testimonials and facts verbatim from `VGNYCLandingPages222312.html`. Old content moved to `legacy/superseded-1.11.0/`.
+- **Post and panel signs:** the Projects section is left out (no project photos), via `drop_sections`. The tenant panels and directional images show the same picture.
+- **Images:** 50 slots, 106 WebP files (8.0 MB).
+- **Tooling:** a comparison table followed by short H3 notes is a full-width table with the notes beside the image; writer instructions ("Real photos only…", "Designer note:") never reach the page; a link inside a bold phrase covers the whole phrase, never a writer label; the QA writer-label check read empty text and always passed, fixed.
+- Other routes: 0 px visual difference. HTML differs from the baseline only by WordPress core `<head>` changes, as in 1.10.0.
+
 ## 1.10.0 — 21 December 2026 (6 landing pages + image refresh)
 
 - **Replaced pages (landing design):** `/nyc/retail/`, `/nyc/real-estate-signs/`, `/nyc/building-signs/`, `/nyc/pylon-signs/`, `/nyc/monument-signs/`, `/nyc/floor-graphics/`. Copy, testimonials and facts verbatim from `VGNYCLandingPages151612.html`. One approved meta edit: Monument Signs description typo "aluminu,m" → "aluminum," (`meta_overrides`). Old content moved to `legacy/superseded-1.10.0/`.
