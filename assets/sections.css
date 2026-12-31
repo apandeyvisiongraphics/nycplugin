@@ -95,6 +95,7 @@
 .vg-rich__cta{margin-top:26px}
 .vg-split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
 .vg-split--left .vg-media{order:-1}
+.vg-prose table+h3,.vg-split.vg-continues .vg-prose p+h3{margin-top:30px}
 
 /* Process steps */
 .vg-steps--media{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}

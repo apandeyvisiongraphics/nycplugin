@@ -45,7 +45,7 @@ function expectedCopy(doc) {
     for (const b of blocks) {
       // Numbered H3 steps ("1. Send Photos") show the number in the step circle, so it is not in the text.
       const t = b.tag === 'li' ? norm(b.text).replace(/^\[\s?\]\s*/, '') : /^h[34]$/.test(b.tag) ? norm(b.text).replace(/^\d+\.\s+/, '') : norm(b.text);
-      if (/^\(.*\)\.?$/.test(t) || /^image\b/i.test(t) || /image slots|project slots/i.test(t)) continue;
+      if (/^\(.*\)\.?$/.test(t) || /^image\b/i.test(t) || /image slots|project slots|^real photos only\b|^designer note\s*:/i.test(t)) continue;
       const lab = t.match(/^([A-Za-z][A-Za-z0-9 ]{0,40}):\s*(.*)$/);
       if (lab && /^(lead form fields)$/i.test(lab[1])) { inForm = true; continue; }
       if (inForm && (b.tag === 'li' || /^cta button/i.test(t))) continue;
@@ -107,7 +107,9 @@ for (const slug of slugs) {
   const missing = expected.filter((t) => (typeof t === 'object' ? !t.any.some((x) => pageText.includes(x)) : !pageText.includes(norm(t)))).map((t) => (typeof t === 'object' ? t.any.join(' / ') : t));
   check('Copy matches the doc', missing.length === 0, missing.length ? `${expected.length - missing.length}/${expected.length} doc text blocks found verbatim` : `${expected.length}/${expected.length} doc text blocks found verbatim`);
   missing.forEach((m) => r.issues.push(`Copy not found verbatim: “${m.slice(0, 160)}”`));
-  const labels = pageText.match(/\b(?:CTA buttons?|Eyebrow|H1|Intro|Header|Lead form fields|AI Image):/g);
+  // Image placeholders show the writer's prompt to admins on purpose, so they are not checked for labels.
+  const copyText = textOf(parse5.parseFragment(html.slice(html.indexOf('<main'), html.indexOf('</main>')).replace(/<(\w+)[^>]*class="[^"]*vgnyc-img-placeholder[^>]*>.*?<\/\1>/gs, '')));
+  const labels = copyText.match(/\b(?:CTA buttons?|Eyebrow|H1|Intro|Header|Lead form fields|AI Image|Designer note):|Real photos only/g);
   check('No writer labels left on the page', !labels, labels ? labels.join(', ') : '');
 
   // Links

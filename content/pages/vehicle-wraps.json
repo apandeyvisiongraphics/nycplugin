@@ -1,0 +1,255 @@
+{
+  "route": "/nyc/vehicle-wraps/",
+  "source": "VGNYCLandingPages222312.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Commercial Vehicle Wraps in New York City",
+      "lead_html": "<p>Commercial vehicle wraps carry your brand and your lettering on fleets, vans, trucks, and trailers, from a simple lettering set to a full wrap.</p><p>Vision Graphics makes vehicle wraps in Salt Lake City and installs them in NYC through licensed partners. One project lead manages the vehicle list, proofs, and schedule.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
+      "image": "nyc-vehicle-wraps-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Four Coverage Levels",
+          "text": "Lettering to full wrap",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        },
+        {
+          "title": "5 Boroughs",
+          "text": "Citywide service",
+          "icon": "map-pin"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "features-grid",
+      "h2": "Wraps for the Vehicles in Your Business",
+      "intro_html": "<p>Each vehicle type has its own page. Start with the one that matches what you run, or read on if you need vehicle wraps in NYC for a mix of vehicles.</p>",
+      "items": [
+        {
+          "title": "Fleet Wraps",
+          "html": "<p>Matching graphics across several vehicles help a fleet read as one company on the street. Send a vehicle list, and our team plans the set around each model. See <a href=\"/nyc/fleet-wraps/\">fleet wraps in NYC</a>.</p>"
+        },
+        {
+          "title": "Van Wraps",
+          "html": "<p>A van offers wide flat sides and a rear door that drivers read while stopped behind it. Ask which coverage suits the roofline and the door seams. See <a href=\"/nyc/van-wraps/\">van wraps in NYC</a>.</p>"
+        },
+        {
+          "title": "Truck Wraps",
+          "html": "<p>Box trucks and pickups carry long side panels and a rear door. Lettering, a partial wrap or a full wrap can all work on one body. See <a href=\"/nyc/truck-wraps/\">truck wraps in NYC</a>.</p>"
+        },
+        {
+          "title": "Trailer Wraps",
+          "html": "<p>A trailer gives a large flat surface that stays in view on the road. Panel ribs and rivets shape how the graphic is laid out. See <a href=\"/nyc/trailer-wraps/\">trailer wraps in NYC</a>.</p>"
+        }
+      ],
+      "image": "nyc-vehicle-wraps-vehicles-01",
+      "doc_section": 3
+    },
+    {
+      "type": "rich-text",
+      "h2": "Wrap Coverage Options",
+      "html": "<p>Coverage level sets how much of the vehicle the graphics reach, and it applies to any vehicle type. Choose the level first, and the vehicle pages cover the details.</p><table><thead><tr><th>Coverage level</th><th>What it covers</th><th>When it fits</th><th>Relative cost</th></tr></thead><tbody><tr><td>Lettering</td><td>Business name and contact details in cut vinyl letters</td><td>A clear, simple identity on one vehicle or a fleet</td><td>$</td></tr><tr><td>Spot graphics</td><td>A logo or shape, often as vehicle decals, on the doors, hood or rear</td><td>Brand recognition without covering the paint</td><td>$</td></tr><tr><td>Partial wrap</td><td>Printed panels on the sides and rear while some paint shows</td><td>A visible result with a mid-size scope</td><td>$$</td></tr><tr><td>Full wrap</td><td>Printed film over most or all painted surfaces</td><td>A vehicle that works as a full mobile display</td><td>$$$</td></tr></tbody></table><p>Cost levels are editorial judgment, not price. Our team quotes each vehicle after reviewing photos.</p>",
+      "doc_section": 4
+    },
+    {
+      "type": "image-text",
+      "continues": true,
+      "html": "<h3>Rear and Side Windows</h3><p>Glass can take <a href=\"/nyc/window-graphics/\">perforated window film</a>, which shows a graphic outside and lets the driver see out. Ask our team which windows suit it on your vehicle.</p>",
+      "image": "nyc-vehicle-wraps-coverage-01",
+      "doc_section": 4
+    },
+    {
+      "type": "cta-band",
+      "h2": "Ready to Plan Your Vehicle Wraps?",
+      "html": "<p>Send photos of your vehicles and any lettering details. Our team answers with questions first, then a proof and a quote.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "features-grid",
+      "h2": "NYC Vehicle Lettering Rules for Business Vehicles",
+      "intro_html": "<p>Lettering rules for business vehicles come from the city and, for interstate carriers, from federal law. This section states what the rules say, and the last block explains who confirms what applies.</p>",
+      "items": [
+        {
+          "title": "The Owner's Name",
+          "html": "<p>City law may require a commercial vehicle on NYC streets to carry the owner's name on each side, following the federal marking rule. Since Local Law 80 of 2021, the Administrative Code wording no longer lists a street address or a minimum letter height.</p>"
+        },
+        {
+          "title": "How DOT's Wording Differs",
+          "html": "<p>DOT's traffic rules have used older wording that also listed an address, letters at least 3 inches high, and a contrasting color about halfway up the door. These rules help determine whether a vehicle counts as commercial for parking, standing, and stopping. DOT lists an update to them that took effect December 6, 2026, and some public pages may still show the older wording, so check the current text before you order lettering.</p>"
+        },
+        {
+          "title": "The Federal Marking Rule",
+          "html": "<p>Interstate carriers also follow 49 CFR 390.21, which requires the carrier's name and USDOT number on both sides in contrasting lettering readable from 50 feet. The federal rule may allow a removable device if it meets the same legibility requirements.</p>"
+        },
+        {
+          "title": "Advertising-Only Vehicles",
+          "html": "<p>The city's 311 guidance says advertising on a vehicle used only to carry advertising may be prohibited, while advertising tied to the vehicle's normal business use is allowed. If a vehicle exists mainly to carry an ad, ask counsel before you order.</p>"
+        },
+        {
+          "title": "Who Confirms What Applies",
+          "html": "<p>Rules change, and vehicle types differ. Your fleet manager or counsel confirms what applies to each vehicle, and our team lays out the lettering to the wording you send. Send your details through <a href=\"#inquiry\">our team</a>.</p>"
+        }
+      ],
+      "image": "nyc-vehicle-wraps-lettering-01",
+      "doc_section": 5
+    },
+    {
+      "type": "features-grid",
+      "h2": "What Affects the Cost of a Vehicle Wrap",
+      "intro_html": "<p>Cost depends on the vehicle and the project, so we quote each one after our team reviews photos. These are the main drivers, and no price is implied.</p>",
+      "items": [
+        {
+          "title": "Vehicle Size and Type",
+          "html": "<p>A larger body needs more film and more installation time. Panel shape, roof height, and rear doors add to the scope.</p>"
+        },
+        {
+          "title": "Coverage Level",
+          "html": "<p>Lettering uses the least material and a full wrap uses the most; the table above shows where each level sits.</p>"
+        },
+        {
+          "title": "Surface Shape",
+          "html": "<p>Ribs, rivets, curves, and roll-up doors take more care to wrap. Send photos of all sides so our team can plan around them.</p>"
+        },
+        {
+          "title": "Film Choice",
+          "html": "<p>The film affects the look and how long the graphics hold up. Ask our team which films we use for your vehicle.</p>"
+        },
+        {
+          "title": "Artwork",
+          "html": "<p>Finished vector artwork saves time. Ask our team if we can help prepare artwork, and send what you have.</p>"
+        },
+        {
+          "title": "Old Graphics",
+          "html": "<p>Existing wraps or lettering may need removal first. Our team confirms what removal includes for your vehicle.</p>"
+        },
+        {
+          "title": "Quantity",
+          "html": "<p>A larger set of matching vehicles changes the plan and the schedule. Send the vehicle list, and our team asks questions before quoting.</p>"
+        }
+      ],
+      "doc_section": 6
+    },
+    {
+      "type": "process-steps",
+      "h2": "How a Vehicle Wrap Project Runs",
+      "intro_html": "<p>A wrap project follows four steps, and one project lead follows it from the first photos to the finished vehicle. See also <a href=\"/nyc/large-format-printing-services/\">large format printing in NYC</a>.</p>",
+      "steps": [
+        "<h3>Send Vehicle Details</h3><p>Send the make, model, and year of each vehicle, plus photos of all sides, the roof, and the rear. Our team asks about anything that looks unusual.</p>",
+        "<h3>Artwork and Proof</h3><p>You approve a proof that shows the vehicle graphics on your vehicle before anything is printed. Names, phone numbers, and lettering wording are easiest to fix here.</p>",
+        "<h3>Printing</h3><p>Wraps are printed in Salt Lake City, and a few specialty items may come from other Vision Graphics locations or trusted partners. The approved proof sets the layout, so nothing changes during production.</p>",
+        "<h3>Installation</h3><p>Installation partners apply the wrap on a date set with you. Ask our team where your vehicles will be wrapped and how long each one stays out of service.</p>"
+      ],
+      "after_html": "<h3>Old Graphics and Vehicle Access</h3><p>Tell us about existing graphics, damaged paint, and where vehicles can be dropped off or serviced. Share these early, so the schedule allows for them.</p><h3>Timing</h3><p>Timing depends on the vehicle, the coverage level, and your schedule. Send your date, and our team will work backward from it when planning the proof and installation.</p>",
+      "image": "nyc-vehicle-wraps-process-01",
+      "doc_section": 7
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-vehicle-wraps-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-vehicle-wraps-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-vehicle-wraps-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-vehicle-wraps-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Projects from other Vision Graphics locations show the range of our vehicle work. Browse the <a href=\"/nyc/gallery/vehicle-wraps/\">vehicle wrap gallery</a>.</p>",
+      "doc_section": 8
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "They asked for photos of all sides of each vehicle first, and the proof showed where the panel lines fell.",
+          "name": "Rosalie Tanaka-Whitlock",
+          "role": "Owner",
+          "company": "Whitlock Plumbing and Heating"
+        },
+        {
+          "quote": "One project lead kept the vehicle list and the proofs in order from the first email.",
+          "name": "Everett Nwosu",
+          "role": "Operations Manager",
+          "company": "Nwosu Courier Services"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 9
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "How much does a vehicle wrap cost in NYC?",
+          "a_html": "<p>The cost depends on the vehicle size, coverage level, surface shape, film, artwork, and any old graphics to remove. Lettering costs the least and a full wrap the most. Send photos of your vehicles to <a href=\"#inquiry\">our team</a>, and we reply with questions first, then a quote.</p>"
+        },
+        {
+          "q": "Full wrap or partial wrap: which do I need?",
+          "a_html": "<p>Choose a partial wrap for high visibility on a mid-size project, and a full wrap when the whole vehicle should carry your brand. A partial wrap prints graphics across part of the body, often the sides and rear. A full wrap covers most or all painted surfaces.</p>"
+        },
+        {
+          "q": "What lettering does a business vehicle need in NYC?",
+          "a_html": "<p>The city may require the owner's name on both sides of a commercial vehicle, following the federal marking rule. DOT's older wording also listed an address and 3-inch letters, and DOT lists an update effective December 6, 2026. Check the current text with your fleet manager or counsel before you order lettering.</p>"
+        },
+        {
+          "q": "Do magnetic signs count as permanent lettering?",
+          "a_html": "<p>They may not. Federal rules may accept a removable device that meets their legibility requirements, but NYC wording refers to a permanent display. Ask DOT or your counsel before you rely on magnets for city purposes, and ask <a href=\"#inquiry\">our team</a> which lettering options we make.</p>"
+        },
+        {
+          "q": "How long does a vehicle wrap last?",
+          "a_html": "<p>It depends on the film, how the surface faces the sun, and how the vehicle is washed and kept. Film makers publish durability by exposure angle, and upright panels usually rate longer than roofs and hoods. Ask <a href=\"#inquiry\">our team</a> which film we quote and request its data sheet.</p>"
+        },
+        {
+          "q": "Will a wrap damage the paint?",
+          "a_html": "<p>It depends on the paint. Film makers advise applying wraps to an original factory finish, and repainted or damaged paint can lift when the film comes off. Some warranties exclude paint pull on removal. Send photos of any scratches or repairs, and <a href=\"#inquiry\">our team</a> checks the paint first.</p>"
+        }
+      ],
+      "doc_section": 10
+    },
+    {
+      "type": "inquiry",
+      "h2": "Ready to Plan Your Vehicle Wraps?",
+      "intro_html": "<p>Send photos of your vehicles and any lettering details. Our team answers with questions first, then a proof and a quote.</p>",
+      "doc_section": 11
+    }
+  ]
+}

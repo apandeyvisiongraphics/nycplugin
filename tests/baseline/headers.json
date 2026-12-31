@@ -83,6 +83,13 @@
     "x-robots-tag": "index, follow",
     "location": null
   },
+  "construction-signs": {
+    "route": "/nyc/construction-signs/",
+    "status": 200,
+    "content-type": "text/html; charset=UTF-8",
+    "x-robots-tag": "index, follow",
+    "location": null
+  },
   "contact": {
     "route": "/nyc/contact/",
     "status": 200,

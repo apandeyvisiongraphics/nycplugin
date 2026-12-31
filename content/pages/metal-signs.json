@@ -1,0 +1,236 @@
+{
+  "route": "/nyc/metal-signs/",
+  "source": "VGNYCLandingPages222312.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Custom Metal Signs in NYC: Letters, Plaques and Panels",
+      "lead_html": "<p>Custom metal signs are letters, plaques, and flat panels cut from sheet metal, with finishes from brushed to painted.</p><p>Vision Graphics makes them in Salt Lake City, with installation in NYC through licensed partners.</p><p>One project lead keeps your drawings, proof, and dates in one place.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
+      "image": "nyc-metal-signs-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "Letters, Plaques, Panels",
+          "text": "Three formats",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        },
+        {
+          "title": "5 Boroughs",
+          "text": "Citywide service",
+          "icon": "map-pin"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "rich-text",
+      "h2": "Metals Compared",
+      "html": "<p>Each metal has its own look and its own upkeep. The table compares the metals used in custom aluminum signs, stainless steel signs, and other metal business signs, and our team confirms which we make for your sign.</p><table><thead><tr><th>Metal</th><th>Look</th><th>Indoor or outdoor</th><th>Upkeep</th><th>Best for</th></tr></thead><tbody><tr><td>Aluminum</td><td>Light silver, brushed, painted, or anodized</td><td>Both, depending on the finish</td><td>Low, mild soap and water</td><td>Letters and panels</td></tr><tr><td>Brass</td><td>Warm gold tone that darkens with age</td><td>Indoor or sheltered spots; ask about outdoor</td><td>Tarnishes unless coated; polish or let it age</td><td>Plaques and accent letters</td></tr><tr><td>Bronze</td><td>Deep brown tone that ages</td><td>Often used outdoors, aged</td><td>Develops a patina; a clear coat slows it</td><td>Plaques and memorials</td></tr><tr><td>Stainless steel</td><td>Cool silver, brushed or polished</td><td>Both, depending on the site</td><td>Wipe along the grain; skip bleach</td><td>Lobby letters and busy entrances</td></tr><tr><td>ACM panel</td><td>Flat painted or printed aluminum skin over a core</td><td>Both, depending on the site</td><td>Low, mild soap and water</td><td>Flat panels and sign bands</td></tr></tbody></table><h3>Choosing a Metal</h3><p>Start with where the sign hangs, how many hands touch it, and how it should age. Share the wall's location and a photo, and our team suggests metals to compare.</p>",
+      "doc_section": 3
+    },
+    {
+      "type": "features-grid",
+      "h2": "Metal Sign Formats",
+      "intro_html": "<p>The format sets the job, and the metal and finish come after. Most metal signs fit one of three formats.</p>",
+      "items": [
+        {
+          "title": "Flat-Cut Metal Letters",
+          "html": "<p>Each of these metal sign letters starts as one flat sheet, cut into a letter or logo shape. Letters with real depth belong to <a href=\"/nyc/dimensional-letter-signs/\">dimensional letters in NYC</a>.</p>"
+        },
+        {
+          "title": "Plaques",
+          "html": "<p>A plaque is a plate that names a building, suite, award, or memorial. Ask our team about cast, etched, or printed plaques, including a bronze plaque or brass plaques.</p>"
+        },
+        {
+          "title": "Rigid Panels",
+          "html": "<p>Rigid signs in NYC include flat metal panels for walls or sign bands. A panel can carry cut letters, a printed face, or painted graphics.</p>"
+        }
+      ],
+      "image": "nyc-metal-signs-formats-01",
+      "doc_section": 4
+    },
+    {
+      "type": "features-grid",
+      "h2": "Metal Sign Finishes",
+      "intro_html": "<p>The finish sets how a metal sign looks on day one and how it ages. Each finish below is worth asking about, since our team confirms what it offers.</p>",
+      "items": [
+        {
+          "title": "Brushed and Polished",
+          "html": "<p>A brushed aluminum sign has a fine grain that hides light marks. Polished faces reflect their surroundings so that glare can hide the lettering from some angles.</p>"
+        },
+        {
+          "title": "Painted and Powder-Coated",
+          "html": "<p>Painted or powder-coated metal takes a wide range of colors. Send a sample of any metalwork you want to match, and our team reviews it before production.</p>"
+        },
+        {
+          "title": "Natural Aging and Clear Coats",
+          "html": "<p>Brass and bronze darken with age, and some owners like that look. A clear coat can slow the change, though how long it lasts in open weather varies widely, so ask our team.</p>"
+        },
+        {
+          "title": "Upkeep",
+          "html": "<p>Most metal signs clean with mild soap, water, and a soft cloth. Wipe brushed metal along the grain, and skip abrasive pads.</p>"
+        }
+      ],
+      "image": "nyc-metal-signs-finishes-01",
+      "doc_section": 5
+    },
+    {
+      "type": "cta-band",
+      "h2": "Ready to Plan Your Metal Sign?",
+      "html": "<p>Share photos of the wall and any metalwork to match, plus measurements when you have them. Our team writes back with questions first, then sends a drawing and a quote.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "features-grid",
+      "h2": "Where Metal Signs Work",
+      "intro_html": "<p>Metal suits places where a sign is read up close and expected to last. Metal is one of several materials across <a href=\"/nyc/interior-signs/\">interior signs in NYC</a>.</p>",
+      "items": [
+        {
+          "title": "Lobbies and Reception",
+          "html": "<p>Metal letters in NYC lobbies, or a plaque behind the front desk, set a lasting first impression. Compare other materials under <a href=\"/nyc/lobby-signs/\">lobby signs in NYC</a>.</p>"
+        },
+        {
+          "title": "Doors and Nameplates",
+          "html": "<p>Brass and aluminum signs mark offices, suites, and rooms. More room-sign formats are under <a href=\"/nyc/door-signs/\">door signs in NYC</a>.</p>"
+        },
+        {
+          "title": "Building Entrances",
+          "html": "<p>A plaque or set of letters at the entrance names the building. Address numbers and building identification are covered under <a href=\"/nyc/building-signs/\">building signs in NYC</a>.</p>"
+        }
+      ],
+      "image": "nyc-metal-signs-spaces-01",
+      "doc_section": 6
+    },
+    {
+      "type": "features-grid",
+      "h2": "Outdoor Metal Signs in NYC",
+      "intro_html": "<p>Outdoors, the metal, finish, and fixings face sun, rain, and wide temperature swings. Send photos of the site to <a href=\"#inquiry\">our team</a>, and we ask about the wall before suggesting a metal.</p>",
+      "items": [
+        {
+          "title": "Choosing for Weather",
+          "html": "<p>Powder-coated or anodized aluminum is a common outdoor choice, and brass and bronze age well outdoors. Fixings matter too, and stainless hardware is typical.</p>"
+        },
+        {
+          "title": "City Permit Rules",
+          "html": "<p>A DOB sign permit may be required under city rules, with exceptions for a painted sign and an unlit sign under about six square feet. Zoning applies either way. A licensed sign hanger may also be needed for installation, with some exemptions. Our team can point you to who confirms the details for your site.</p>"
+        },
+        {
+          "title": "Landmark Buildings",
+          "html": "<p>For a landmark building or a historic district, LPC staff may approve plaques and flat sign panels that meet its criteria for size, material and placement. Ask LPC about your building.</p>"
+        },
+        {
+          "title": "Storefront Sign Bands",
+          "html": "<p>A flat metal panel can fill a storefront sign band. Other outdoor formats are under <a href=\"/nyc/storefront-signs/\">storefront signs in NYC</a> and <a href=\"/nyc/exterior-signs/\">exterior signs in NYC</a>.</p>"
+        }
+      ],
+      "image": "nyc-metal-signs-outdoor-01",
+      "doc_section": 7
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-metal-signs-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-metal-signs-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-metal-signs-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-metal-signs-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Projects from other Vision Graphics locations show our metal work.</p>",
+      "doc_section": 8
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "The team asked which metals suited our lobby wall and sent a proof showing the finish beside our paint color.",
+          "name": "Wilhelmina Adeyemi-Strauss",
+          "role": "Partner",
+          "company": "Strauss Engineering Group"
+        },
+        {
+          "quote": "I sent a photo of the entrance, and the reply listed the building details the team needed before it drew the plaque.",
+          "name": "Barnaby Achterman-Liu",
+          "role": "Director",
+          "company": "Liu Conservatory of Music"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 9
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "Which metal works best outdoors?",
+          "a_html": "<p>It depends on the site, the finish and the fixings. For metal signs in NYC, aluminum with a powder-coated or anodized finish is often chosen for outdoor use, and stainless steel, bronze, and ACM panels also suit some settings. Brass darkens in open weather. Send photos of the wall to <a href=\"#inquiry\">our team</a>, and we will compare options for your site.</p>"
+        },
+        {
+          "q": "Does brass tarnish?",
+          "a_html": "<p>Yes, brass darkens with exposure to air and handling. A clear coating can slow the change, but coatings on exterior signs may wear sooner in open weather. Stainless steel does not tarnish like brass. Ask <a href=\"#inquiry\">our team</a> about polished and aged looks before you choose.</p>"
+        },
+        {
+          "q": "How much does a metal sign cost?",
+          "a_html": "<p>Cost depends on the metal, thickness, size, how the shapes are cut, the finish, the artwork, the wall surface, and the mounting hardware. Cast or etched plaques add steps, and building or city requirements may add work. We start with questions about your site, then send a quote. Send details to <a href=\"#inquiry\">our team</a>.</p>"
+        },
+        {
+          "q": "Metal or acrylic?",
+          "a_html": "<p>Each suits a different look. Metal reads solid, with brushed, polished, or aged surfaces, while acrylic reads glossy and colorful, and a clear panel shows the wall behind it. Both can sit on standoffs. Ask <a href=\"#inquiry\">our team</a> to set the two side by side for your wall, and read about the other material under <a href=\"/nyc/acrylic-signs/\">acrylic signs in NYC</a>.</p>"
+        },
+        {
+          "q": "Can metal signs be lit?",
+          "a_html": "<p>Some can. Metal letters can be lit from behind or from the face, and a licensed electrician can connect any lit sign. <a href=\"/nyc/channel-letter-signs/\">Channel letter signs in NYC</a> cover lit letters in detail. Lit signs outdoors may involve city review. Ask <a href=\"#inquiry\">our team</a> which metals and lighting pair well for your site.</p>"
+        },
+        {
+          "q": "Do facade plaques need a permit?",
+          "a_html": "<p>They may, depending on the building and the plaque. DOB may treat a plaque as a sign, and its sign permit has exceptions for painted or small unlit signs. On a landmark, LPC staff may approve plaques that meet its criteria. Check with DOB or LPC about your address.</p>"
+        }
+      ],
+      "doc_section": 10
+    },
+    {
+      "type": "inquiry",
+      "h2": "Ready to Plan Your Metal Sign?",
+      "intro_html": "<p>Share photos of the wall and any metalwork to match, plus measurements when you have them. Our team writes back with questions first, then sends a drawing and a quote.</p>",
+      "doc_section": 11
+    }
+  ]
+}
