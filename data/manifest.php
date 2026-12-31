@@ -12,18 +12,13 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "image": "nyc-about-hero-01"
   },
   "/nyc/acrylic-signs/": {
-    "title": "Acrylic signs with a clear design purpose | Vision Graphics New York",
-    "description": "Acrylic offers several ways to present a business identity, from a simple wall panel to layered dimensional elements.",
+    "title": "Acrylic Signs NYC: Custom Logo & Standoff | Vision Graphics",
+    "description": "Custom acrylic signs for NYC offices and lobbies: clear, frosted, painted, and edge-lit panels, standoff mounts, acrylic letters, and a mounting guide.",
     "file": "acrylic-signs.php",
-    "template": "service",
-    "content": "content/services/acrylic-signs.json",
+    "template": "landing",
+    "content": "content/pages/acrylic-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-acrylic-signs-960.webp",
-    "draft_template": "landing",
-    "draft_content": "content/pages/acrylic-signs.json",
-    "draft_title": "Acrylic Signs NYC: Custom Logo & Standoff | Vision Graphics",
-    "draft_description": "Custom acrylic signs for NYC offices and lobbies: clear, frosted, painted, and edge-lit panels, standoff mounts, acrylic letters, and a mounting guide.",
-    "draft_image": "nyc-acrylic-signs-hero-01"
+    "image": "nyc-acrylic-signs-hero-01"
   },
   "/nyc/acrylic-sneeze-guards/": {
     "title": "Acrylic barrier concepts for counters | Vision Graphics New York",
@@ -98,18 +93,13 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "image": "/nyc/assets/mcs-new-service-custom-signs-960.webp"
   },
   "/nyc/cabinet-signs/": {
-    "title": "Cabinet sign planning for business identity | Vision Graphics New York",
-    "description": "A cabinet sign places the message within a single enclosure, making the sign face a defined canvas for a name, logo or coordinated tenant identity.",
+    "title": "Lightbox & Cabinet Signs NYC: Illuminated | Vision Graphics",
+    "description": "Lightbox and cabinet signs for NYC storefronts: lit boxes, push-through and printed faces, refacing of existing cabinets, and a guide to lit sign permits.",
     "file": "cabinet-signs.php",
-    "template": "service",
-    "content": "content/services/cabinet-signs.json",
+    "template": "landing",
+    "content": "content/pages/cabinet-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-service-exterior-signs-960.webp",
-    "draft_template": "landing",
-    "draft_content": "content/pages/cabinet-signs.json",
-    "draft_title": "Lightbox & Cabinet Signs NYC: Illuminated | Vision Graphics",
-    "draft_description": "Lightbox and cabinet signs for NYC storefronts: lit boxes, push-through and printed faces, refacing of existing cabinets, and a guide to lit sign permits.",
-    "draft_image": "nyc-cabinet-signs-hero-01"
+    "image": "nyc-cabinet-signs-hero-01"
   },
   "/nyc/channel-letter-signs/": {
     "file": "channel-letter-signs.php",
@@ -126,8 +116,7 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "template": "landing",
     "content": "content/pages/construction-signs.json",
     "service": true,
-    "image": "nyc-construction-signs-hero-01",
-    "status": "draft"
+    "image": "nyc-construction-signs-hero-01"
   },
   "/nyc/contact/": {
     "file": "contact.php",
@@ -364,18 +353,13 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "description": "Sign company for Manhattan offices, lobbies, and storefronts: building approvals, insurance certificates, after-hours installs, and landmark district planning."
   },
   "/nyc/metal-signs/": {
-    "title": "Metal signs with a considered finish | Vision Graphics New York",
-    "description": "Metal can give a sign a crisp edge, a reflective surface or a restrained industrial character.",
+    "title": "Custom Metal Signs NYC: Letters & Plaques | Vision Graphics",
+    "description": "Custom metal signs for NYC businesses: aluminum panels, plaques, metal letters, and a guide to choosing the metal, with finishes for indoor and outdoor use.",
     "file": "metal-signs.php",
-    "template": "service",
-    "content": "content/services/metal-signs.json",
+    "template": "landing",
+    "content": "content/pages/metal-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-metal-signs-960.webp",
-    "draft_template": "landing",
-    "draft_content": "content/pages/metal-signs.json",
-    "draft_title": "Custom Metal Signs NYC: Letters & Plaques | Vision Graphics",
-    "draft_description": "Custom metal signs for NYC businesses: aluminum panels, plaques, metal letters, and a guide to choosing the metal, with finishes for indoor and outdoor use.",
-    "draft_image": "nyc-metal-signs-hero-01"
+    "image": "nyc-metal-signs-hero-01"
   },
   "/nyc/mission-statement-signs/": {
     "title": "Mission Statement Signs & Values Walls | Vision Graphics",
@@ -433,17 +417,12 @@ return json_decode(<<<'VGNYC_MANIFEST'
   },
   "/nyc/post-and-panel-signs/": {
     "file": "post-and-panel-signs.php",
-    "template": "service",
-    "content": "content/services/post-and-panel-signs.json",
+    "template": "landing",
+    "content": "content/pages/post-and-panel-signs.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-service-custom-signs-960.webp",
-    "title": "Post and panel sign concepts for property information | Vision Graphics New York",
-    "description": "A post and panel sign places a defined message between or alongside supports, often near a property entrance or an approved temporary display area.",
-    "draft_template": "landing",
-    "draft_content": "content/pages/post-and-panel-signs.json",
-    "draft_title": "Post and Panel Signs NYC: Tenant Panels | Vision Graphics",
-    "draft_description": "Post and panel signs for NYC plazas, campuses and properties: tenant panels, directional posts and entrance signs, plus a guide to permits and installing posts.",
-    "draft_image": "nyc-post-and-panel-signs-hero-01"
+    "image": "nyc-post-and-panel-signs-hero-01",
+    "title": "Post and Panel Signs NYC: Tenant Panels | Vision Graphics",
+    "description": "Post and panel signs for NYC plazas, campuses and properties: tenant panels, directional posts and entrance signs, plus a guide to permits and installing posts."
   },
   "/nyc/products/": {
     "title": "Explore signs and graphics by purpose | Vision Graphics New York",
@@ -671,18 +650,13 @@ return json_decode(<<<'VGNYC_MANIFEST'
     "image": "/nyc/assets/mcs-new-service-vehicle-wraps-960.webp"
   },
   "/nyc/vehicle-wraps/": {
-    "title": "Vehicle wraps built around the vehicle | Vision Graphics New York",
-    "description": "A vehicle wrap turns the body of a car, van or truck into a moving brand surface.",
+    "title": "Vehicle Wraps NYC: Commercial Wraps | Vision Graphics",
+    "description": "Commercial vehicle wraps for NYC fleets, vans, trucks and trailers. Compare lettering, partial and full wraps, see NYC marking rules, and request a quote.",
     "file": "vehicle-wraps.php",
-    "template": "service",
-    "content": "content/services/vehicle-wraps.json",
+    "template": "landing",
+    "content": "content/pages/vehicle-wraps.json",
     "service": true,
-    "image": "/nyc/assets/mcs-new-service-vehicle-wraps-960.webp",
-    "draft_template": "landing",
-    "draft_content": "content/pages/vehicle-wraps.json",
-    "draft_title": "Vehicle Wraps NYC: Commercial Wraps | Vision Graphics",
-    "draft_description": "Commercial vehicle wraps for NYC fleets, vans, trucks and trailers. Compare lettering, partial and full wraps, see NYC marking rules, and request a quote.",
-    "draft_image": "nyc-vehicle-wraps-hero-01"
+    "image": "nyc-vehicle-wraps-hero-01"
   },
   "/nyc/vinyl-signs/": {
     "title": "Vinyl Signs & Vinyl Lettering NYC | Vision Graphics",
