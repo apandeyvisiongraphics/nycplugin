@@ -1,0 +1,48 @@
+{
+  "vehicle-wraps": [
+    "**Link added:** bold \"vehicle wrap gallery\" (section 8) now links to `/nyc/gallery/vehicle-wraps/`.",
+    "**Replacement** of the current service-template page. The current version stays live until you approve. Preview it at `/nyc/vehicle-wraps/?vgnyc_preview=1`.",
+    "**Testimonials, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide. The doc says to remove the section if no suitable photos are available."
+  ],
+  "post-and-panel-signs": [
+    "**Replacement** of the current service-template page. The current version stays live until you approve. Preview it at `/nyc/post-and-panel-signs/?vgnyc_preview=1`.",
+    "**Testimonials, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide. The doc says to remove the section if no suitable photos are available."
+  ],
+  "cabinet-signs": [
+    "**Bold but not linked:** \"storefront sign cost guide\" (section 4) and \"sign rules guide\" (section 6). Neither page exists in the plugin or on the live site, so both stay bold.",
+    "**Replacement** of the current service-template page. The current version stays live until you approve. Preview it at `/nyc/cabinet-signs/?vgnyc_preview=1`.",
+    "**Testimonials, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide. The doc says to remove the section if no suitable photos are available."
+  ],
+  "acrylic-signs": [
+    "**Replacement** of the current service-template page. The current version stays live until you approve. Preview it at `/nyc/acrylic-signs/?vgnyc_preview=1`.",
+    "**Testimonials, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide. The doc says to remove the section if no suitable photos are available."
+  ],
+  "metal-signs": [
+    "**Replacement** of the current service-template page. The current version stays live until you approve. Preview it at `/nyc/metal-signs/?vgnyc_preview=1`.",
+    "**Testimonials, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide. The doc says to remove the section if no suitable photos are available."
+  ],
+  "construction-signs": [
+    "**New page** (no existing route): admin-only draft at `/nyc/construction-signs/` until published.",
+    "**Designer note** (left off the page): the Big-D photo caption says the location is not specified. Use that photo only with a confirmed city and permission.",
+    "**Link** \"large-format printing in NYC\" (section 4): the doc linked only the second half of the bold phrase; the whole phrase is linked.",
+    "**Testimonials, rules and lead times:** kept exactly as written in the doc (confirmed 2026-11-06).",
+    "**Hero buttons** \"Get a Quote | Send a Photo\": one \"Get a Quote\" hero button plus the mid-page CTA band, the same as earlier batches.",
+    "**Form fields and button** in the closing section belong to the one Contact Form 7 form (MicroSiteForm_nyc). They're ignored on the page.",
+    "**Projects (real photos only):** 4 placeholder slots, kept until you decide. The doc says to remove the section if no suitable photos are available."
+  ]
+}

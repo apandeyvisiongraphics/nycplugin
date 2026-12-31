@@ -1,0 +1,268 @@
+{
+  "route": "/nyc/construction-signs/",
+  "source": "VGNYCLandingPages222312.html",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Vision Graphics: 60 Years of Visual Communications",
+      "h1": "Construction Site Signs and DOB Project Panels in NYC",
+      "lead_html": "<p>Construction signs for a NYC site include the project information panel on the fence, a parapet panel on a sidewalk shed, and safety signs inside.</p><p>Vision Graphics makes construction signs in Salt Lake City and installs them in NYC through licensed partners.</p><p>One project lead manages your drawings, proofs, and schedule.</p>",
+      "ctas": [
+        {
+          "label": "Get a Quote",
+          "href": "#inquiry",
+          "style": "primary"
+        }
+      ],
+      "image": "nyc-construction-signs-hero-01",
+      "doc_section": 1
+    },
+    {
+      "type": "trust-bar",
+      "items": [
+        {
+          "title": "60 Years",
+          "text": "Vision Graphics legacy",
+          "icon": "award"
+        },
+        {
+          "title": "One Page",
+          "text": "Each sign and its rule",
+          "icon": "check"
+        },
+        {
+          "title": "Licensed Installation",
+          "text": "Through vetted partners",
+          "icon": "shield-check"
+        },
+        {
+          "title": "5 Boroughs",
+          "text": "Citywide service",
+          "icon": "map-pin"
+        }
+      ],
+      "doc_section": 2
+    },
+    {
+      "type": "rich-text",
+      "h2": "Which Construction Signs Does an NYC Site Need?",
+      "html": "<p>An NYC site posts different signs for the street, the sidewalk, and the crew. This table lists the construction signs an NYC site posts, the rule the city lists for each, and what the Department of Buildings (DOB) confirms applies to your address.</p><table><thead><tr><th>Sign</th><th>Rule</th><th>Where it goes</th></tr></thead><tbody><tr><td>Fence project information panel</td><td>Construction Code §3301.9.1</td><td>On each fence side facing a public street, with the bottom edge 4 ft above the ground</td></tr><tr><td>Sidewalk shed parapet panel</td><td>Construction Code §3301.9.2</td><td>On the shed parapet, along its long axis</td></tr><tr><td>Fence sign where no panel applies</td><td>Construction Code §3301.9.3</td><td>On the fence, no higher than 12 ft</td></tr><tr><td>Shed sign where no parapet panel applies</td><td>Construction Code §3301.9.4</td><td>Readily visible from the street</td></tr><tr><td>Panel for a government-owned or funded site</td><td>1 RCNY §3301-01</td><td>On the fence, with added content such as the funding agency</td></tr><tr><td>DOT informational sign</td><td>NYC DOT construction signs page</td><td>At the start and end of a DOT permit work area, for projects of 3 months or more</td></tr><tr><td>Temporary sign for a blocked storefront</td><td>Construction Code §3301.10</td><td>In front of the blocked storefront on the shed face, 4 ft high at most</td></tr><tr><td>Signs required by law for workers</td><td>Construction Code §3301.9.5</td><td>Inside the site, in view of the crew</td></tr></tbody></table><p>A project that needs a DOB permit and has a fenced site or a sidewalk shed may follow the DOB panels and need no DOT signs, per DOT's own page. Ask the DOB which set applies.</p>",
+      "doc_section": 3
+    },
+    {
+      "type": "features-grid",
+      "h2": "DOB Project Information Panels",
+      "intro_html": "<p>The project information panel is the large sign on a street-facing fence. Its title line begins \"Work in Progress:\", so many people call it a work-in-progress sign in NYC. It is also the construction project sign most passersby see.</p>",
+      "items": [
+        {
+          "title": "What the Panel Shows",
+          "html": "<p>The code lists a rendering or zoning diagram, a Work in Progress: title, a completion date, owner and general contractor details, the 311 report line in English and Spanish, and a copy of the primary permit. A rendering is not required for demolition.</p>"
+        },
+        {
+          "title": "Size and Position",
+          "html": "<p>The standard panel is 6 ft wide by 4 ft high. A site with street frontage under 60 ft uses a 55 by 36.5 in panel. The code requires one panel on each perimeter side facing a public street, plus an extra panel at each corner when a perimeter runs over 150 ft.</p>"
+        },
+        {
+          "title": "Material and Lettering",
+          "html": "<p>The panel is durable, weatherproof vinyl, plastic, or aluminum that is flame-retardant under NFPA 701 or UL 214. Lettering is Calibri or a similar sans serif, at least 1 in high in capitals, in white on a blue that matches Pantone 296.</p>"
+        },
+        {
+          "title": "Government Projects",
+          "html": "<p>A site owned or funded by a city agency follows 1 RCNY §3301-01, which adds content such as the agency name and a project website.</p>"
+        },
+        {
+          "title": "Send the Details",
+          "html": "<p>Send the permit copy, the rendering, and your contractor details. Our team lays out the panel from them, and your project lead sends a proof first. Panels are large-format prints; see <a href=\"/nyc/large-format-printing-services/\">large-format printing in NYC</a>.</p>"
+        }
+      ],
+      "image": "nyc-construction-signs-panels-01",
+      "doc_section": 4
+    },
+    {
+      "type": "features-grid",
+      "h2": "Sidewalk Shed and Scaffold Signs",
+      "intro_html": "<p>A sidewalk shed carries one required panel and a short list of allowed signs.</p>",
+      "items": [
+        {
+          "title": "The Parapet Panel",
+          "html": "<p>The parapet panel is 3 ft high by 6 ft wide with a white background. It shows the street address, the contractor name (or the owner if there is no contractor), and a DOB web line. It sits on the parapet, 3 to 6 ft from the left edge as seen from the opposite sidewalk, or centered in line with a fence panel.</p>"
+        },
+        {
+          "title": "When No Parapet Panel Applies",
+          "html": "<p>Where no parapet panel is required, a shed sign shows the permit holder's corporate name, address, and phone number, the shed permit number, and its expiration date. It must be readily visible from the street.</p>"
+        },
+        {
+          "title": "Storefront Sign Behind a Shed",
+          "html": "<p>A shed can block a lawful business sign. The code allows a temporary sign on the shed face directly in front of the storefront, up to 4 ft high, with no projecting signs, no signs above the parapet, and no signs below the deck.</p>"
+        },
+        {
+          "title": "Other Messages and Scaffolds",
+          "html": "<p>Other signs and business messages on a sidewalk shed are limited by section 3307.4.6. For scaffolding signage, ask the DOB which rule covers a supported scaffold, because the sign rule names sheds, bridges, fences and other protective structures.</p>"
+        }
+      ],
+      "image": "nyc-construction-signs-sheds-01",
+      "doc_section": 5
+    },
+    {
+      "type": "cta-band",
+      "h2": "Ready to Plan Your Construction Signs in NYC?",
+      "html": "<p>Send your permit copy, the rendering, and a list of your sites. Our team replies with questions, then a proof for each sign and a quote.</p>",
+      "cta": {
+        "label": "Get a Quote",
+        "href": "#inquiry"
+      },
+      "generated": "mid-cta",
+      "doc_section": null
+    },
+    {
+      "type": "features-grid",
+      "h2": "Safety and Site Signs",
+      "intro_html": "<p>Safety signs face the crew, and the public panels face the street. The code says signs required by law go inside the site, where workers can see them, and they shouldn't face the public unless the law requires it.</p>",
+      "items": [
+        {
+          "title": "Danger and Caution Signs",
+          "html": "<p>Construction site safety signs follow OSHA's rule, 29 CFR 1926.200, which sets the colors. Danger signs use red on the upper panel with a black outline and a white lower panel, and caution signs use yellow with a black upper panel. Ask our team which we supply.</p>"
+        },
+        {
+          "title": "Site Entry and Rule Signs",
+          "html": "<p>Gate, delivery, parking and hard hat area signs tell crews and visitors what the site expects. These jobsite signs can go on posts at an entry; see <a href=\"/nyc/post-and-panel-signs/\">post and panel signs in NYC</a>.</p>"
+        },
+        {
+          "title": "Traffic Control Signs",
+          "html": "<p>Road and work-zone traffic signs follow DOT traffic control rules. This page does not cover them.</p>"
+        }
+      ],
+      "image": "nyc-construction-signs-safety-01",
+      "doc_section": 6
+    },
+    {
+      "type": "features-grid",
+      "h2": "What the Code Allows on Fences and Sheds",
+      "intro_html": "<p>The code limits project branding on a street-facing fence or shed. This section states what the rules say, and the DOB or your counsel confirms what applies to your project.</p>",
+      "items": [
+        {
+          "title": "Required Panels and Allowed Signs",
+          "html": "<p>Aside from the signs in §3301.9 and §3301.10, the Construction Code lists no signs, information, pictures, or business messages on a sidewalk shed, fence, or other protective structure at the site. It also lists no illuminated business sign on one.</p>"
+        },
+        {
+          "title": "Fence Banners and Advertising",
+          "html": "<p>Because of that rule, construction fence banners and other construction site banners with a logo or an ad may not be allowed on a street-facing fence. Ask the DOB or counsel before you order printed graphics for a fence. Our <a href=\"/nyc/banners/\">custom banners in NYC</a> page covers the same shed and fence limits.</p>"
+        },
+        {
+          "title": "The Artwork Process",
+          "html": "<p>A city artwork process, set by Local Law 163 of 2021, may allow approved artwork on fences, sheds, and supported scaffolds on projects that stay up 90 days or more. The DOB or counsel can confirm the steps for your project.</p>"
+        },
+        {
+          "title": "Where Branding Can Go",
+          "html": "<p>Branding can go on a site office or trailer, and inside the site away from the street. Our team can say which graphics we make for these. Leasing and sale signs follow other rules; see <a href=\"/nyc/real-estate-signs/\">real estate signs in NYC</a>.</p>"
+        }
+      ],
+      "image": "nyc-construction-signs-fences-01",
+      "doc_section": 7
+    },
+    {
+      "type": "features-grid",
+      "h2": "Ordering Signs for Several Sites",
+      "intro_html": "<p>Construction company signs and panels for several sites go through one project lead, who sends a proof for each site. Panels are printed in Salt Lake City and shipped, and licensed partners arrange installation.</p>",
+      "items": [
+        {
+          "title": "Send the Permit and Rendering",
+          "html": "<p>Each panel starts from that site's permit copy, rendering, and contractor details. A government site adds its funding details, and our team lists what is missing.</p>"
+        },
+        {
+          "title": "One Layout for Several Sites",
+          "html": "<p>A set of sites can share one panel layout with each address and permit changed. Custom construction signs for a rollout are planned from a site list.</p>"
+        },
+        {
+          "title": "Permits and Sign Hangers",
+          "html": "<p>City rules may not require a sign permit or a licensed sign hanger for temporary signs posted during construction under Building Code chapter 33. Ask our team, who can confirm this for your address.</p>"
+        },
+        {
+          "title": "After the Build",
+          "html": "<p>When the building opens, the permanent address and identification signs come next; see <a href=\"/nyc/building-signs/\">building signs in NYC</a>.</p>"
+        }
+      ],
+      "doc_section": 8
+    },
+    {
+      "type": "gallery",
+      "items": [
+        {
+          "image": "nyc-construction-signs-projects-01",
+          "caption": ""
+        },
+        {
+          "image": "nyc-construction-signs-projects-02",
+          "caption": ""
+        },
+        {
+          "image": "nyc-construction-signs-projects-03",
+          "caption": ""
+        },
+        {
+          "image": "nyc-construction-signs-projects-04",
+          "caption": ""
+        }
+      ],
+      "h2": "Projects",
+      "intro_html": "<p>Projects from other Vision Graphics locations show our construction signage work. Vision Graphics supports Big-D Construction with construction site signage, fleet graphics, and safety stickers; see the <a href=\"/nyc/projects/big-d-construction/\">Big-D Construction project</a>.</p>",
+      "doc_section": 9
+    },
+    {
+      "type": "testimonials",
+      "items": [
+        {
+          "quote": "The project lead asked for our permit copy and rendering first, and the proof showed the panel layout before anything was printed.",
+          "name": "Ngozi Aldenhoven",
+          "role": "Project Executive",
+          "company": "Aldenhoven Construction Management"
+        },
+        {
+          "quote": "We sent one address list for four sites, and one project lead kept the proofs and dates in order.",
+          "name": "Matthias Okonjo-Bell",
+          "role": "Development Manager",
+          "company": "Bell Yard Developments"
+        }
+      ],
+      "h2": "What Clients Say",
+      "doc_section": 10
+    },
+    {
+      "type": "faq",
+      "h2": "Common Questions",
+      "items": [
+        {
+          "q": "What is a DOB project information panel?",
+          "a_html": "<p>It is the sign on a street-facing construction fence that gives the project name, a rendering, a completion date, the owner and contractor, the 311 report line, and the primary permit. Many people call it the work-in-progress sign. The standard panel is 6 by 4 feet.</p>"
+        },
+        {
+          "q": "Does a construction fence need a project information panel?",
+          "a_html": "<p>The Construction Code may require the panel where a site is fenced, with one panel along each side that fronts a public street. Where no panel applies, section 3301.9.3 describes a smaller fence sign, and sites with one-, two- or three-family dwellings may follow it. Ask the DOB which applies, and send <a href=\"#inquiry\">our team</a> what you have.</p>"
+        },
+        {
+          "q": "Can I put a logo or an ad on a sidewalk shed?",
+          "a_html": "<p>Generally no. Section 3307.4.6 limits advertising and other messages on a shed, and it lists no illuminated business sign. The signs in sections 3301.9 and 3301.10 are the exceptions, including a temporary sign in front of a blocked storefront. Artwork may follow a separate city process, so ask the DOB or counsel first.</p>"
+        },
+        {
+          "q": "What material should construction site signs be?",
+          "a_html": "<p>For the fence panel, the code names vinyl, plastic or aluminum, durable, weatherproof and flame-retardant per NFPA 701 or UL 214. A smaller fence sign may be plywood at least 3/4 inch thick. Ask <a href=\"#inquiry\">our team</a> which materials we quote and if a flame-retardant data sheet is available.</p>"
+        },
+        {
+          "q": "How long does it take to get a construction site panel?",
+          "a_html": "<p>Panels run 2 to 3 weeks as a planning range, counted from an approved proof. Freight from Salt Lake City comes on top, and no price is implied. Send the permit copy and rendering early, and <a href=\"#inquiry\">our team</a> confirms timing in your quote.</p>"
+        },
+        {
+          "q": "Can the panels be installed on the fence?",
+          "a_html": "<p>We arrange installation in NYC through licensed partners, and one project lead manages the schedule. Fence access and the install plan are confirmed for each site. The city may treat temporary construction signs differently from permanent ones, and <a href=\"#inquiry\">our team</a> can say who confirms that for your address.</p>"
+        }
+      ],
+      "doc_section": 11
+    },
+    {
+      "type": "inquiry",
+      "h2": "Ready to Plan Your Construction Signs in NYC?",
+      "intro_html": "<p>Send your permit copy, the rendering, and a list of your sites. Our team replies with questions, then a proof for each sign and a quote.</p>",
+      "doc_section": 12
+    }
+  ]
+}

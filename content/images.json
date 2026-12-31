@@ -112,6 +112,133 @@
     "notes": "",
     "caption": ""
   },
+  "nyc-acrylic-signs-hero-01": {
+    "page": "/nyc/acrylic-signs/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Clear acrylic sign with frosted shapes on standoffs behind a reception desk as a courier hands over a parcel",
+    "prompt": "Photorealistic wide photograph, 16:9, of the entry hall of a small upstairs studio office in soft overcast daylight, with an abstract clear acrylic panel of frosted shapes (no readable text) standing off a sage plaster wall beside a glass door, while a courier hands a parcel to a receptionist at an ash desk. Sage, warm gray, and cream palette with natural color on the receptionist's mug. Subjects in the central 60%, calm space at upper left. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-acrylic-signs-projects-01": {
+    "page": "/nyc/acrylic-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "CareXM dimensional logo and letters on a blue patterned reception wall",
+    "prompt": "Real photos only, no AI images. Choose acrylic sign projects from other locations. Remove the section if no photos with a city are available.",
+    "notes": "Real photos only, no AI images. Choose acrylic sign projects from other locations. Remove the section if no photos with a city are available.",
+    "caption": ""
+  },
+  "nyc-acrylic-signs-projects-02": {
+    "page": "/nyc/acrylic-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Insulet and Omnipod dimensional lettering with a word cloud on a gray lounge wall",
+    "prompt": "Real photos only, no AI images. Choose acrylic sign projects from other locations. Remove the section if no photos with a city are available.",
+    "notes": "Real photos only, no AI images. Choose acrylic sign projects from other locations. Remove the section if no photos with a city are available.",
+    "caption": ""
+  },
+  "nyc-acrylic-signs-projects-03": {
+    "page": "/nyc/acrylic-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "SolarWinds dimensional logo in black and orange on a light wood plank wall",
+    "prompt": "Real photos only, no AI images. Choose acrylic sign projects from other locations. Remove the section if no photos with a city are available.",
+    "notes": "Real photos only, no AI images. Choose acrylic sign projects from other locations. Remove the section if no photos with a city are available.",
+    "caption": ""
+  },
+  "nyc-acrylic-signs-projects-04": {
+    "page": "/nyc/acrylic-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Biomerics company values shown on blue and purple wall panels",
+    "prompt": "Real photos only, no AI images. Choose acrylic sign projects from other locations. Remove the section if no photos with a city are available.",
+    "notes": "Real photos only, no AI images. Choose acrylic sign projects from other locations. Remove the section if no photos with a city are available.",
+    "caption": ""
+  },
+  "nyc-acrylic-signs-spaces-01": {
+    "page": "/nyc/acrylic-signs/",
+    "section": "spaces",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Clear acrylic sign with frosted shapes above a bench in a physiotherapy waiting area where a woman checks her phone",
+    "prompt": "Photorealistic photograph, 3:2, of a quiet physiotherapy clinic waiting area with a long clear acrylic panel of abstract frosted shapes (no readable text) mounted above a low bench, where a patient looks at a phone beside a leafy plant. Soft window light, pale ash floor, and a sage, cream, and warm gray palette, with natural color on the plant's pot. Camera at eye level, with the subject in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-acrylic-signs-standoffs-01": {
+    "page": "/nyc/acrylic-signs/",
+    "section": "standoffs",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Corner of a clear acrylic sign held off a pale wall by a brushed steel standoff, with a hand touching the edge",
+    "prompt": "Photorealistic close photograph, 3:2, of the corner of a clear acrylic panel held off a pale lime-washed plaster wall by a brushed steel standoff barrel and cap, with a soft shadow line between panel and wall and a visitor's blurred hand resting near it. The panel carries abstract frosted shapes (no readable text). Warm white, steel gray, and cream palette with natural color on the visitor's sleeve. Shallow depth of field, subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-acrylic-signs-types-01": {
+    "page": "/nyc/acrylic-signs/",
+    "section": "types",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Fabricator sliding a sheet from a workshop rack of clear, frosted white and pale green acrylic",
+    "prompt": "Photorealistic photograph, 3:2, of a workshop sheet rack seen from the side, with edges of acrylic sheets in clear, frosted white and pale green standing like books while a fabricator in a gray apron slides one out, its protective film curling at one corner. Soft daylight from a roof window, a concrete floor, and a warm gray-and-pale-green palette, with natural color on the fabricator's gloves. Camera at eye level, subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-acrylic-signs-walls-01": {
+    "page": "/nyc/acrylic-signs/",
+    "section": "walls",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Woman crouching with a tape measure at glass, painted and gray stone wall samples fitted with standoffs",
+    "prompt": "Photorealistic photograph, 3:2, of three tall wall mock-up boards leaning side by side in a daylit studio, one a pane of glass, one painted drywall and one gray stone tile, while a woman in a linen shirt crouches beside them with a tape measure and a sample panel. Side light from a large window, pale wood floor, warm gray and cream palette with natural color on her shirt. Camera at a low angle, subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
   "nyc-ada-signs-brand-01": {
     "page": "/nyc/ada-signs/",
     "section": "brand",
@@ -677,6 +804,133 @@
     "notes": "",
     "caption": ""
   },
+  "nyc-cabinet-signs-cabinet-01": {
+    "page": "/nyc/cabinet-signs/",
+    "section": "cabinet",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Two people holding a printed translucent sign face up to a tall workshop window to check its color",
+    "prompt": "Photorealistic photograph, 3:2, of two people in a bright workshop holding a printed translucent sign face of abstract amber and cream shapes (no readable text) up against a tall window to check its color, with rolls of film on a bench behind them. Soft daylight, pale concrete floor, warm gray, amber and cream palette with natural color on one person's green apron. Camera at eye level, subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-cabinet-signs-comparison-01": {
+    "page": "/nyc/cabinet-signs/",
+    "section": "comparison",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Couple comparing a small lit cabinet sign with a row of raised letter samples on a showroom counter",
+    "prompt": "Photorealistic photograph, 3:2, of a small lit box sign of abstract shapes standing beside a row of blank raised letter shapes (no readable text) on a long plaster shelf in a calm showroom, while a couple in casual coats compares them. Soft window light, plaster, cream and terracotta palette with natural color on one person's scarf. Camera at a slight high angle, subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-cabinet-signs-faces-01": {
+    "page": "/nyc/cabinet-signs/",
+    "section": "faces",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Lit cabinet sign sample with glowing edges around its shapes on a workbench, a hand resting on its frame",
+    "prompt": "Photorealistic close photograph, 3:2, of a routed push-through sign sample glowing softly from behind in a dim workshop corner, its cut shapes abstract (no readable text), with a hand resting on the frame beside it and a small potted plant on a shelf above. Concrete wall, warm gray, with an amber-and-cream palette and natural color on the plant. Camera at a slight low angle, with the subject in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-cabinet-signs-hero-01": {
+    "page": "/nyc/cabinet-signs/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Lit rectangular cabinet sign over the door of a stucco storefront as a passerby looks up",
+    "prompt": "Photorealistic wide photograph, 16:9, of a neighborhood service storefront in pale painted stucco in late-afternoon light, with a lit rectangular box sign of abstract warm color bands (no readable text) over the door as its lamps come on, while a passerby in a rust jacket looks up. Warm stucco, rust and cream palette with natural color on the passerby's scarf. Subjects in the central 60%, calm space at upper left. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-cabinet-signs-projects-01": {
+    "page": "/nyc/cabinet-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Utah Symphony cabinet sign on a concrete wall promoting a Phil Collins and Genesis concert",
+    "prompt": "Real photos only, no AI images. Choose lit cabinet or lightbox sign projects from other locations. Remove the section if no photos with a city are available.",
+    "notes": "Real photos only, no AI images. Choose lit cabinet or lightbox sign projects from other locations. Remove the section if no photos with a city are available.",
+    "caption": ""
+  },
+  "nyc-cabinet-signs-projects-02": {
+    "page": "/nyc/cabinet-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Utah Symphony cabinet sign on a concrete wall promoting Rachmaninoff's Symphony No. 1",
+    "prompt": "Real photos only, no AI images. Choose lit cabinet or lightbox sign projects from other locations. Remove the section if no photos with a city are available.",
+    "notes": "Real photos only, no AI images. Choose lit cabinet or lightbox sign projects from other locations. Remove the section if no photos with a city are available.",
+    "caption": ""
+  },
+  "nyc-cabinet-signs-projects-03": {
+    "page": "/nyc/cabinet-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Utah Symphony cabinet sign with a purple Halloween Spooktacular concert face in front of a glass building",
+    "prompt": "Real photos only, no AI images. Choose lit cabinet or lightbox sign projects from other locations. Remove the section if no photos with a city are available.",
+    "notes": "Real photos only, no AI images. Choose lit cabinet or lightbox sign projects from other locations. Remove the section if no photos with a city are available.",
+    "caption": ""
+  },
+  "nyc-cabinet-signs-projects-04": {
+    "page": "/nyc/cabinet-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Utah Symphony cabinet sign with a green Wizard of Oz in Concert face beside a planted wall",
+    "prompt": "Real photos only, no AI images. Choose lit cabinet or lightbox sign projects from other locations. Remove the section if no photos with a city are available.",
+    "notes": "Real photos only, no AI images. Choose lit cabinet or lightbox sign projects from other locations. Remove the section if no photos with a city are available.",
+    "caption": ""
+  },
+  "nyc-cabinet-signs-refacing-01": {
+    "page": "/nyc/cabinet-signs/",
+    "section": "refacing",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Installer on a stepladder fitting a new sign face into a wall-mounted cabinet as the shop owner steadies the ladder",
+    "prompt": "Photorealistic photograph, 3:2, of an installer in a canvas jacket on a stepladder easing a new translucent face into a wall-mounted cabinet beside a painted shop door in bright midday light, while the shop owner steadies the ladder. The face shows abstract color bands (no readable text). Pale stucco wall; warm gray, olive, and cream palette; natural color on the owner's apron. Camera at eye level, subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
   "nyc-channel-letter-signs-construction-01": {
     "page": "/nyc/channel-letter-signs/",
     "section": "construction",
@@ -788,6 +1042,133 @@
     "alt": "",
     "prompt": "Four image slots, real photos only, no AI images. Choose any channel letter sign projects from other locations. Remove section if no project images available.",
     "notes": "Four image slots, real photos only, no AI images. Choose any channel letter sign projects from other locations. Remove section if no project images available.",
+    "caption": ""
+  },
+  "nyc-construction-signs-fences-01": {
+    "page": "/nyc/construction-signs/",
+    "section": "fences",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Site office trailer with a full-length printed company graphic as two team members talk beside the steps",
+    "prompt": "Photorealistic photograph, 3:2, of a site office trailer on a gravel lot in warm late-afternoon light, its long side printed with a large abstract band of terracotta and cream curves (no readable text), while a project manager in a gray fleece holds two coffees beside the steps and a colleague reviews a tablet. Warm gravel, terracotta, and cream palette with natural color on the manager's cap. Camera at a slight low angle, subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-construction-signs-hero-01": {
+    "page": "/nyc/construction-signs/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Construction site gate with a large printed company sign on the gray fence as a superintendent holds rolled drawings and a pedestrian walks past",
+    "prompt": "Photorealistic wide photograph, 16:9, of a construction site gate on a corner lot in soft early-morning overcast light, with a superintendent in a tan work jacket and hard hat holding rolled drawings beside the open gate while a pedestrian passes on the granite sidewalk. The gray plywood fence carries one tall flat panel of abstract terracotta and cream color blocks (no readable text). Warm gray, terracotta, and cream palette with natural color on the pedestrian's scarf. Subjects in the central 60%, calm space at upper left. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-construction-signs-panels-01": {
+    "page": "/nyc/construction-signs/",
+    "section": "panels",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Worker in a safety vest crouching to measure from the sidewalk to the bottom edge of a large fence sign",
+    "prompt": "Photorealistic photograph, 3:2, of a site manager in an olive jacket crouching at the base of a gray plywood fence with a folding rule, measuring up from the sidewalk to the bottom edge of a large flat panel of abstract sand and rust color blocks (no readable text). Soft late-morning light, pale concrete sidewalk, warm gray, sand and rust palette with natural color on the manager's knit cap. Camera at a low three-quarter angle, subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-construction-signs-projects-01": {
+    "page": "/nyc/construction-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Bella's Market printed graphics along a green construction fence with snowy mountains behind",
+    "prompt": "Real photos only, no AI images. Choose construction site signage projects from other locations. Remove the section if no photos with a city are available.",
+    "notes": "Real photos only, no AI images. Choose construction site signage projects from other locations. Remove the section if no photos with a city are available.",
+    "caption": ""
+  },
+  "nyc-construction-signs-projects-02": {
+    "page": "/nyc/construction-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Large project sign with a building rendering standing in an open field",
+    "prompt": "Real photos only, no AI images. Choose construction site signage projects from other locations. Remove the section if no photos with a city are available.",
+    "notes": "Real photos only, no AI images. Choose construction site signage projects from other locations. Remove the section if no photos with a city are available.",
+    "caption": ""
+  },
+  "nyc-construction-signs-projects-03": {
+    "page": "/nyc/construction-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "SIRQ notice signs about site vehicles and protective equipment on a chain-link construction fence",
+    "prompt": "Real photos only, no AI images. Choose construction site signage projects from other locations. Remove the section if no photos with a city are available.",
+    "notes": "Real photos only, no AI images. Choose construction site signage projects from other locations. Remove the section if no photos with a city are available.",
+    "caption": ""
+  },
+  "nyc-construction-signs-projects-04": {
+    "page": "/nyc/construction-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Blue SIRQ Construction sign on a chain-link fence at a job site",
+    "prompt": "Real photos only, no AI images. Choose construction site signage projects from other locations. Remove the section if no photos with a city are available.",
+    "notes": "Real photos only, no AI images. Choose construction site signage projects from other locations. Remove the section if no photos with a city are available.",
+    "caption": ""
+  },
+  "nyc-construction-signs-safety-01": {
+    "page": "/nyc/construction-signs/",
+    "section": "safety",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Two workers in orange vests and hard hats looking at site safety, caution and first aid signs on a plywood wall",
+    "prompt": "Photorealistic photograph, 3:2, of the inside of a construction site entry in soft morning light, with two workers in orange vests and hard hats pausing at a plywood wall that holds three blank rectangular sign boards, one red-topped, one yellow-topped and one plain white (no readable text), beside a stack of pale lumber. Dusty concrete slab, warm gray, orange and cream palette with natural color on one worker's green gloves. Camera at eye level, subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-construction-signs-sheds-01": {
+    "page": "/nyc/construction-signs/",
+    "section": "sheds",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Pharmacy sign mounted on the face of a green sidewalk shed above the store entrance as a pedestrian walks by",
+    "prompt": "Photorealistic photograph, 3:2, of a corner pharmacy storefront in pale limestone seen across the street through the open side of a sidewalk shed, with a temporary flat sign of abstract olive and cream shapes (no readable text) fastened on the shed face directly in front of the entrance while a pedestrian in a camel coat walks beneath the deck. Soft midday overcast light, warm gray, olive and cream palette with natural color on the pedestrian's tote bag. Subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
     "caption": ""
   },
   "nyc-dimensional-letter-signs-hero-01": {
@@ -2468,6 +2849,133 @@
     "notes": "",
     "caption": ""
   },
+  "nyc-metal-signs-finishes-01": {
+    "page": "/nyc/metal-signs/",
+    "section": "finishes",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Brushed, polished and aged brown metal plaque samples standing on a walnut shelf in low window light",
+    "prompt": "Photorealistic close photograph, 3:2, of three metal plaque samples standing upright on a walnut shelf, one brushed, one polished, and one aged brown, lit by low raking window light that shows the grain and the reflections, with abstract shapes only (no readable text). Walnut, brass, and warm gray palette with natural color on a small dried flower in a glass beside them. Camera at a slight low angle, subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-metal-signs-formats-01": {
+    "page": "/nyc/metal-signs/",
+    "section": "formats",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Fabricator in a leather apron inspecting a flat-cut metal letter R at a steel workbench",
+    "prompt": "Photorealistic photograph, 3:2, of a fabricator in a leather apron inspecting a flat-cut metal letter shape on a steel workbench, with more cut shapes (no readable text) stacked on a rack behind and calm light from a high window. Concrete floor; steel-gray and warm-white palette with natural color on the fabricator's work gloves. Camera at eye level, subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-metal-signs-hero-01": {
+    "page": "/nyc/metal-signs/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Large brushed-metal sign with a raised purple emblem beside an office entrance as a visitor arrives with a coffee",
+    "prompt": "Photorealistic wide photograph, 16:9, of the entrance to a small professional office in a terra-cotta-trimmed building on a spring morning, with a large abstract brushed-metal panel of cut shapes (no readable text) beside a painted door while a visitor in a trench coat arrives with a coffee. Warm gray, terra-cotta and cream palette with natural color on the visitor's scarf. Subjects in the central 60%, calm space at upper left. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-metal-signs-outdoor-01": {
+    "page": "/nyc/metal-signs/",
+    "section": "outdoor",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Weathered metal sign on a stone wall beside a dark green door as a person in a camel coat looks at it",
+    "prompt": "Photorealistic photograph, 3:2, of a weathered metal plaque of abstract raised shapes (no readable text) next to a heavy painted green door in a stone doorway, with a person in a camel coat pausing to look at it in warm low evening sunlight. Gray stone, deep green and warm brown palette with natural color on the person's hat. Camera at a slight angle, subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-metal-signs-projects-01": {
+    "page": "/nyc/metal-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "EōS Fitness storefront sign above the arched entrance of a brick building",
+    "prompt": "Real photos only, no AI images. Choose metal sign projects from other locations. Remove the section if no photos with a city are available.",
+    "notes": "Real photos only, no AI images. Choose metal sign projects from other locations. Remove the section if no photos with a city are available.",
+    "caption": ""
+  },
+  "nyc-metal-signs-projects-02": {
+    "page": "/nyc/metal-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Refresh directional sign on a gray wall above dark tile",
+    "prompt": "Real photos only, no AI images. Choose metal sign projects from other locations. Remove the section if no photos with a city are available.",
+    "notes": "Real photos only, no AI images. Choose metal sign projects from other locations. Remove the section if no photos with a city are available.",
+    "caption": ""
+  },
+  "nyc-metal-signs-projects-03": {
+    "page": "/nyc/metal-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Patents sign in brushed metal letters with blue halo lighting on an office wall",
+    "prompt": "Real photos only, no AI images. Choose metal sign projects from other locations. Remove the section if no photos with a city are available.",
+    "notes": "Real photos only, no AI images. Choose metal sign projects from other locations. Remove the section if no photos with a city are available.",
+    "caption": ""
+  },
+  "nyc-metal-signs-projects-04": {
+    "page": "/nyc/metal-signs/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "EōS Fitness brushed metal letters on a dark wall above a blue-lit perforated panel",
+    "prompt": "Real photos only, no AI images. Choose metal sign projects from other locations. Remove the section if no photos with a city are available.",
+    "notes": "Real photos only, no AI images. Choose metal sign projects from other locations. Remove the section if no photos with a city are available.",
+    "caption": ""
+  },
+  "nyc-metal-signs-spaces-01": {
+    "page": "/nyc/metal-signs/",
+    "section": "spaces",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Brass-toned metal sign on a wood slat wall behind a hotel front desk as a receptionist hands a key card to a guest",
+    "prompt": "Photorealistic photograph, 3:2, of the front desk of a small hotel-style lobby with an abstract brass plaque (no readable text) set on a fluted wood panel behind the counter, while a receptionist in a gray blazer hands a key card to a guest with a suitcase. Warm lamp and window light; terrazzo floor; wood, brass, and cream palette with natural color on the guest's scarf. Camera at eye level, subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
   "nyc-mission-statement-signs-hero-01": {
     "page": "/nyc/mission-statement-signs/",
     "section": "hero",
@@ -2791,6 +3299,77 @@
     "alt": "",
     "prompt": "Four image slots, real photos only, no AI images. Choose any office projects from other locations. Remove section if no project images available.",
     "notes": "Four image slots, real photos only, no AI images. Choose any office projects from other locations. Remove section if no project images available.",
+    "caption": ""
+  },
+  "nyc-post-and-panel-signs-directional-01": {
+    "page": "/nyc/post-and-panel-signs/",
+    "section": "directional",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Post sign with main office and visitor parking panels at a business park driveway as a gray sedan passes",
+    "prompt": "Photorealistic photograph, 3:2, of a business park parking lot junction in soft overcast light, with a tall slim post carrying two stacked directional panels of abstract arrows and bars (no readable text) while a driver in a gray sedan slows beside it, seen from the side. Warm asphalt, gray, olive, and cream palette with natural color on a planter of grasses at the corner. Camera at a low three-quarter angle, subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-post-and-panel-signs-hero-01": {
+    "page": "/nyc/post-and-panel-signs/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Double-post sign with sage and cream directional panels beside a stone path as two people walk toward a building",
+    "prompt": "Photorealistic wide photograph, 16:9, of the courtyard plaza of a mixed-use development in soft early-afternoon light, with a double-post sign carrying three stacked panels of abstract sage and cream shapes (no readable text) beside a limestone path, while two tenants in casual jackets walk toward a glass entrance. Warm limestone, sage and cream palette with natural color on one walker's scarf. Subjects in the central 60%, calm space at upper left. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-post-and-panel-signs-installation-01": {
+    "page": "/nyc/post-and-panel-signs/",
+    "section": "installation",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Person with a tablet crouching beside yellow and red marks sprayed on asphalt at a planned post location",
+    "prompt": "Photorealistic photograph, 3:2, of a person in an olive vest holding a tablet beside short spray-painted yellow and red marks on gray asphalt at a planned post location, with a curb and grass strip beyond, in soft morning light (no readable text on the tablet). Warm gray, olive and cream palette with natural color on the person's knit cap. Camera at a low three-quarter angle, subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-post-and-panel-signs-parts-01": {
+    "page": "/nyc/post-and-panel-signs/",
+    "section": "parts",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Fabricator beside two dark metal sign posts, a post cap and finished sign panels leaning against a workshop wall",
+    "prompt": "Photorealistic photograph, 3:2, of two aluminum post sections, a flat cap and two blank panel blanks leaning against a pale plaster workshop wall, with a person in a gray apron resting a hand on one post (no readable text). Soft window light on a concrete floor, warm gray, cream, and sage palette with natural color on the person's knit cap. Camera at a slight low angle, subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-post-and-panel-signs-tenants-01": {
+    "page": "/nyc/post-and-panel-signs/",
+    "section": "tenants",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Post sign with two separate panels, main office and visitor parking, beside a business park driveway",
+    "prompt": "Photorealistic photograph, 3:2, of two people in work jackets carrying a flat rectangular panel of abstract amber and cream blocks (no readable text) toward an empty post frame beside a parking lot entrance, in late-morning light. A narrow shrub bed lines the curb behind them. Warm asphalt; an amber, cream, and gray palette with natural color on one person's gloves. Camera at eye level, subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
     "caption": ""
   },
   "nyc-project-brief-example-a-lobby-reception-01": {
@@ -3991,6 +4570,133 @@
     "alt": "",
     "prompt": "Four image slots, real photos only, no AI images. Choose any trade show projects from other locations. Remove section if no project images available.",
     "notes": "Four image slots, real photos only, no AI images. Choose any trade show projects from other locations. Remove section if no project images available.",
+    "caption": ""
+  },
+  "nyc-vehicle-wraps-coverage-01": {
+    "page": "/nyc/vehicle-wraps/",
+    "section": "coverage",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Four vehicle doors on a workbench showing wrap coverage from a thin stripe to a full burgundy wrap, with a hand on the last one",
+    "prompt": "Photorealistic close photograph, 3:2, of four vehicle door-panel samples leaning on a pale wood workbench, showing a thin stripe, a small abstract shape, a half-covered panel and a fully covered panel, with a hand resting on the nearest one (no readable text). Soft window light, pale oak, cream and olive palette with natural color on a small sage swatch card. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-vehicle-wraps-hero-01": {
+    "page": "/nyc/vehicle-wraps/",
+    "section": "hero",
+    "ratio": "16:9",
+    "min_width": 1600,
+    "sizes": [
+      480,
+      960,
+      1600
+    ],
+    "alt": "Green van and rust-colored box truck with matching wrap graphics parked outside a concrete building as a man checks a tablet",
+    "prompt": "Photorealistic wide photograph, 16:9, of a deep green work van and a rust-colored box truck parked side by side in a clean concrete service yard in soft morning light, each carrying abstract geometric color bands (no readable text), while a fleet manager in a camel jacket checks a tablet beside them. Warm concrete, deep green and rust palette with natural color on the manager's scarf. Camera at eye level, subjects in the central 60%, calm space at upper left. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-vehicle-wraps-lettering-01": {
+    "page": "/nyc/vehicle-wraps/",
+    "section": "lettering",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Person in a tan work jacket measuring the lettering on the side door of a charcoal pickup truck",
+    "prompt": "Photorealistic photograph, 3:2, of the side door of a charcoal work truck in soft overcast light, with a person in a tan work jacket holding a tape measure against the door at mid-height beside a wide abstract band (no readable text). Warm concrete yard, charcoal and sand palette with natural color on the person's knit cap. Camera at a low three-quarter angle, subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-vehicle-wraps-process-01": {
+    "page": "/nyc/vehicle-wraps/",
+    "section": "process",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Two installers applying a printed wrap to the side of a van, one with a squeegee and one holding the film taut",
+    "prompt": "Photorealistic photograph, 3:2, of an installer in a gray hooded sweatshirt pressing film onto the side panel of a van with a felt squeegee in a bright indoor bay, while a colleague holds the film's upper edge taut (abstract pattern, no readable text). Pale concrete floor, soft overhead daylight from a high window, warm gray, cream and rust palette with natural color on the colleague's terracotta gloves. Subjects in the central 60%. No logos or license plates. Complete as generated.",
+    "notes": "",
+    "caption": ""
+  },
+  "nyc-vehicle-wraps-projects-01": {
+    "page": "/nyc/vehicle-wraps/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Blue Just Right Heating & Cooling pickup truck wrap with a cartoon bear on the side",
+    "prompt": "Four image slots, real photos only, no AI images. Choose vehicle wrap projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose vehicle wrap projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-vehicle-wraps-projects-02": {
+    "page": "/nyc/vehicle-wraps/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Two matching yellow and blue plumbing company vans with full wraps parked side by side",
+    "prompt": "Four image slots, real photos only, no AI images. Choose vehicle wrap projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose vehicle wrap projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-vehicle-wraps-projects-03": {
+    "page": "/nyc/vehicle-wraps/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "EōS Fitness van wrap in white, yellow and blue announcing an enrollment center",
+    "prompt": "Four image slots, real photos only, no AI images. Choose vehicle wrap projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose vehicle wrap projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-vehicle-wraps-projects-04": {
+    "page": "/nyc/vehicle-wraps/",
+    "section": "projects",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "Guernsey Farms Dairy box truck with a full-side lemonade graphic",
+    "prompt": "Four image slots, real photos only, no AI images. Choose vehicle wrap projects from other locations. Remove section if no project images are available.",
+    "notes": "Four image slots, real photos only, no AI images. Choose vehicle wrap projects from other locations. Remove section if no project images are available.",
+    "caption": ""
+  },
+  "nyc-vehicle-wraps-vehicles-01": {
+    "page": "/nyc/vehicle-wraps/",
+    "section": "vehicles",
+    "ratio": "3:2",
+    "min_width": 960,
+    "sizes": [
+      480,
+      960
+    ],
+    "alt": "White van, pickup, box truck and open trailer with matching orange and purple wrap graphics parked outside a commercial building",
+    "prompt": "Photorealistic photograph, 3:2, of four different work vehicles (a van, a pickup, a box truck and a flatbed trailer) parked in a row in a tidy lot, seen from a gentle high angle in late-afternoon light, each sharing one abstract terracotta color band (no readable text). Warm gray asphalt, terracotta and cream palette with natural color on a small potted shrub at the lot edge. Subjects in the central 60%. No logos, license plates, or blue-dominant tones. Complete as generated.",
+    "notes": "",
     "caption": ""
   },
   "nyc-vinyl-signs-cut-printed-01": {

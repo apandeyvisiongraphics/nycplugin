@@ -1,0 +1,110 @@
+{
+  "link_additions": {
+    "vehicle-wraps": [
+      {
+        "text": "vehicle wrap gallery",
+        "href": "/nyc/gallery/vehicle-wraps/",
+        "bold": true
+      }
+    ]
+  },
+  "slot_keys": {
+    "vehicle-wraps": {
+      "3": "vehicles",
+      "4": "coverage",
+      "5": "lettering",
+      "7": "process"
+    },
+    "construction-signs": {
+      "4": "panels",
+      "5": "sheds",
+      "6": "safety",
+      "7": "fences"
+    },
+    "post-and-panel-signs": {
+      "3": "parts",
+      "4": "tenants",
+      "5": "directional",
+      "7": "installation"
+    },
+    "cabinet-signs": {
+      "3": "cabinet",
+      "4": "comparison",
+      "5": "faces",
+      "6": "refacing"
+    },
+    "acrylic-signs": {
+      "4": "types",
+      "5": "standoffs",
+      "6": "walls",
+      "7": "spaces"
+    },
+    "metal-signs": {
+      "4": "formats",
+      "5": "finishes",
+      "6": "spaces",
+      "7": "outdoor"
+    }
+  },
+  "alts": {
+    "nyc-vehicle-wraps-hero-01": "Green van and rust-colored box truck with matching wrap graphics parked outside a concrete building as a man checks a tablet",
+    "nyc-vehicle-wraps-vehicles-01": "White van, pickup, box truck and open trailer with matching orange and purple wrap graphics parked outside a commercial building",
+    "nyc-vehicle-wraps-coverage-01": "Four vehicle doors on a workbench showing wrap coverage from a thin stripe to a full burgundy wrap, with a hand on the last one",
+    "nyc-vehicle-wraps-lettering-01": "Person in a tan work jacket measuring the lettering on the side door of a charcoal pickup truck",
+    "nyc-vehicle-wraps-process-01": "Two installers applying a printed wrap to the side of a van, one with a squeegee and one holding the film taut",
+    "nyc-construction-signs-hero-01": "Construction site gate with a large printed company sign on the gray fence as a superintendent holds rolled drawings and a pedestrian walks past",
+    "nyc-construction-signs-panels-01": "Worker in a safety vest crouching to measure from the sidewalk to the bottom edge of a large fence sign",
+    "nyc-construction-signs-sheds-01": "Pharmacy sign mounted on the face of a green sidewalk shed above the store entrance as a pedestrian walks by",
+    "nyc-construction-signs-safety-01": "Two workers in orange vests and hard hats looking at site safety, caution and first aid signs on a plywood wall",
+    "nyc-construction-signs-fences-01": "Site office trailer with a full-length printed company graphic as two team members talk beside the steps",
+    "nyc-post-and-panel-signs-hero-01": "Double-post sign with sage and cream directional panels beside a stone path as two people walk toward a building",
+    "nyc-post-and-panel-signs-parts-01": "Fabricator beside two dark metal sign posts, a post cap and finished sign panels leaning against a workshop wall",
+    "nyc-post-and-panel-signs-tenants-01": "Post sign with two separate panels, main office and visitor parking, beside a business park driveway",
+    "nyc-post-and-panel-signs-directional-01": "Post sign with main office and visitor parking panels at a business park driveway as a gray sedan passes",
+    "nyc-post-and-panel-signs-installation-01": "Person with a tablet crouching beside yellow and red marks sprayed on asphalt at a planned post location",
+    "nyc-cabinet-signs-hero-01": "Lit rectangular cabinet sign over the door of a stucco storefront as a passerby looks up",
+    "nyc-cabinet-signs-cabinet-01": "Two people holding a printed translucent sign face up to a tall workshop window to check its color",
+    "nyc-cabinet-signs-comparison-01": "Couple comparing a small lit cabinet sign with a row of raised letter samples on a showroom counter",
+    "nyc-cabinet-signs-faces-01": "Lit cabinet sign sample with glowing edges around its shapes on a workbench, a hand resting on its frame",
+    "nyc-cabinet-signs-refacing-01": "Installer on a stepladder fitting a new sign face into a wall-mounted cabinet as the shop owner steadies the ladder",
+    "nyc-acrylic-signs-hero-01": "Clear acrylic sign with frosted shapes on standoffs behind a reception desk as a courier hands over a parcel",
+    "nyc-acrylic-signs-types-01": "Fabricator sliding a sheet from a workshop rack of clear, frosted white and pale green acrylic",
+    "nyc-acrylic-signs-standoffs-01": "Corner of a clear acrylic sign held off a pale wall by a brushed steel standoff, with a hand touching the edge",
+    "nyc-acrylic-signs-walls-01": "Woman crouching with a tape measure at glass, painted and gray stone wall samples fitted with standoffs",
+    "nyc-acrylic-signs-spaces-01": "Clear acrylic sign with frosted shapes above a bench in a physiotherapy waiting area where a woman checks her phone",
+    "nyc-metal-signs-hero-01": "Large brushed-metal sign with a raised purple emblem beside an office entrance as a visitor arrives with a coffee",
+    "nyc-metal-signs-formats-01": "Fabricator in a leather apron inspecting a flat-cut metal letter R at a steel workbench",
+    "nyc-metal-signs-finishes-01": "Brushed, polished and aged brown metal plaque samples standing on a walnut shelf in low window light",
+    "nyc-metal-signs-spaces-01": "Brass-toned metal sign on a wood slat wall behind a hotel front desk as a receptionist hands a key card to a guest",
+    "nyc-metal-signs-outdoor-01": "Weathered metal sign on a stone wall beside a dark green door as a person in a camel coat looks at it",
+    "nyc-vehicle-wraps-projects-01": "Blue Just Right Heating & Cooling pickup truck wrap with a cartoon bear on the side",
+    "nyc-vehicle-wraps-projects-02": "Two matching yellow and blue plumbing company vans with full wraps parked side by side",
+    "nyc-vehicle-wraps-projects-03": "EōS Fitness van wrap in white, yellow and blue announcing an enrollment center",
+    "nyc-vehicle-wraps-projects-04": "Guernsey Farms Dairy box truck with a full-side lemonade graphic",
+    "nyc-construction-signs-projects-01": "Bella's Market printed graphics along a green construction fence with snowy mountains behind",
+    "nyc-construction-signs-projects-02": "Large project sign with a building rendering standing in an open field",
+    "nyc-construction-signs-projects-03": "SIRQ notice signs about site vehicles and protective equipment on a chain-link construction fence",
+    "nyc-construction-signs-projects-04": "Blue SIRQ Construction sign on a chain-link fence at a job site",
+    "nyc-cabinet-signs-projects-01": "Utah Symphony cabinet sign on a concrete wall promoting a Phil Collins and Genesis concert",
+    "nyc-cabinet-signs-projects-02": "Utah Symphony cabinet sign on a concrete wall promoting Rachmaninoff's Symphony No. 1",
+    "nyc-cabinet-signs-projects-03": "Utah Symphony cabinet sign with a purple Halloween Spooktacular concert face in front of a glass building",
+    "nyc-cabinet-signs-projects-04": "Utah Symphony cabinet sign with a green Wizard of Oz in Concert face beside a planted wall",
+    "nyc-acrylic-signs-projects-01": "CareXM dimensional logo and letters on a blue patterned reception wall",
+    "nyc-acrylic-signs-projects-02": "Insulet and Omnipod dimensional lettering with a word cloud on a gray lounge wall",
+    "nyc-acrylic-signs-projects-03": "SolarWinds dimensional logo in black and orange on a light wood plank wall",
+    "nyc-acrylic-signs-projects-04": "Biomerics company values shown on blue and purple wall panels",
+    "nyc-metal-signs-projects-01": "EōS Fitness storefront sign above the arched entrance of a brick building",
+    "nyc-metal-signs-projects-02": "Refresh directional sign on a gray wall above dark tile",
+    "nyc-metal-signs-projects-03": "Patents sign in brushed metal letters with blue halo lighting on an office wall",
+    "nyc-metal-signs-projects-04": "EōS Fitness brushed metal letters on a dark wall above a blue-lit perforated panel"
+  },
+  "meta_overrides": {},
+  "hero_cta": "Get a Quote",
+  "mid_ctas": true,
+  "after_cards": {},
+  "drop_sections": {
+    "post-and-panel-signs": [
+      8
+    ]
+  }
+}

@@ -42,6 +42,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPORTS = os.path.join(ROOT, 'inbox', 'reports')
 STOP = {'the', 'and', 'in', 'nyc', 'of', 'a', 'for', 'to', 'what', 'whats', 'how', 'who', 'we', 'you', 'your', 'our',
         'new', 'york', 'city', 'it', 'is', 'h2', 'an', 'on', 'every', 'or'}
+# Writer's instruction for the project photos (four slots); never page copy.
+PROJECT_NOTE = re.compile(r'image slots|project slots|^real photos only\b', re.I)
 NOTE = re.compile(r'^\(.*\)\.?$', re.S)
 LABEL = re.compile(r'^\s*(?:<(?:strong|em)>)+\s*([A-Za-z][A-Za-z0-9 ]{0,40}?):\s*(?:</(?:strong|em)>)+\s*', re.S)
 
@@ -86,6 +88,10 @@ class Ctx:
         h = re.sub(r'href="https?://(?:www\.)?visiondoesit\.com(/nyc/[^"#?]*)?"', absolute, h)
         h = re.sub(r'href="/nyc/contact/"', 'href="#inquiry"', h)
         h = re.sub(r'<strong>\s*(<a href="[^"]*">.*?</a>)\s*(\.?)\s*</strong>', r'\1\2', h, flags=re.S)
+        # A link that starts partway through the writer's bold phrase covers the whole phrase
+        # ("<strong>large-format<a …> printing in NYC</a></strong>", construction-signs 2026-12-30).
+        # Not when a colon comes first: that is a writer label ("<strong>CTA buttons: <a …>").
+        h = re.sub(r'<strong>([^<:]+)(?:</strong>)?(<a href="[^"]*">)([^<]*</a>)(?:</strong>)?', r'\2\1\3', h)
         for add in self.config.get('link_additions', {}).get(self.slug, []):
             esc = re.escape(html.escape(add['text'], quote=False))
             # "bold": true links only the writer's bold phrase, never the same words in plain text
@@ -226,6 +232,11 @@ def build_faq(sec, ctx):
     return [{'type': 'faq', 'h2': heading(sec['label']), 'items': items}]
 
 
+def company(text, name):
+    """The closing full stop is dropped, except where it belongs to the name ("Paget Laundry Co.")."""
+    return name + '.' if re.search(r'\b(?:Co|Inc|Ltd|Corp)\.$', text) and not name.endswith('.') else name
+
+
 def build_testimonials(blocks, h2, ctx):
     items = []
     for b in blocks:
@@ -234,7 +245,7 @@ def build_testimonials(blocks, h2, ctx):
         # A quote may be wrapped in quote marks ("…" or “…”); the template adds its own, so they are dropped.
         m = re.match(r'^["“]?(.*[.!?])["”]?\s+([A-Z][\w’\'.-]+(?:\s+[A-Z][\w’\'.-]+)+),\s*([^,]+),\s*(.+?)\.?$', b['text'], re.S)
         if m:
-            items.append({'quote': m.group(1), 'name': m.group(2), 'role': m.group(3).strip(), 'company': m.group(4).strip()})
+            items.append({'quote': m.group(1), 'name': m.group(2), 'role': m.group(3).strip(), 'company': company(b['text'], m.group(4).strip())})
         else:
             items.append({'quote': b['text'], 'name': '', 'role': '', 'company': ''})
     s = {'type': 'testimonials', 'items': items}
@@ -341,8 +352,10 @@ def build_content(sec, ctx):
             testimonials.append(b); i += 1; continue
         if lab == 'testimonials':
             testimonials = []; i += 1; continue
-        if re.search(r'image slots|project slots', b['text'], re.I):
+        if PROJECT_NOTE.search(b['text']):
             gallery_note = b['text']; i += 1; continue
+        if re.match(r'^designer note\s*:', b['text'], re.I):
+            ctx.notes.append('designer note left off the page: ' + b['text']); i += 1; continue
         if is_image(b):
             if has_h4 and cur_group is not None and cur_group.get('image') is None:
                 cur_group['image'] = ctx.slot(key, b)       # one image after each group (e.g. Storefront / Building)
@@ -405,7 +418,17 @@ def build_content(sec, ctx):
             for it in items:
                 it['image'] = None
     out = []
-    if group_imgs:
+    table_cols = max([len(re.findall(r'<th>', b['html'])) for b in intro if b['tag'] == 'table'] or [0])
+    solo_img = section_img or (items[0].get('image') if len(items) == 1 else None)
+    if table_cols and not group_imgs and not section_imgs and not after and not any(g['label'] for g in groups) and (
+            len(items) == 1 or (len(items) == 2 and table_cols >= 4 and solo_img)):
+        # A comparison table followed by one or two short H3 notes: full-width table, then the notes beside
+        # the image (or under the table when there is none), instead of a lone card or a squeezed table.
+        notes = ''.join('<h3>%s</h3>%s' % (html.escape(it['title'], quote=False), it['html']) for it in items)
+        out.append({'type': 'rich-text', 'h2': h2, 'html': html_of(intro, ctx) + ('' if solo_img else notes)})
+        if solo_img:
+            out.append({'type': 'image-text', 'continues': True, 'html': notes, 'image': solo_img})
+    elif group_imgs:
         out.append(prune({'type': 'features-grid', 'h2': h2, 'intro_html': html_of(intro, ctx),
                           'groups': [prune({'label': g['label'], 'intro_html': g['intro_html'], 'image': g.get('image'),
                                             'items': [prune(it) for it in g['items']]}) for g in groups]}))
